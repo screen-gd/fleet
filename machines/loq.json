@@ -1,0 +1,7 @@
+{
+  "name": "loq",
+  "hostname": "Lenovo-LOQ",
+  "platform": "windows",
+  "skillRoots": [".agents/skills", ".claude/skills"],
+  "instructionFiles": [".agents/AGENTS.md", ".codex/AGENTS.md", ".claude/CLAUDE.md", ".config/opencode/AGENTS.md"]
+}
