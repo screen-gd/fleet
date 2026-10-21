@@ -55,25 +55,11 @@ Commit it only when the work is ambitious enough that a reviewer needs the trail
 
 ## Audit the log against the transcript
 
-At the end of the run, before handing back, check the log told the truth. Read this run's transcript under the active workspace's `agent-transcripts/` directory (the system prompt names the path). Don't glob across `~/.cursor/projects/*/`; that reads unrelated private chats. Walk the log against what actually happened:
+At handoff, compare this run's rows with its actual artifacts and available, authorized workspace record. Identify this run by its start rows or run ID; other runs' rows stay outside the audit. Do not assume a Cursor transcript path or read unrelated chat history.
 
-- Every row maps to a real action. Cut invented or aspirational entries.
-- Each row's evidence resolves and shows what the row claims.
-- A fork, pivot, or abandoned approach that shaped the work but isn't logged is a gap. Add it.
-- Drop padding. If nobody would audit a row, it doesn't earn its place.
+Check that each row records a real decision, its evidence resolves, and any significant pivot is present. Correct a false claim by appending a superseding row with accurate evidence. Keep the original row, even when it was invented or wrong.
 
-Fix the log, not the story. If the work diverged from what a row claims, the row is wrong.
-
-## Cross-model review of the trail
-
-Before handing back, you must spawn a subagent on a different model family from the one that did the work. Self-review is not a substitute; the point is fresh eyes you cannot bring yourself. The subagent reads the audit trail and the run's transcript, then flags what the user should pay attention to. Not a redo of the work, a scan for what's suboptimal or risky.
-
-- Decisions logged with weak or absent evidence.
-- Verification steps skipped or claimed without proof in the transcript.
-- Choices that look risky in hindsight (premature, scope-creeping, papering over a symptom).
-- Gaps the user would otherwise miss on a casual skim.
-
-Every reply for a run that produced a trail ends with an "Attention" section. Lead with the reviewer's model on its own line (`reviewed by <model>`), then list each flag pointing to specific rows or moments. "No flags" is a valid value; the model name is not. The self-audit asks if the log told the truth; this asks what the user should still scrutinize even when it did.
+For a substantial run that benefits from independent review, use an authorized reviewer with the log and relevant evidence. Inspect its findings and report concrete concerns with row pointers. A routine trail does not require a model panel or a fixed reply section.
 
 ## Reviewing the trail
 

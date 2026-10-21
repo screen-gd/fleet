@@ -1,7 +1,12 @@
 {
   "name": "loq",
-  "hostname": "Lenovo-LOQ",
+  "hostname": "WIN-8U11I6TEB8N",
   "platform": "windows",
   "skillRoots": [".agents/skills", ".claude/skills"],
+  "librarySkillRoots": {
+    "taste": [".codex/skills"],
+    "motion-catalogue": [".codex/skills"],
+    "arla6ka": [".codex/skills"]
+  },
   "instructionFiles": [".agents/AGENTS.md", ".codex/AGENTS.md", ".claude/CLAUDE.md", ".config/opencode/AGENTS.md"]
 }

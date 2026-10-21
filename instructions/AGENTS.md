@@ -5,11 +5,21 @@ I value clean, maintainable code and modern coding practices. Consult official d
 
 I focus on building complex things as simple as possible. I love to find ways to reduce complexity when solving problems.
 
-I wanted to share some of my preferences here so we can be more aligned as we work together.
+## Default skill routing
+
+<!-- fleet:default-skills:start -->
+Read a matching skill's `SKILL.md` before applying it, or reuse its current instructions when already loaded in this conversation.
+
+- Apply [unslop](../skills/unslop/SKILL.md) to every response and written output.
+- At the start of a task, use [ask-matt](../skills/ask-matt/SKILL.md) when the user has not selected a workflow. Choose the smallest workflow that completes the request.
+- Before drafting or revising a pull request description, including when creating, opening or updating a PR, use [pr](../skills/pr/SKILL.md). Apply it without waiting for the user to name the skill or say "PR body".
+- Before reading or editing TypeScript, use [typescript-best-practices](../skills/typescript-best-practices/SKILL.md).
+- For a requested review of a PR, branch or diff, use [code-review](../skills/code-review/SKILL.md). When writing skills or agent instructions, use [writing-for-agents](../skills/writing-for-agents/SKILL.md).
+
+Other workflows keep their existing invocation policy. Selecting a skill does not expand the task or authorize publishing, delegation or browser testing.
+<!-- fleet:default-skills:end -->
 
 ## Resposnses & prose
-
-- Always use the `$unslop` Skil
 
 - Never use em dashes
 
@@ -17,6 +27,8 @@ I wanted to share some of my preferences here so we can be more aligned as we wo
 opens with "how hard would it be", "what are your thoughts", "why does", "should we", "is it possible", "can X do Y", or otherwise asks rather than instructs, answer it do not edit the files.
 
 ## Doing the work
+
+- On Windows, use PowerShell 7 (`pwsh.exe`) as the default shell for agent commands. Select it explicitly when a tool supports a shell option. Use PowerShell syntax and native cmdlets for filesystem operations. Use CMD only for a tool or batch launcher that requires it, and keep that use scoped to the launcher.
 
 - Infer the outcome I want from the request, conversation,
 and project context. Include the ordinary steps needed to
@@ -82,10 +94,6 @@ review that challenges the work.
 
 - Use white for the primary text in dark mode.
 
-- Never use light gray/white text text in dark mode.
-
-- Do not add decorative card frames or pill shapes.
-
 - Keep the text to a minimum.
 
 - Never add eyebrow header or random slogans anywhere.
@@ -97,7 +105,9 @@ review that challenges the work.
 
 # Service tools
 
-Use Executor MCP for remote service tools. Read its skills and discover the required tools through Executor before calling them. If a service needs authorization, report the required sign-in. Keep T3 orchestration and local computer, filesystem, terminal, and DaVinci Resolve tools direct. Keep shadcn outside Executor. Nexus CRM remains a direct exception until its OAuth metadata supports Executor.
+Use Executor MCP for remote service tools. Read its skills and discover the required tools through Executor before calling them. If a service needs authorization, report the required sign-in. Keep T3 orchestration and local computer, filesystem, terminal, and DaVinci Resolve tools direct. Keep shadcn outside Executor. Nexus CRM remains a direct exception until its OAuth metadata supports Executor. If something is not possible through executor use it directly rather than stopping the work & report in the end once the work is onde
+
+Any push or PR for any project that has the word `zns` should be done with the `zns-nexus` git/gh identity, other wise all go to my personal git/gh identity `screen-gd`
 
 ## Managed skills
 

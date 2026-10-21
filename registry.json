@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-12T08:37:43.682938+00:00",
+  "updatedAt": "2026-10-20T23:37:31.519477+00:00",
   "machine": "loq",
   "selection": "S, A, B and C; Matt for overlapping workflows",
   "skills": [
@@ -22,9 +22,10 @@
       "invocation": "intent-based",
       "path": "skills/typescript-best-practices",
       "origin": "pinned-upstream + Fleet port",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/typescript-best-practices/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "aee8a7a525f0e692805e6f006e8bfaf927e83652cab806563df5fc48655274f7"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/typescript-best-practices/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "ece0baf94dff1fbc7425d25741987e798f36160512b1935d1eeb4c27f8adecdf",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "handoff",
@@ -57,7 +58,8 @@
       "origin": "existing-adapted-copy",
       "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/ask-matt/SKILL.md",
       "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "63f2f60f4f1f7af705d345b061212c1d7246f055a0f940e6989f30f239ef8e87"
+      "contentSha256": "05fe01af960b392dd18adf99ead03383241348a703781fa8e9e4e7accbfc7630",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "blast-radius",
@@ -66,9 +68,10 @@
       "invocation": "explicit",
       "path": "skills/blast-radius",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/blast-radius/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "d0b2e9133591c99c3e068a6fcce3910660932d7e6443383d9dc0e2042a146850"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/blast-radius/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "a4b4c2d407958d92bf9ed737aa161fe3e69d0869b9c3ddee42f0e11017ee88cf",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "code-review",
@@ -99,9 +102,10 @@
       "invocation": "explicit",
       "path": "skills/recall",
       "origin": "pinned-upstream + Fleet port",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/recall/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "ba2cd6895bd996fd15039899094ee685ea014efc8add2464a16c6528c55c551d"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/recall/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "e76faf40817ee941c34f639f08df77a0809f0a96746745ac61b5fd5b55eafa31",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "research",
@@ -132,9 +136,10 @@
       "invocation": "explicit",
       "path": "skills/automate-me",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/automate-me/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "077ea52e64e20c2c6280619a63af2b01af7e787a37792848165c38e34146da51"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/automate-me/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "0dffa1eb62d135ba2f3c785c1c79b9279c512e65dca165750b28a8acb2d1ad01",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "domain-modeling",
@@ -153,10 +158,11 @@
       "tier": "S",
       "invocation": "intent-based",
       "path": "skills/pr",
-      "origin": "pinned-upstream",
+      "origin": "pinned-upstream + Fleet invocation guidance",
       "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/pr/SKILL.md",
       "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "2c9bb8e023825d58278ef5683488354c61d7c2889398bd39ed3c0ef115011571"
+      "contentSha256": "fb3e641c39f09ba3a54e98ddf8df51a5b19dd8754fa79349fd453271fde08fc2",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-boundary-discipline",
@@ -165,9 +171,10 @@
       "invocation": "explicit",
       "path": "skills/principle-boundary-discipline",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-boundary-discipline/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "54cba7b766af6592b4aef68689f212cba36e0daa6e4c02cbb4bad0949b3f3b72"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-boundary-discipline/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "e70bdd2d6972657260a9de35e9608abebf8811eec9ea4554fa363c71e0a78721",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "codebase-design",
@@ -187,9 +194,10 @@
       "invocation": "explicit",
       "path": "skills/how",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/how/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "993587529d302c5b973d323bdbdbae55e835b999cdfcee5027d78bc2f7f70769"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/how/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "9de92e32d4f8b0b179b0050aa68134a0e28b1921a829615e81b3a43d7814ba43",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "implement",
@@ -220,9 +228,10 @@
       "invocation": "explicit",
       "path": "skills/principle-type-system-discipline",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-type-system-discipline/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "50392f953cd9558cc4058894b32f5feea47ef8d516e7ac7a2f39d8a3cfedab17"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-type-system-discipline/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "6a413f324fb756e389b385864a4265521f4cb2d180e40b55af7953ed8d9fc7da",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-separate-before-serializing-shared-state",
@@ -231,9 +240,10 @@
       "invocation": "explicit",
       "path": "skills/principle-separate-before-serializing-shared-state",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "7a630ec89a177917f2c093476dffd82a442a9e829d13a6f8e31d82f1719dfadd"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "5037d98fab5d89976d853524626e734aa94747046522af3869af2df4f3d20ee6",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "wait-what",
@@ -253,9 +263,10 @@
       "invocation": "explicit",
       "path": "skills/principle-experience-first",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-experience-first/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "1056e219cb79d0ee634ea4a38ae65b19daaa8d97ac5c18a865662fae04d9f317"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-experience-first/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "b16e2ca12c63e72574806a8821eff1ab25d00ac81e940a0d78e93fedcee0ae98",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "unslop",
@@ -264,9 +275,10 @@
       "invocation": "intent-based",
       "path": "skills/unslop",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/unslop/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "6b050647b51127abe8af8f30d8ab175b204add3c0eefc3a19644988b425383c3"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/unslop/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "ef9beab9406601323fb4a0ac1370acb04c51b0a5bf152b50f127b04404763367",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-guard-the-context-window",
@@ -275,9 +287,10 @@
       "invocation": "explicit",
       "path": "skills/principle-guard-the-context-window",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-guard-the-context-window/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "dfd345020217615df21729dd94730efd7ac1dbdef99f7fd1a111763b6e74f839"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-guard-the-context-window/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "59b9c473e69c12cbc987224c4584e3f0e8a220919d5768d4f92c454ed750828f",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-prove-it-works",
@@ -286,9 +299,10 @@
       "invocation": "explicit",
       "path": "skills/principle-prove-it-works",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-prove-it-works/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "3d64100feff3995b56f851f49e91c72973e86f5047d2b1f3b245b51857f4c924"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-prove-it-works/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "40c2fd315282c7c315ecdbfb7c67068f7026362390fb4cc6272b6c78aeee8e87",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-make-operations-idempotent",
@@ -297,9 +311,10 @@
       "invocation": "explicit",
       "path": "skills/principle-make-operations-idempotent",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-make-operations-idempotent/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "cecbb5cf3aa7d0bba5ef6e51f655173f313f890d6d8a7db622e973830eb5cac8"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "7ce7245646299e97320f6dbd8be0ce30357756b110a9d346703abeb307a8595f",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-laziness-protocol",
@@ -308,9 +323,10 @@
       "invocation": "explicit",
       "path": "skills/principle-laziness-protocol",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-laziness-protocol/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "b913f1532541454adec998be463d8c6d2186a952823a2ed165f15b3cff16055f"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-laziness-protocol/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "b6ec51f19cfd5e60909e56bb1ec888e0ffc6ffb614537658a1885e11c2a790bd",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "arena",
@@ -319,9 +335,10 @@
       "invocation": "explicit",
       "path": "skills/arena",
       "origin": "pinned-upstream + Fleet port",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/arena/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "f4feb20afac29d38c4a7f71dcfe4564f4f39fe99057cf0261d5d9bfcd68458ff"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/arena/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "0dec5b919e212c28d607bc935efcc05b36fbfc36d5df6c3c162f5a4a3cc49c04",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "improve-codebase-architecture",
@@ -341,9 +358,10 @@
       "invocation": "explicit",
       "path": "skills/swarm",
       "origin": "pinned-upstream + Fleet port",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/swarm/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "5eb6e3d459e27dc89baf54725a9743be35f76ae1dd02584f3890aad87bb4699e"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/swarm/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "9c8beff2b9177bfb23454f499c5de36d35215229193faf6e4d9f3ef564971051",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "setup-matt-pocock-skills",
@@ -396,9 +414,10 @@
       "invocation": "explicit",
       "path": "skills/principle-never-block-on-the-human",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-never-block-on-the-human/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "ee144bd0fff301f06eda1fe7eea071f3db571bf235a73727e48e369c46aa1236"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-never-block-on-the-human/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "268ad8ea45568d944ded02e178384b3b4f198e44ab12d7dba8d5531ae6b1378b",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-migrate-callers-then-delete-legacy-apis",
@@ -407,9 +426,10 @@
       "invocation": "explicit",
       "path": "skills/principle-migrate-callers-then-delete-legacy-apis",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "b24e00d4889afd36a1eb8e2d22515526f84e700bff5e112038626efd15f427cb"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "f7e4778fbe53ebef1274bdb4e3bad9c46553920dab5a72fd9ac894c08658861e",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "grill-with-docs",
@@ -451,9 +471,10 @@
       "invocation": "explicit",
       "path": "skills/principle-foundational-thinking",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-foundational-thinking/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "ddd166131b3d59f769223618af5897f95c3633b9d7071a70e71969ce442f9c09"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-foundational-thinking/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "ac878ef8a9d83d01c9f8ace65b0d984f07c63352fe756ea00b6bb7e9538765da",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-outcome-oriented-execution",
@@ -462,9 +483,10 @@
       "invocation": "explicit",
       "path": "skills/principle-outcome-oriented-execution",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "444a50837570bbce0d19258757687d2d2909d9c1b45b86e786288057e607ec53"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "7811a092f2828fba2441f979da6be59e98552e9ee8c27d385bfd49621a47ab7d",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-redesign-from-first-principles",
@@ -473,9 +495,10 @@
       "invocation": "explicit",
       "path": "skills/principle-redesign-from-first-principles",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "3c3b0cdabc07eb2301275b2faaaa5616332d5929e6380adc4d482d998c39e559"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "8a0abe32db3f97f0aa393b84d752519d3de6f18a03d0cfd7dadee4bcecdbfbd5",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "principle-sequence-verifiable-units",
@@ -484,9 +507,10 @@
       "invocation": "explicit",
       "path": "skills/principle-sequence-verifiable-units",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "afe1b576ecac68429ab1c096ec8a3633bea6e5fb1003b4d11680706a8605332f"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "c69f01634843841b520d162b8cd773fd7574cec85714a3fd1c34f5a0b17575f3",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "figure-it-out",
@@ -495,9 +519,10 @@
       "invocation": "explicit",
       "path": "skills/figure-it-out",
       "origin": "pinned-upstream + Fleet port",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/figure-it-out/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "00df45557ce87002c3be4c5e970776459185423cbad51ad8615232f6b186538a"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/figure-it-out/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "419f5138889786b719b39407953fc0908081c6caa87d452d195661063476bd53",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "grilling",
@@ -528,9 +553,10 @@
       "invocation": "explicit",
       "path": "skills/show-me-your-work",
       "origin": "existing-adapted-copy + Fleet port",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/show-me-your-work/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "0bd8dd459d818724e1d51f327b4a3e5e9f3ef4ee4946a9bb305d31e9a02b5521"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/show-me-your-work/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "7b143c58adc171543665b3769ab8c05f16fd520948b781f882fb612e3a165580",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "wayfinder",
@@ -605,9 +631,10 @@
       "invocation": "explicit",
       "path": "skills/why",
       "origin": "pinned-upstream + Fleet port",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/why/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "bb5205d58719ef5a52333582bf025df06164e15c246b7d6297a830a4864f6a3f"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/why/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "b1341aa26d6c85531332e686113984d7a7a29937b56efbe99358c81945e3d6ea",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "bro",
@@ -627,9 +654,10 @@
       "invocation": "explicit",
       "path": "skills/poteto-mode",
       "origin": "pinned-upstream + Fleet port",
-      "upstreamReference": "https://github.com/cursor/plugins/blob/195d9359bdc2890f83745df69927528ad4538406/pstack/skills/poteto-mode/SKILL.md",
-      "auditedUpstreamRevision": "195d9359bdc2890f83745df69927528ad4538406",
-      "contentSha256": "decec378c0093820680758c642ba0bfd14f99f4770b025165d46c227d16239c4"
+      "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/poteto-mode/SKILL.md",
+      "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "contentSha256": "51abf2bf3ab2845b0a8f8ceb770b078334e46d8d29b8d0968e7cc3b88a288c8c",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
       "name": "claude-handoff",
@@ -641,13 +669,543 @@
       "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/in-progress/claude-handoff/SKILL.md",
       "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
       "contentSha256": "d334db7713b883807532f2497bd36db4944e17b22570d552deab3c5b3770c570"
+    },
+    {
+      "name": "brandkit",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/brandkit",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/Leonxlnx/imagegen-skills/blob/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/brandkit/SKILL.md",
+      "auditedUpstreamRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "contentSha256": "2a2bf5cede0ceb81b477a9ac16115f5ae2db0fb921a3bed292731a1c4bfd0088",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "brutalist-skill",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "explicit",
+      "path": "skills/brutalist-skill",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/brutalist-skill/SKILL.md",
+      "auditedUpstreamRevision": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "contentSha256": "94e3dfa144f2b91f0025f5ac928d1276d0ef3afc78741f9a00bc2fd85c23f5a3",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "image-to-code-skill",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/image-to-code-skill",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/Leonxlnx/imagegen-skills/blob/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/image-to-code/SKILL.md",
+      "auditedUpstreamRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "contentSha256": "8f17d61b0087c049f935a0b9bb29daa90527e4f426664cec8a837a9a45122ac4",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "imagegen-frontend-mobile",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/imagegen-frontend-mobile",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/Leonxlnx/imagegen-skills/blob/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/imagegen-frontend-mobile/SKILL.md",
+      "auditedUpstreamRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "contentSha256": "1061d73dcfb900890316a41735a806e0c46f1e56f4b293d1c38cfbe25c18f715",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "imagegen-frontend-web",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/imagegen-frontend-web",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/Leonxlnx/imagegen-skills/blob/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/imagegen-frontend-web/SKILL.md",
+      "auditedUpstreamRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "contentSha256": "36013fb001d6e44b4e1f288e584b1d4a275d05fe45bfb907d4ec882ab7169369",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "minimalist-skill",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "explicit",
+      "path": "skills/minimalist-skill",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/minimalist-skill/SKILL.md",
+      "auditedUpstreamRevision": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "contentSha256": "37f74fcc26ae40109fca9566d8cb37ba51390d8681bad687e3ff887a0afa903a",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "output-skill",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/output-skill",
+      "origin": "pinned-upstream",
+      "upstreamReference": "https://github.com/Leonxlnx/taste-skill/blob/a60a36dc2bb3bb77ccf17f2f62041f5ca8a458b9/skills/output-skill/SKILL.md",
+      "auditedUpstreamRevision": "a60a36dc2bb3bb77ccf17f2f62041f5ca8a458b9",
+      "upstreamVersion": "2.0.0",
+      "contentSha256": "933b89da884015e2a4189417fd2dad62610c9aeb1c80d0166567354594836b1c",
+      "contentFingerprintFormat": "sha256-path-content-v1",
+      "upstreamStatus": "retired"
+    },
+    {
+      "name": "redesign-skill",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/redesign-skill",
+      "origin": "pinned-upstream",
+      "upstreamReference": "https://github.com/Leonxlnx/taste-skill/blob/a60a36dc2bb3bb77ccf17f2f62041f5ca8a458b9/skills/redesign-skill/SKILL.md",
+      "auditedUpstreamRevision": "a60a36dc2bb3bb77ccf17f2f62041f5ca8a458b9",
+      "upstreamVersion": "2.0.0",
+      "contentSha256": "f302ea3642afc244b7023e3cf19ec16d0fec4951a5a1b043c783261d7d8d08b2",
+      "contentFingerprintFormat": "sha256-path-content-v1",
+      "upstreamStatus": "superseded",
+      "replacement": "taste-skill"
+    },
+    {
+      "name": "soft-skill",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "explicit",
+      "path": "skills/soft-skill",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/soft-skill/SKILL.md",
+      "auditedUpstreamRevision": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "contentSha256": "3e958ee8a969cdc2d6cf7d90896164dabc3dc3c032aeb69798efb8d2a21b3f10",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "stitch-skill",
+      "library": "taste",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/stitch-skill",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/Leonxlnx/taste-skill-classics/blob/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305/skills/stitch-skill/SKILL.md",
+      "auditedUpstreamRevision": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "contentSha256": "6327696653df4f32a4a8c05d81f18a30fbc50f047d6ea4af98dbc645bdc716b5",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "taste-skill",
+      "library": "taste",
+      "tier": "A",
+      "invocation": "intent-based",
+      "path": "skills/taste-skill",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/Leonxlnx/taste-skill/blob/6010f91a9935f1c167dfc500fb1a475681892e6b/skills/taste-skill/SKILL.md",
+      "auditedUpstreamRevision": "6010f91a9935f1c167dfc500fb1a475681892e6b",
+      "upstreamVersion": "2.1.4",
+      "contentSha256": "20e1c08ebebe7f85741e72604f2e4b44ad6ff019c66b943bf222173da1d9221b",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "motion-catalogue",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/motion-catalogue",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/motion-catalogue/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "official",
+      "contentSha256": "f24984a2a1b68daec2fb7f1cb3b50abcf5f8013292a78257911ba56c1dcbd0d1",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "gsap-skills",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/gsap-skills",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/gsap-skills/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "official",
+      "contentSha256": "545a84c1ac495aeb6a2bd34ef727a62c3a28ad853eb87ab5ffcdd75744ef0736",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "framer-motion-skills",
+      "library": "motion-catalogue",
+      "tier": "C",
+      "invocation": "intent-based",
+      "path": "skills/framer-motion-skills",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/framer-motion-skills/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "experimental",
+      "contentSha256": "4908ecf5fb9ec758f81fcfcd1f2c787a1a92cb5237a69036ab508d262208165e",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "motion-design",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/motion-design",
+      "origin": "pinned-upstream + Fleet working preferences",
+      "upstreamReference": "https://github.com/LottieFiles/motion-design-skill/blob/f9a8a041b85185ee4881b3471d3415e939aac772/skills/motion-design/SKILL.md",
+      "auditedUpstreamRevision": "f9a8a041b85185ee4881b3471d3415e939aac772",
+      "upstreamVersion": "1.0.0",
+      "upstreamTier": "official",
+      "contentSha256": "c7b71598ce66fd51c6ce11042b765d59b813109e626be160fde3b94d0f9b9287",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "animate-skill",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/animate-skill",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/animate-skill/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "community",
+      "contentSha256": "5554939a58add58ca567f383391164f63f370ee80d8d0e77e712c23a695686dd",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "animate-css-skill",
+      "library": "motion-catalogue",
+      "tier": "C",
+      "invocation": "intent-based",
+      "path": "skills/animate-css-skill",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/animate-css-skill/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "experimental",
+      "contentSha256": "1b27a27b8cea0c165e4310fa16cf529aa6163c85e994799d2ea971bdc3ac7f76",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "css-animation-skill",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/css-animation-skill",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/css-animation-skill/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "community",
+      "contentSha256": "585afcfdd81e8c00c648280dc31c3997e6047602dd453c2b116dec4a91958c49",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "wiggle-claude-skill",
+      "library": "motion-catalogue",
+      "tier": "C",
+      "invocation": "intent-based",
+      "path": "skills/wiggle-claude-skill",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/wiggle-claude-skill/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "experimental",
+      "contentSha256": "a4903913cbdd653250be097762006b086e1d6028236c026b9b2e6702f0d5bb7c",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "emilkowalski-skill",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/emilkowalski-skill",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/emilkowalski-skill/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "community",
+      "contentSha256": "f9146ff6fe7ddc7b2ef44130293714561f805fe34f2daacccfcaf4a79f98db18",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "claudedesignskills",
+      "library": "motion-catalogue",
+      "tier": "C",
+      "invocation": "intent-based",
+      "path": "skills/claudedesignskills",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/claudedesignskills/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "experimental",
+      "contentSha256": "2070d055e9cd65eabbc11546089b093590d1af067d604f6342cca46a0a525f29",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "hyperframes",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/hyperframes",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/hyperframes/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "official",
+      "contentSha256": "eda86b13659d8be67cabefe7265c9b4a9a47af1a3468c7b9cb0d7705b153fa94",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "algorithmic-art",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/algorithmic-art",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/algorithmic-art/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "official",
+      "contentSha256": "4058ce5f0e7d4e2212632341e56d15a3dc78250c96bf5c2c7c58fc8be5c935fb",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "p5js-hermes",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/p5js-hermes",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/p5js-hermes/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "official",
+      "contentSha256": "02b2303aff6b312640d5eb17d17bb5b21bac23644be9f1b90755497e8a9a2d81",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "remotion",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/remotion",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/remotion/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "official",
+      "contentSha256": "eac7c520289dff86f80bc6be4cdc8ef8e09cc8b8d7c8f8d18667fc586c23f108",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "shader-dev",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/shader-dev",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/shader-dev/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "official",
+      "contentSha256": "de87cf85aee1b4ca8825e18208454c702cfee8303a62bc500fcb658102dcd5d4",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "cloudai-threejs",
+      "library": "motion-catalogue",
+      "tier": "C",
+      "invocation": "intent-based",
+      "path": "skills/cloudai-threejs",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/cloudai-threejs/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "experimental",
+      "contentSha256": "11889fc2ff2660e55434ed1af5f296ed9c9e07376e14f5d04e2a128614fdc11c",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "webgpu-claude-skill",
+      "library": "motion-catalogue",
+      "tier": "C",
+      "invocation": "intent-based",
+      "path": "skills/webgpu-claude-skill",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/webgpu-claude-skill/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "experimental",
+      "contentSha256": "e9e61320b811b83e91861c495a3b18ef551a3e7aa1eeeb435542b9368d88dc40",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "threejs-ecs-ts",
+      "library": "motion-catalogue",
+      "tier": "C",
+      "invocation": "intent-based",
+      "path": "skills/threejs-ecs-ts",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/threejs-ecs-ts/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "experimental",
+      "contentSha256": "bbc43a60f163b37c9e5ec896d7f9661f36bc21d5289417df68a36d1d15c66ec8",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "threejs-claude-skill-package",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/threejs-claude-skill-package",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/threejs-claude-skill-package/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "official",
+      "contentSha256": "a007620890c462cf85cdd8fedf85dbdc7cc062b786ba30a03c6810209d449907",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "fal-ai-skills",
+      "library": "motion-catalogue",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/fal-ai-skills",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/fal-ai-skills/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "official",
+      "contentSha256": "0ab7d2ee31049e76ed75d6fb348aa15e67bd2dc538f324847e4366755f8dfbec",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "generative-media-skills",
+      "library": "motion-catalogue",
+      "tier": "C",
+      "invocation": "intent-based",
+      "path": "skills/generative-media-skills",
+      "origin": "pinned-upstream + Fleet installation routing",
+      "upstreamReference": "https://github.com/podo/design-agent-skills/blob/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8/skills/generative-media-skills/SKILL.md",
+      "auditedUpstreamRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamVersion": "1.4.2",
+      "upstreamTier": "experimental",
+      "contentSha256": "ea6c1e97b5d8d9eb4c1128b82a54e639483b307829c186e7ef2415460218357e",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "build-design-system",
+      "library": "arla6ka",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/build-design-system",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/arla6ka/design.how/blob/840a386938a616bff48342dc94a966ebe7d91a97/skills/build-design-system/SKILL.md",
+      "auditedUpstreamRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "contentSha256": "9c57a62b6c127102418a401872da1fb3005637ae6a1b7aa37d79deaddc4eece0",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "component-docs",
+      "library": "arla6ka",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/component-docs",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/arla6ka/design.how/blob/840a386938a616bff48342dc94a966ebe7d91a97/skills/component-docs/SKILL.md",
+      "auditedUpstreamRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "contentSha256": "5cd54f8a74340b8289dad914f86c57d589faadc09d7ba0191d57b9b333b52767",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "design-system-boss",
+      "library": "arla6ka",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/design-system-boss",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/arla6ka/design.how/blob/840a386938a616bff48342dc94a966ebe7d91a97/skills/design-system-boss/SKILL.md",
+      "auditedUpstreamRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "contentSha256": "a7bb84d422a2427324e63e2e0b25a815eeebb7b0d65c08868940264f3732d17f",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "migrate-design-system",
+      "library": "arla6ka",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/migrate-design-system",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/arla6ka/design.how/blob/840a386938a616bff48342dc94a966ebe7d91a97/skills/migrate-design-system/SKILL.md",
+      "auditedUpstreamRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "contentSha256": "7219550c664c03141aedd9bc2ce75eafdfd005976a9ee7df517114f9179e96fd",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "token-mapping",
+      "library": "arla6ka",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/token-mapping",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/arla6ka/design.how/blob/840a386938a616bff48342dc94a966ebe7d91a97/skills/token-mapping/SKILL.md",
+      "auditedUpstreamRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "contentSha256": "aa5aafef791433f26dda4e5c9478017d730ae4ff2e7daa528da7c4d773d46fec",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "ui-review",
+      "library": "arla6ka",
+      "tier": "B",
+      "invocation": "intent-based",
+      "path": "skills/ui-review",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/arla6ka/design.how/blob/840a386938a616bff48342dc94a966ebe7d91a97/skills/ui-review/SKILL.md",
+      "auditedUpstreamRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "contentSha256": "8f0203fe12a0cad2f1e1c16ecd8b4ac37d8574a09367439164314f0a72cca1e2",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "lime",
+      "library": "arla6ka",
+      "tier": "B",
+      "invocation": "explicit",
+      "path": "skills/lime",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/arla6ka/design.how/blob/840a386938a616bff48342dc94a966ebe7d91a97/systems/lime/SKILL.md",
+      "auditedUpstreamRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "contentSha256": "4b3de18fedff81ac63f29234d0e6da8857402bfa0c208784fa9b80100492806e",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "quartz",
+      "library": "arla6ka",
+      "tier": "B",
+      "invocation": "explicit",
+      "path": "skills/quartz",
+      "origin": "pinned-upstream + Fleet adaptation",
+      "upstreamReference": "https://github.com/arla6ka/design.how/blob/840a386938a616bff48342dc94a966ebe7d91a97/systems/quartz/SKILL.md",
+      "auditedUpstreamRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "contentSha256": "bc8375ed67c2d576982ed62c9cebaa571a0b2fbc1de5415a2e5e6e509f5d1a24",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     }
   ],
   "excludedNames": [
+    "motion-design-skill",
     "architect",
     "chief-of-staff",
     "create-verification-skill",
     "git-guardrails-claude-code",
+    "gpt-tasteskill",
     "interrogate",
     "maintain-verification-skill",
     "migrate-to-shoehorn",
@@ -662,6 +1220,8 @@
     "reflect",
     "scaffold-exercises",
     "setup-pstack",
+    "taste-skill-v1",
+    "taste-skill-v2-experimental",
     "technical-writing",
     "writing-beats",
     "writing-fragments",

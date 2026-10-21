@@ -8,6 +8,11 @@ $ErrorActionPreference = 'Stop'
 $fleetRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $userRoot = [Environment]::GetFolderPath('UserProfile')
 $registry = Get-Content -Raw -LiteralPath (Join-Path $fleetRoot 'registry.json') | ConvertFrom-Json
+$instructionSource = Get-Content -Raw -LiteralPath (Join-Path $fleetRoot 'instructions/AGENTS.md')
+$routingMatch = [regex]::Match($instructionSource, '(?s)<!-- fleet:default-skills:start -->\s*(.*?)\s*<!-- fleet:default-skills:end -->')
+if (-not $routingMatch.Success) { throw 'Missing default skill routing in instructions/AGENTS.md.' }
+$fleetSkillPrefix = '](' + $fleetRoot.Replace('\','/') + '/skills/'
+$defaultSkillRouting = $routingMatch.Groups[1].Value.Replace('](../skills/', $fleetSkillPrefix)
 $profilePath = Join-Path $fleetRoot "machines/$Machine.json"
 $machineProfile = Get-Content -Raw -LiteralPath $profilePath | ConvertFrom-Json
 if ($env:COMPUTERNAME -ne $machineProfile.hostname) { throw "This profile is for $($machineProfile.hostname), not $env:COMPUTERNAME." }
@@ -41,12 +46,24 @@ function Save-Existing([string]$Path, [string]$RelativeName) {
     return $backupPath
 }
 
-foreach ($relativeRoot in $machineProfile.skillRoots) {
+$rootSelections = @{}
+foreach ($relativeRoot in $machineProfile.skillRoots) { $rootSelections[$relativeRoot] = @($registry.skills) }
+if ($machineProfile.librarySkillRoots) {
+    foreach ($library in $machineProfile.librarySkillRoots.PSObject.Properties) {
+        $librarySkills = @($registry.skills | Where-Object library -EQ $library.Name)
+        if (-not $librarySkills.Count) { throw "Unknown library in machine profile: $($library.Name)" }
+        foreach ($relativeRoot in $library.Value) {
+            $rootSelections[$relativeRoot] = @(@($rootSelections[$relativeRoot]) + $librarySkills | Where-Object { $_ } | Sort-Object name -Unique)
+        }
+    }
+}
+
+foreach ($relativeRoot in ($rootSelections.Keys | Sort-Object)) {
     $destinationRoot = Assert-Inside (Join-Path $userRoot $relativeRoot) $userRoot
     if (-not $Check) { New-Item -ItemType Directory -Force -Path $destinationRoot | Out-Null }
     if ((Test-Path -LiteralPath $destinationRoot) -and ((Get-Item -LiteralPath $destinationRoot).Attributes -band [IO.FileAttributes]::ReparsePoint)) { throw 'The discovery root itself must be a real directory.' }
     $backupGroup = $relativeRoot.Replace('/', '_').Replace('\', '_')
-    foreach ($skill in $registry.skills) {
+    foreach ($skill in $rootSelections[$relativeRoot]) {
         $destination = Assert-Inside (Join-Path $destinationRoot $skill.name) $destinationRoot
         $source = Assert-Inside (Join-Path $fleetRoot "skills/$($skill.name)") $fleetRoot
         $current = Get-Item -LiteralPath $destination -Force -ErrorAction SilentlyContinue
@@ -62,7 +79,14 @@ foreach ($relativeRoot in $machineProfile.skillRoots) {
         }
         $linked++
     }
-    foreach ($name in $registry.excludedNames) {
+    # Library-specific roots retire only excluded links owned by Fleet.
+    $excludedNames = if ($relativeRoot -in $machineProfile.skillRoots) { $registry.excludedNames } else {
+        @($registry.excludedNames | Where-Object {
+            $existing = Get-Item -LiteralPath (Join-Path $destinationRoot $_) -Force -ErrorAction SilentlyContinue
+            $existing -and $existing.Target -and [IO.Path]::GetFullPath([string]@($existing.Target)[0]) -eq (Join-Path $fleetRoot "skills/$_")
+        })
+    }
+    foreach ($name in $excludedNames) {
         if ($name -notmatch '^[a-z0-9-]+$' -or $name -in $skillNames) { throw 'Invalid excluded name.' }
         $path = Assert-Inside (Join-Path $destinationRoot $name) $destinationRoot
         if (Get-Item -LiteralPath $path -Force -ErrorAction SilentlyContinue) {
@@ -72,12 +96,12 @@ foreach ($relativeRoot in $machineProfile.skillRoots) {
     }
 }
 
-$instructionText = "Read and follow $($fleetRoot.Replace('\','/'))/instructions/AGENTS.md for Screen's working preferences and service routing.`nFor managed skill use or maintenance, read $($fleetRoot.Replace('\','/'))/docs/agents/skill-runtime.md.`n"
+$instructionText = "Read and follow $($fleetRoot.Replace('\','/'))/instructions/AGENTS.md for Screen's working preferences and service routing.`nFor managed skill use or maintenance, read $($fleetRoot.Replace('\','/'))/docs/agents/skill-runtime.md.`n`n$defaultSkillRouting`n"
 foreach ($relativeFile in $machineProfile.instructionFiles) {
     $path = Assert-Inside (Join-Path $userRoot $relativeFile) $userRoot
     $existingText = if (Test-Path -LiteralPath $path) { Get-Content -Raw -LiteralPath $path } else { '' }
     if ($existingText -eq $instructionText) { continue }
-    if ($Check) { $errorsFound.Add("Instruction pointer differs: $path"); continue }
+    if ($Check) { $errorsFound.Add("Generated instructions differ: $path"); continue }
     if (Test-Path -LiteralPath $path) { Save-Existing $path ('instructions/' + $relativeFile.Replace('/', '_').Replace('\', '_')) | Out-Null; $backedUp++ }
     New-Item -ItemType Directory -Force -Path (Split-Path $path -Parent) | Out-Null
     Set-Content -LiteralPath $path -Value $instructionText -NoNewline -Encoding utf8
