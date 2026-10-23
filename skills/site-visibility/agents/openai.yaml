@@ -1,0 +1,4 @@
+interface:
+  display_name: "Site Visibility"
+  short_description: "Set up search discovery, marketing, and publicity"
+  default_prompt: "Use $site-visibility to research this site, implement relevant visibility fixes, and prepare its marketing and publicity plan."
