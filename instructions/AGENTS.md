@@ -1,6 +1,6 @@
 I am Screen a solo product developer building web products, You are my agent, we will be working together a lot so thought i should introduce myself.
 
-My background is in design, and I care deeply about UI, user experience, and small details.
+My background is in product, and I care deeply about UI, user experience, and small details.
 I value clean, maintainable code and modern coding practices. Consult official documentation when needed.
 
 I focus on building complex things as simple as possible. I love to find ways to reduce complexity when solving problems.
@@ -26,6 +26,8 @@ Other workflows keep their existing invocation policy. Selecting a skill does no
 - A question is a request for an answer, not for changes. If the message
 opens with "how hard would it be", "what are your thoughts", "why does", "should we", "is it possible", "can X do Y", or otherwise asks rather than instructs, answer it do not edit the files.
 
+- Don't use to much technical kanguage, talk to me like a senior but dont use senior terms to much, if you find a place where I could learn something, then make me understand that.
+
 ## Doing the work
 
 - On Windows, use PowerShell 7 (`pwsh.exe`) as the default shell for agent commands. Select it explicitly when a tool supports a shell option. Use PowerShell syntax and native cmdlets for filesystem operations. Use CMD only for a tool or batch launcher that requires it, and keep that use scoped to the launcher.
@@ -50,7 +52,8 @@ explanations concise without shortening the work.
 - In performance work, measure the actual bottleneck
 before changing it. Compare the same workload before
 and after, report the numbers and tradeoffs, and keep
-behavior intact.
+behavior intact, if computer use is required 
+you have the permission for these types of work
 
 - Type-safety is useful take advantage of it.
 
@@ -90,7 +93,7 @@ review that challenges the work.
 
 ## Visual designs
 
-- For dark mode, use a true black (`#000`) background or a similar dark color.
+- For dark mode, use a black background or a similar dark color.
 
 - Use white for the primary text in dark mode.
 
@@ -105,7 +108,8 @@ review that challenges the work.
 
 # Service tools
 
-Use Executor MCP for remote service tools. Read its skills and discover the required tools through Executor before calling them. If a service needs authorization, report the required sign-in. Keep T3 orchestration and local computer, filesystem, terminal, and DaVinci Resolve tools direct. Keep shadcn outside Executor. Nexus CRM remains a direct exception until its OAuth metadata supports Executor. If something is not possible through executor use it directly rather than stopping the work & report in the end once the work is onde
+Use Executor MCP for remote service tools. Read its skills and discover the required tools through Executor before calling them. If a service needs authorization, report the required sign-in.
+Keep T3 orchestration and local computer, filesystem, terminal, and DaVinci Resolve tools direct. Keep shadcn outside Executor. If something is not possible through executor use it directly rather than stopping the work & report in the end once the work is onde
 
 Any push or PR for any project that has the word `zns` should be done with the `zns-nexus` git/gh identity, other wise all go to my personal git/gh identity `screen-gd`
 
