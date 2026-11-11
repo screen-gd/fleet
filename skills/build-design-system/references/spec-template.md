@@ -1,6 +1,6 @@
 # Component spec template
 
-A spec is the component's docs entry with every question below answered. It uses the nine H2s of the component page, in order (`component-docs` `references/doc-format.md`, Headings, in order), and adds required H3s and tables inside them. `component-docs` writes the prose, and `scripts/check-spec.mjs` fails a spec that leaves a question open. Add questions if your team needs them. Drop none.
+A spec is the component's docs entry with every question below answered. It uses the nine H2s of the component page, in order (`component-docs/references/doc-format.md`, Headings, in order), and adds required H3s and tables inside them. `component-docs` writes the prose, and `scripts/check-spec.mjs` fails a spec that leaves a question open. Add questions if your team needs them. Drop none.
 
 Contents
 

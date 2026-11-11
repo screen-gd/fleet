@@ -1,0 +1,136 @@
+{
+  "registrySha256": "febc439f599472894b499efe0982e8d44b76e50a5fc8ad6cc833f237172ca14f",
+  "mergedSourceChecks": [
+    {
+      "parentSkill": "pr",
+      "name": "file-pr",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "status": "unchanged"
+    },
+    {
+      "parentSkill": "bro",
+      "name": "wait-what",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "status": "unchanged"
+    },
+    {
+      "parentSkill": "explain",
+      "name": "why",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "latestRevision": "246bc508c139c5e036dfafea8978d31a7433279f",
+      "status": "unchanged"
+    },
+    {
+      "parentSkill": "emil-design-eng",
+      "name": "motion-design",
+      "repository": "LottieFiles/motion-design-skill",
+      "pinnedRevision": "f9a8a041b85185ee4881b3471d3415e939aac772",
+      "latestRevision": "f9a8a041b85185ee4881b3471d3415e939aac772",
+      "status": "unchanged"
+    }
+  ],
+  "candidateScanLimit": "Stock candidate scan covers skills/, systems/, pstack/skills/ in registered primary repositories; not a global inventory of existing uninstalled skills.",
+  "tasteChangeSummary": {
+    "versionFrom": "2.1.5",
+    "versionTo": "2.5.1",
+    "fileChanges": {
+      "A": 1625,
+      "M": 6,
+      "D": 33
+    },
+    "changedPathCount": 1664,
+    "removedSupportingPaths": [
+      "skills/taste-skill/README.md",
+      "skills/taste-skill/assets/app.css",
+      "skills/taste-skill/assets/base.css",
+      "skills/taste-skill/assets/base.js",
+      "skills/taste-skill/assets/charts.js",
+      "skills/taste-skill/assets/scenes/stage.css",
+      "skills/taste-skill/assets/scenes/stage.js",
+      "skills/taste-skill/evals/evals.json",
+      "skills/taste-skill/library/app.json",
+      "skills/taste-skill/library/directions.json",
+      "skills/taste-skill/library/heroes.json",
+      "skills/taste-skill/library/motions.json",
+      "skills/taste-skill/library/photos.json",
+      "skills/taste-skill/library/sections.json",
+      "skills/taste-skill/library/sites.json",
+      "skills/taste-skill/references/app-screens.md",
+      "skills/taste-skill/references/colour.md",
+      "skills/taste-skill/references/critique.md",
+      "skills/taste-skill/references/imagery.md",
+      "skills/taste-skill/references/layout.md",
+      "skills/taste-skill/references/research.md",
+      "skills/taste-skill/references/tells.md",
+      "skills/taste-skill/references/type.md",
+      "skills/taste-skill/scripts/assets.mjs",
+      "skills/taste-skill/scripts/draw.mjs",
+      "skills/taste-skill/scripts/inspect.mjs",
+      "skills/taste-skill/scripts/lib/app-draw.mjs",
+      "skills/taste-skill/scripts/lib/cdp.mjs",
+      "skills/taste-skill/scripts/lib/inspection-files.mjs",
+      "skills/taste-skill/scripts/lib/probe.mjs",
+      "skills/taste-skill/scripts/lib/rules.mjs",
+      "skills/taste-skill/scripts/lint.mjs",
+      "skills/taste-skill/scripts/scenes.mjs"
+    ],
+    "entrypointAdapted": true,
+    "locallyAdaptedOverlaps": [
+      "SKILL.md"
+    ],
+    "upstreamRetiredFilesStillPresentLocally": [
+      "assets/app.css",
+      "assets/base.css",
+      "assets/base.js",
+      "assets/charts.js",
+      "assets/scenes/stage.css",
+      "assets/scenes/stage.js",
+      "evals/evals.json",
+      "library/app.json",
+      "library/directions.json",
+      "library/heroes.json",
+      "library/motions.json",
+      "library/photos.json",
+      "library/sections.json",
+      "library/sites.json",
+      "README.md",
+      "references/app-screens.md",
+      "references/colour.md",
+      "references/critique.md",
+      "references/imagery.md",
+      "references/layout.md",
+      "references/research.md",
+      "references/tells.md",
+      "references/type.md",
+      "scripts/assets.mjs",
+      "scripts/draw.mjs",
+      "scripts/inspect.mjs",
+      "scripts/lib/app-draw.mjs",
+      "scripts/lib/cdp.mjs",
+      "scripts/lib/inspection-files.mjs",
+      "scripts/lib/probe.mjs",
+      "scripts/lib/rules.mjs",
+      "scripts/lint.mjs",
+      "scripts/scenes.mjs"
+    ]
+  },
+  "linkVerification": {
+    "exitCode": 0,
+    "skills": 116,
+    "discoveryPaths": 290
+  },
+  "checkerExitCode": 0,
+  "preservationVerification": {
+    "verifiedAt": "2026-11-10T23:17:12.478202+00:00",
+    "method": "SHA-256 snapshot of all existing tracked and non-ignored untracked files; pre-existing deleted paths stay deleted; dated audit outputs excluded.",
+    "existingFilesChanged": [],
+    "existingFilesDeleted": [],
+    "unexpectedNewFiles": [],
+    "registryUnchanged": true
+  }
+}

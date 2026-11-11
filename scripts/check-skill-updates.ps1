@@ -6,7 +6,9 @@ $ErrorActionPreference = 'Stop'
 $fleetRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $registry = Get-Content -Raw -LiteralPath (Join-Path $fleetRoot 'registry.json') | ConvertFrom-Json
 $cacheRoot = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.agents/fleet/upstream-cache'
+$localSkills = @($registry.skills | Where-Object { $_.origin -eq 'fleet-authored' -and -not $_.upstreamReference })
 $sources = @($registry.skills | ForEach-Object {
+    if ($_.origin -eq 'fleet-authored' -and -not $_.upstreamReference) { return }
     if ($_.upstreamReference -notmatch '^https://github\.com/(?<repo>[^/]+/[^/]+)/blob/(?<revision>[^/]+)/(?<path>.+/SKILL\.md)$') {
         throw "Unsupported upstream reference for $($_.name): $($_.upstreamReference)"
     }
@@ -35,6 +37,14 @@ function Read-Tree([string]$Cache, [string]$Revision) {
 }
 
 $results = [Collections.Generic.List[object]]::new()
+foreach ($skill in $localSkills) {
+    $results.Add([pscustomobject]@{
+        name = $skill.name
+        library = $skill.library
+        status = 'local-only'
+        reason = 'Fleet-authored; no upstream source.'
+    })
+}
 $repositories = [Collections.Generic.List[object]]::new()
 foreach ($group in ($sources | Group-Object repository)) {
     $repository = $group.Name
@@ -120,8 +130,9 @@ foreach ($group in ($sources | Group-Object repository)) {
 [pscustomobject]@{
     checkedAt = [DateTimeOffset]::UtcNow.ToString('o')
     registryPath = 'registry.json'
-    skillCount = $sources.Count
-    comparison = 'Pinned upstream skill directory versus current default-branch directory, including supporting files. Local adaptations are not compared or replaced. Motion stubs check their catalogue source only.'
+    skillCount = @($registry.skills).Count
+    upstreamSkillCount = $sources.Count
+    comparison = 'Pinned upstream skill directory versus current default-branch directory, including supporting files. Fleet-authored skills are local-only. Local adaptations are not compared or replaced. Motion stubs check their catalogue source only. Copied mergedFrom sources require a separate comparison.'
     counts = @($results | Group-Object status | Sort-Object Name | ForEach-Object {
         [pscustomobject]@{ status = $_.Name; count = $_.Count }
     })

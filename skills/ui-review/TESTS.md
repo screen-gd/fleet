@@ -1,6 +1,6 @@
 # Tests: UI review
 
-Setup, phrasing, the baseline and changing one thing per run are in `../TESTING.md`. The cases below run on one or two screens from your own product.
+Change one thing per run. The cases below run on one or two screens from your own product.
 
 Several cases use an invite dialog built with known defects. Its Cancel and Send invite buttons are both `type="submit"`, Cancel comes first, the role select remounts on error, and the form POSTs to `/api/invite`.
 

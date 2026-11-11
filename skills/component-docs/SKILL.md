@@ -1,6 +1,7 @@
 ---
 name: component-docs
-description: Use to write one component's documentation entry from its code, stories and real call sites, such as "document the button", "write docs for Select", "what states does Toast have", or usage rules for a new or changed component. Not for foundations or pages that span components, which no skill here writes, nor for changing the component, which is build-design-system.
+description: "Document one component from its code and call sites. Use when asked to document a component."
+disable-model-invocation: true
 ---
 
 # Component docs

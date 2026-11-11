@@ -58,8 +58,8 @@ Read these before you install. No script sends data anywhere except to the app U
 
 ## Check after changing
 
-From the skill folder, run `--self-test` on `check-system.mjs`, `check-spec.mjs`, `check-record.mjs`, `gen-docs.mjs`, `copy-check.mjs` and `oklch.mjs`, and `--self-test --root <playwright root>` on `probe.mjs` and `state-timeline.js`, then the cases in `TESTS.md` per `../TESTING.md`. At minimum, run Missing required input, Enforcement proves itself and Scope creep.
+From the skill folder, run `--self-test` on `check-system.mjs`, `check-spec.mjs`, `check-record.mjs`, `gen-docs.mjs`, `copy-check.mjs` and `oklch.mjs`, and `--self-test --root <playwright root>` on `probe.mjs` and `state-timeline.js`, then the cases in `TESTS.md`. At minimum, run Missing required input, Enforcement proves itself and Scope creep.
 
 ## Adapt this skill
 
-Use the interview prompt in `../ADAPTING.md` with this folder attached. Topics for this skill: where shared UI lives, with the framework, styling method and router; any token file or theme config other tools read; the docs site and the URL shape for system pages; the words for token roles and variants; the behavior library and test runner; the viewports and themes you ship; the screens you consider the app's best; which source wins when two token files disagree; and who confirms gates, and how fast.
+Adapt by interviewing the owner with this folder attached. Topics for this skill: where shared UI lives, with the framework, styling method and router; any token file or theme config other tools read; the docs site and the URL shape for system pages; the words for token roles and variants; the behavior library and test runner; the viewports and themes you ship; the screens you consider the app's best; which source wins when two token files disagree; and who confirms gates, and how fast.

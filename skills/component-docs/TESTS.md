@@ -1,6 +1,6 @@
 # Tests: component documentation
 
-Setup, phrasing, the baseline and changing one thing per run are in `../TESTING.md`. The cases below run on real material from your own system.
+Change one thing per run. The cases below run on real material from your own system.
 
 ## Baseline
 

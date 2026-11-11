@@ -169,7 +169,7 @@ Done when every file listed exists at its path and every rule names who confirme
 
 ## Component pages
 
-Every component page and its twin use the nine H2s and the Usage H3s of `component-docs` `references/doc-format.md` (Headings, in order), filled to `spec-template.md`, which holds the same skeleton when that skill is not installed. The page renders each section live: every variant value side by side, a matrix when two axes interact, one example per triggerable state, and each rule's Don't and Do pair labeled below it. The Props table is generated from the types by `scripts/props-table.mjs`, which `gen-docs.mjs` runs for every page whose registry entry names a source file, so keep `typescript` installed wherever the check runs. Older headings map per `spec-template.md` (Moving an older spec).
+Every component page and its twin use the nine H2s and the Usage H3s of `component-docs/references/doc-format.md` (Headings, in order), filled to `spec-template.md`, which holds the same skeleton when that skill is not installed. The page renders each section live: every variant value side by side, a matrix when two axes interact, one example per triggerable state, and each rule's Don't and Do pair labeled below it. The Props table is generated from the types by `scripts/props-table.mjs`, which `gen-docs.mjs` runs for every page whose registry entry names a source file, so keep `typescript` installed wherever the check runs. Older headings map per `spec-template.md` (Moving an older spec).
 
 Examples import from the same path product code uses. A copy of the component inside the docs folder is a defect, because it drifts on the first change. Render both the component and its source text from the one example file, so every code block on the page compiles.
 

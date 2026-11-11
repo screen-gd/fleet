@@ -1,6 +1,6 @@
 # Tests: design system boss
 
-Setup, how to phrase the ask and the baseline table are in `../TESTING.md`. Compare each case with the boss off and the five siblings installed. Most cases stop after triage, the Frame or the first step.
+Compare each case with the boss off and the five siblings installed. Most cases stop after triage, the Frame or the first step.
 
 The cases assume these practice repos, kept in git and shaped to your stack:
 

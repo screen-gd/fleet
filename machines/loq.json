@@ -2,11 +2,28 @@
   "name": "loq",
   "hostname": "WIN-8U11I6TEB8N",
   "platform": "windows",
-  "skillRoots": [".agents/skills", ".claude/skills"],
+  "skillRoots": [
+    ".agents/skills",
+    ".claude/skills"
+  ],
   "librarySkillRoots": {
-    "taste": [".codex/skills"],
-    "motion-catalogue": [".codex/skills"],
-    "arla6ka": [".codex/skills"]
+    "taste": [
+      ".codex/skills"
+    ],
+    "arla6ka": [
+      ".codex/skills"
+    ],
+    "tstack": [
+      ".codex/skills"
+    ],
+    "emil": [
+      ".codex/skills"
+    ]
   },
-  "instructionFiles": [".agents/AGENTS.md", ".codex/AGENTS.md", ".claude/CLAUDE.md", ".config/opencode/AGENTS.md"]
+  "instructionFiles": [
+    ".agents/AGENTS.md",
+    ".codex/AGENTS.md",
+    ".claude/CLAUDE.md",
+    ".config/opencode/AGENTS.md"
+  ]
 }

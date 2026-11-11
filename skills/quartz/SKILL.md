@@ -1,7 +1,7 @@
 ---
 name: quartz
+description: "Quartz design system rules. Use when building or checking UI in a project that uses Quartz."
 disable-model-invocation: true
-description: Quartz design system rules for this project's UI. Use when building or changing any screen, component, form or style, when porting an existing screen onto Quartz, or when checking UI against Quartz.
 ---
 
 # Quartz
