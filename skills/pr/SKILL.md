@@ -193,6 +193,8 @@ UI changes require before and after images. Changes to motion or timing also req
 
 Upload PR evidence to GitHub and embed or link the uploaded images and videos in the description. Keep PR-only screenshots, recordings, and other evidence outside the repository; never commit them, including under `.github/pr-assets/`. If uploading is unavailable, report the limitation rather than committing the evidence as a workaround.
 
+Every evidence link must open in the browser when clicked. Never host evidence as GitHub release assets: GitHub serves them as downloads. Use `github.com/user-attachments` uploads, or the `screen-gd/pr-assets` repository (outside the project repo) through its Pages URL, `https://screen-gd.github.io/pr-assets/<folder>/<file>`, which serves images and video inline. Raw URLs serve video as a download. Before posting, check each link with `curl -sI`: it needs an `image/*` or `video/*` content type and no `Content-Disposition: attachment`.
+
 Execution-based evidence is A-tier. Test results, console output. Show the exact test that now fails and passes, using pseudocode.
 
 ### Merge Danger

@@ -24,7 +24,7 @@ The marked block in `instructions/AGENTS.md` is the one place to edit the defaul
 - Screen's own: `site-visibility`, `reel-edit`.
 - Principles: the 14 essays in `docs/principles/` are plain files, not skills. Skills link to the ones they need.
 
-Screen's design preferences apply to every imported example: skeletons for loading, motion with a purpose and reduced-motion support, continuous motion or animated blur only on request.
+Screen's design preferences apply to every imported example: skeletons for loading, and motion with a purpose and reduced-motion support.
 
 ## Tools and delegation
 

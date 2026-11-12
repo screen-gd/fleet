@@ -5,6 +5,18 @@
   "selection": "Skills Screen uses or that match the product stack; trimmed 2026-11-11",
   "skills": [
     {
+      "name": "hill-climb",
+      "library": "hill-climb",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/hill-climb",
+      "origin": "pinned-upstream + Fleet Windows port",
+      "upstreamReference": "https://github.com/Bil0000/Hill-Climb/blob/12b207d360a9a87a0a021810009cc777f8caa113/skills/hill-climb/SKILL.md",
+      "auditedUpstreamRevision": "12b207d360a9a87a0a021810009cc777f8caa113",
+      "contentSha256": "fa917345b4790937329cf0a383e936569c8d3b5cb6ddbb8684f4b2521587536c",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
       "name": "diagnosing-bugs",
       "library": "matt",
       "tier": "S",
@@ -146,7 +158,7 @@
           "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/file-pr/SKILL.md"
         }
       ],
-      "contentSha256": "ecac32152b05df8c04b329f138ee6060a3f2d0e2e6b1a229702f37416714dc19",
+      "contentSha256": "fb1517e224121931cbe0fcd2ae7e1af684170366f776301d80e68cec1444cb9d",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -513,7 +525,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/animate/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "da95bcf62544b58e7735689b34dc02a48c4a021fd756e33760555bdf8830e7be"
+      "contentSha256": "c73781b5da83144308c78bb8e9286236b152f209569dba583e9b57f063f18c36"
     },
     {
       "name": "animate-expo",
@@ -525,7 +537,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/animate-expo/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "80975ccc63cfd42dc1a8d218fade5438119e941b6e64c7fa7c1991c10aa6570a"
+      "contentSha256": "2e40b6b9c7c39d06236697d2e7790a7b079fe41212cae1479c8c75198ffd3b9b"
     },
     {
       "name": "animation-performance",
@@ -537,7 +549,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/animation-performance/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "1cebf66cdbedb55d5a74a8fab5581e69decbe0f6508c384d055d61acaa85bb36"
+      "contentSha256": "6c57cad20bccef7d26b99573ae568b7fba2f5d32dfe5ef29d566fdf23ad898e4"
     },
     {
       "name": "animation-vocabulary",
@@ -549,7 +561,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/animation-vocabulary/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "5935599f26625150489dd14c198675595da101645fbb6ae149b625756dca16ff"
+      "contentSha256": "11f555ca255ea96b77881210b2b614b3f5b9fe5cd9f208d95862c023da0a4abe"
     },
     {
       "name": "apple-design",
@@ -561,7 +573,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/apple-design/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "1405da210d253c9417b227c81137d19eb66851849b779a7e175e68b67f345d18"
+      "contentSha256": "f27233c90e4dfde61fe0cd6fd0f9966f0630d208e3aec534fecc5ad7dc5e4847"
     },
     {
       "name": "ask-sonner",
@@ -573,7 +585,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/ask-sonner/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "765e20de66008f609d82a7a709011ad0819b77f603e126f78a58f9347f7782c3"
+      "contentSha256": "af27b635d3c59f8c74417c44252d2be6d65102bbe81e6699c98a09c74694c261"
     },
     {
       "name": "break-ui",
@@ -585,7 +597,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/break-ui/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "82973d06cfcc43a659a1100efd293e69137cce6930f2ec99212baedfdd936bce"
+      "contentSha256": "fe69b61d40ff4eaa1a0ca4d40692b5cf39c784ed02e29006e93e2d11f74c3d8b"
     },
     {
       "name": "choreograph",
@@ -597,7 +609,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/choreograph/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "ddc97638d91b018a219a877f733f0cb8ebacdb10779620f979066ed05a7a246b"
+      "contentSha256": "04e37829a041e8cc1d638cca0845d96ca64d4de95e7b3a438ba7be1cfc4f3de2"
     },
     {
       "name": "emil-design-eng",
@@ -615,7 +627,7 @@
           "upstreamReference": "https://github.com/LottieFiles/motion-design-skill/blob/f9a8a041b85185ee4881b3471d3415e939aac772/skills/motion-design/SKILL.md"
         }
       ],
-      "contentSha256": "4afb4bb283bbe9a03b0ad702c033e3282a2e8dfcdcb44aa4ad8e083e61fce1f7"
+      "contentSha256": "a769788e98117432bb0285d77f5fc01fce5422c55af5fd91b6e13cafd7cdae49"
     },
     {
       "name": "find-animation-opportunities",
@@ -627,7 +639,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/find-animation-opportunities/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "23debcb795e898ccb3da13c70b8d6915e1d6a37b742090d0f450f7e9b068c5fb"
+      "contentSha256": "5c78605b615eb9f1d62fc42fba3609e390a3602c477b072d36e5d32eed7e693b"
     },
     {
       "name": "improve-animations",
@@ -639,7 +651,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/improve-animations/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "626669a67afcbf468c513c894b9b22bbaf102f4571973b5de9bc47152e143fba"
+      "contentSha256": "70bf819dff2c405f8569901e351481541a21282b08abfc955adcb9f27ae98923"
     },
     {
       "name": "mobile-native",
@@ -651,7 +663,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/mobile-native/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "9b0662ee97ad157f4cfee3c819018e92bfc5a1a40f98177fe6ab4b23c9b8df89"
+      "contentSha256": "471fb7708ee5b62d6cb37f5e57f6c42b8f9828ca73d5e45722a0725cdd533488"
     },
     {
       "name": "pick-ui-library",
@@ -663,7 +675,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/pick-ui-library/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "c26cc63f4b05530fbc615f7419ba7e07914a287829501edbbf70c14a626c9031"
+      "contentSha256": "8bda11f71e9cfab3d320e81e7a10508a04f788cb30f80b2c3ea11c4677fcf19e"
     },
     {
       "name": "remove-animations",
@@ -675,7 +687,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/remove-animations/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "71afbed8e7ef3a46f17850b060a34ad7ccb7ed8541eea9bf31ae1bb3464cb3c4"
+      "contentSha256": "d7c9cc8bd579bb2d53ad35a2fed539fab3c0d1c2bdb5ea63acf1ad78c31b354f"
     },
     {
       "name": "review-animations",
@@ -687,7 +699,7 @@
       "upstreamReference": "https://github.com/emilkowalski/skills/blob/c8a79627b59d72d764d6ab6f2c87c09a48169833/skills/review-animations/SKILL.md",
       "auditedUpstreamRevision": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "aa5835b7e555520a14400fd3366f76c8a1231ff21a5349d0b0fc5b98237396c3"
+      "contentSha256": "7e1f5ec3aeae7f4c20728ad0d858dce1f21c4ab9f46549ebe21a0e70933ce795"
     },
     {
       "name": "bro",

@@ -10,7 +10,7 @@ disable-model-invocation: true
 
 Follow [Fleet's runtime rules](../../docs/agents/skill-runtime.md) and Screen's working preferences. Installation does not invoke this workflow. Browser inspection, screenshots and live testing require a request for browser work. Use the active runtime's tools; delegation, publishing and installing project dependencies require the task to authorize them. Continue the user's concrete task instead of returning a fixed introductory reply.
 
-Use static skeletons for loading. Continuous motion and blur animation require an explicit request. Give purposeful UI motion a reduced-motion fallback. Screen's layout, color and control styling preferences take precedence over examples here.
+Give purposeful UI motion a reduced-motion fallback. Screen's layout, color and control styling preferences take precedence over examples here.
 
 For alternative prototypes, use Fleet's existing [prototype](../prototype/SKILL.md) workflow; Emil's prototype skill is intentionally not installed.
 
