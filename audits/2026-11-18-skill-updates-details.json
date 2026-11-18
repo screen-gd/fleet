@@ -1,0 +1,398 @@
+{
+  "registrySha256": "17c68e9d41ff1541229d2c10cbf996f040172e47ea7a43c3cc2595f99ec08244",
+  "mergedSourceChecks": [
+    {
+      "parentSkill": "pr",
+      "name": "file-pr",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "latestRevision": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+      "status": "unchanged"
+    },
+    {
+      "parentSkill": "explain",
+      "name": "why",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "latestRevision": "93b916d4a1e806507e22f4716b352fa91f2b227e",
+      "status": "update-available",
+      "entrypointDiffRead": true,
+      "changedPaths": [
+        "M\tpstack/skills/why/SKILL.md",
+        "D\tpstack/skills/why/references/epistemics.md",
+        "D\tpstack/skills/why/references/investigator-prompt.md",
+        "D\tpstack/skills/why/references/source-playbook.md",
+        "D\tpstack/skills/why/references/sources/code-archaeology.md",
+        "D\tpstack/skills/why/references/sources/databricks.md",
+        "D\tpstack/skills/why/references/sources/datadog.md",
+        "D\tpstack/skills/why/references/sources/incident-postmortem.md",
+        "D\tpstack/skills/why/references/sources/linear.md",
+        "D\tpstack/skills/why/references/sources/notion.md",
+        "D\tpstack/skills/why/references/sources/sentry.md",
+        "D\tpstack/skills/why/references/sources/slack.md",
+        "D\tpstack/skills/why/references/synthesizer-prompt.md"
+      ]
+    },
+    {
+      "parentSkill": "emil-design-eng",
+      "name": "motion-design",
+      "repository": "LottieFiles/motion-design-skill",
+      "pinnedRevision": "f9a8a041b85185ee4881b3471d3415e939aac772",
+      "latestRevision": "2e1f3c052dd70c60b598413e2fc5d7704d9e9896",
+      "status": "update-available",
+      "entrypointDiffRead": true,
+      "changedPaths": [
+        "M\tskills/motion-design/SKILL.md",
+        "A\tskills/motion-design/reference/export-and-render.md"
+      ]
+    },
+    {
+      "parentSkill": "bro",
+      "name": "wait-what",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "latestRevision": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "status": "unchanged"
+    }
+  ],
+  "localAdaptationReview": [
+    {
+      "name": "build-design-system",
+      "touchedLocalAdaptations": [],
+      "missingTouchedLocalPaths": [
+        "SKILL.md"
+      ],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "component-docs",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "design-system-boss",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "migrate-design-system",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "token-mapping",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "ui-review",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "hill-climb",
+      "touchedLocalAdaptations": [
+        "scripts/climb.py"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "animate",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "animate-expo",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "animation-performance",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "animation-vocabulary",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "apple-design",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "ask-sonner",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "break-ui",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "choreograph",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "emil-design-eng",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "find-animation-opportunities",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "improve-animations",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "mobile-native",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "pick-ui-library",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "remove-animations",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "review-animations",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "taste-skill",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    },
+    {
+      "name": "council",
+      "touchedLocalAdaptations": [
+        "SKILL.md"
+      ],
+      "missingTouchedLocalPaths": [],
+      "scope": "entrypoint only for Taste; all touched paths otherwise"
+    }
+  ],
+  "supplementalPstackChecks": [
+    {
+      "name": "typescript-best-practices",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "latestRevision": "93b916d4a1e806507e22f4716b352fa91f2b227e",
+      "status": "unchanged",
+      "method": "Supplemental cached tree comparison to separately fetched HEAD; stock checker still failed.",
+      "changedPaths": [],
+      "locallyAdaptedEntrypoint": true
+    },
+    {
+      "name": "blast-radius",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "latestRevision": "93b916d4a1e806507e22f4716b352fa91f2b227e",
+      "status": "update-available",
+      "method": "Supplemental cached tree comparison to separately fetched HEAD; stock checker still failed.",
+      "entrypointDiffRead": true,
+      "diffError": "warning: lazy fetching disabled; some objects may not be available\nfatal: could not fetch 1f5c95140597b8aa42fadf165e1aa0bca01639ff from promisor remote\n",
+      "changedPaths": [
+        "pstack/skills/blast-radius/SKILL.md"
+      ],
+      "locallyAdaptedEntrypoint": true
+    },
+    {
+      "name": "recall",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "latestRevision": "93b916d4a1e806507e22f4716b352fa91f2b227e",
+      "status": "update-available",
+      "method": "Supplemental cached tree comparison to separately fetched HEAD; stock checker still failed.",
+      "entrypointDiffRead": true,
+      "diffError": "warning: lazy fetching disabled; some objects may not be available\nfatal: could not fetch a4ce69d2516715d7205867072d3e00d399fb3419 from promisor remote\n",
+      "changedPaths": [
+        "pstack/skills/recall/SKILL.md"
+      ],
+      "locallyAdaptedEntrypoint": true
+    },
+    {
+      "name": "unslop",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "latestRevision": "93b916d4a1e806507e22f4716b352fa91f2b227e",
+      "status": "update-available",
+      "method": "Supplemental cached tree comparison to separately fetched HEAD; stock checker still failed.",
+      "entrypointDiffRead": true,
+      "diffError": "warning: lazy fetching disabled; some objects may not be available\nfatal: could not fetch 583fe48499c8f8f71bd2deef4228d1f0129c03c7 from promisor remote\n",
+      "changedPaths": [
+        "pstack/skills/unslop/SKILL.md"
+      ],
+      "locallyAdaptedEntrypoint": true
+    },
+    {
+      "name": "explain",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "latestRevision": "93b916d4a1e806507e22f4716b352fa91f2b227e",
+      "status": "update-available",
+      "method": "Supplemental cached tree comparison to separately fetched HEAD; stock checker still failed.",
+      "entrypointDiffRead": true,
+      "diffError": "warning: lazy fetching disabled; some objects may not be available\nfatal: could not fetch dbddbecf2a911a5216c3a611f20bf95db809a938 from promisor remote\n",
+      "changedPaths": [
+        "pstack/skills/how/SKILL.md",
+        "pstack/skills/how/references/explainer-prompt.md",
+        "pstack/skills/how/references/explorer-prompt.md"
+      ],
+      "locallyAdaptedEntrypoint": true
+    },
+    {
+      "name": "bro",
+      "pinnedRevision": "195d9359bdc2890f83745df69927528ad4538406",
+      "latestRevision": "93b916d4a1e806507e22f4716b352fa91f2b227e",
+      "status": "unchanged",
+      "method": "Supplemental cached tree comparison to separately fetched HEAD; stock checker still failed.",
+      "changedPaths": [],
+      "locallyAdaptedEntrypoint": true
+    }
+  ],
+  "supplementalPstackCandidates": [
+    "pstack/skills/ketchup-video/SKILL.md",
+    "pstack/skills/statechart/SKILL.md"
+  ],
+  "supplementalPrimaryCounts": {
+    "update-available": 28,
+    "unchanged": 34,
+    "local-only": 2
+  },
+  "note": "Raw stock checker returned 24 updates, 32 unchanged, six fetch failures and two local-only. Supplemental comparison against separately fetched current pstack HEAD resolves those six to four updates and two unchanged. Stock checker failure remains recorded.",
+  "linkVerification": {
+    "skillCount": 64,
+    "expectedPaths": 164,
+    "passedPaths": 161,
+    "failedPaths": [
+      {
+        "path": "C:\\Users\\Administrator\\.agents\\skills\\build-design-system",
+        "target": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+        "expected": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+        "entrypointExists": false
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\skills\\build-design-system",
+        "target": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+        "expected": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+        "entrypointExists": false
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.claude\\skills\\build-design-system",
+        "target": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+        "expected": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+        "entrypointExists": false
+      }
+    ],
+    "instructionChecks": [
+      {
+        "path": "C:\\Users\\Administrator\\.agents\\AGENTS.md",
+        "matches": true
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.codex\\AGENTS.md",
+        "matches": true
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.claude\\CLAUDE.md",
+        "matches": true
+      },
+      {
+        "path": "C:\\Users\\Administrator\\.config\\opencode\\AGENTS.md",
+        "matches": true
+      }
+    ]
+  },
+  "checkerAttempts": [
+    {
+      "path": "audits/2026-11-18-skill-updates-20261118-031714-429.json",
+      "exitCode": 1
+    },
+    {
+      "path": "audits/2026-11-18-skill-updates.json",
+      "exitCode": 1
+    }
+  ],
+  "candidateCount": 8,
+  "preservationVerification": {
+    "method": "SHA-256 snapshot of existing tracked and non-ignored untracked files; dated audit outputs excluded; pre-existing deletions preserved.",
+    "changedExistingFiles": [],
+    "deletedExistingFiles": [],
+    "unexpectedAddedFiles": [],
+    "registryUnchanged": true,
+    "verifiedAt": "2026-11-17T23:22:25.927403+00:00"
+  }
+}

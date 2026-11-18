@@ -63,8 +63,13 @@ foreach ($group in ($sources | Group-Object repository)) {
         $pins = @($group.Group.skill.auditedUpstreamRevision | Sort-Object -Unique)
         foreach ($pin in $pins) {
             if (-not $trees.ContainsKey($pin)) {
-                Invoke-Git @('--git-dir', $cache, 'fetch', '--quiet', '--depth=1', '--filter=blob:none', $url, $pin) | Out-Null
-                $trees[$pin] = Read-Tree $cache $pin
+                # A pinned tree is immutable. Reuse a complete cached tree when
+                # the host no longer reliably serves fetches of an older SHA.
+                try { $trees[$pin] = Read-Tree $cache $pin }
+                catch {
+                    Invoke-Git @('--git-dir', $cache, 'fetch', '--quiet', '--depth=1', '--filter=blob:none', $url, $pin) | Out-Null
+                    $trees[$pin] = Read-Tree $cache $pin
+                }
             }
         }
         foreach ($source in $group.Group) {

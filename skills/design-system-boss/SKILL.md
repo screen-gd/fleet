@@ -2,6 +2,8 @@
 name: design-system-boss
 description: "Route a vague whole-app design system request. Use for asks like \"our UI is a mess\"."
 disable-model-invocation: true
+metadata:
+  summary: Runs the others
 ---
 
 # Design system boss

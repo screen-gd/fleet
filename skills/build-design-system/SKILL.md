@@ -2,6 +2,8 @@
 name: build-design-system
 description: "Build a design system from an app's existing UI. Use when asked to extract tokens or start a design system."
 disable-model-invocation: true
+metadata:
+  summary: Builds a system
 ---
 
 # Build a design system

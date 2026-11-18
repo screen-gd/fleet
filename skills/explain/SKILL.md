@@ -12,13 +12,13 @@ The question is either **how** (what the code does: flow, architecture, ownershi
 
 ## How it works
 
-1. Find the entry point and follow the data or calls far enough to answer the question. Consult domain docs only when they explain a relevant convention.
+1. State your interpretation when scope is ambiguous, then explore. Find the entry point and follow the data or calls far enough to answer the question. Consult domain docs only when they explain a relevant convention.
 2. Explain what triggers the behavior, what decisions it makes, and where the result goes. Cite the few files that support the answer.
 3. If a critique was requested, report concrete weaknesses separately from the explanation, with impact and evidence. Use `references/critique-rubric.md` only for a substantial architecture critique.
 
 ## Why it is this way
 
-1. Read the relevant current source, nearby comments, Git history, and associated issues or decisions. Start with the narrow record likely to answer the question.
+1. Read the relevant current source for orientation, then the commits and PR discussions that introduced the target and later changes. Use the authors' recorded reasons for motivation. Follow associated issues or decisions when the trail is thin.
 2. Discover additional authorized service sources through Executor when they materially help. Use the actual repository host and tools; do not assume every project has GitHub, Slack, or an observability account.
 3. Distinguish documented motivation from an inference based on the implementation. Keep contradictory evidence and state what could not be checked. For a substantial investigation, consult `references/epistemics.md` for confidence labels and citation checks.
 4. Explain the constraint, the chosen tradeoff, the rejected alternatives when documented, and why the current shape follows. Cite the source or commit.

@@ -2,6 +2,8 @@
 name: migrate-design-system
 description: "Move an app onto an existing design system. Use for a migration, rollout or adoption audit."
 disable-model-invocation: true
+metadata:
+  summary: Migrates onto it
 ---
 
 # Migrate to a design system

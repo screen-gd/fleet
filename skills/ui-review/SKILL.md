@@ -2,6 +2,8 @@
 name: ui-review
 description: "Critique a screen or flow, accessibility included, and rank what is broken. Use when asked to review UI."
 disable-model-invocation: true
+metadata:
+  summary: Reviews a screen
 ---
 
 # UI review

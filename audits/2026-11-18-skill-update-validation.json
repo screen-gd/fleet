@@ -1,0 +1,43 @@
+[
+  {
+    "check": "registry and invocation preservation",
+    "status": "pass",
+    "detail": "64 entries, tiers, invocation policies, descriptions, exclusions and client metadata preserved; no entrypoint hooks"
+  },
+  {
+    "check": "content fingerprints",
+    "status": "pass",
+    "detail": "64 content fingerprints match actual files"
+  },
+  {
+    "check": "existing files and PR adaptations",
+    "status": "pass",
+    "detail": "All existing skill files retained; PR/review/default routing and local-only skills unchanged"
+  },
+  {
+    "check": "Taste syntax and data",
+    "status": "pass",
+    "detail": "166 JS modules parse; 138 JSON files parse"
+  },
+  {
+    "check": "Taste CLI behavior without a browser",
+    "status": "pass",
+    "detail": "New website deal and hero selection work; retained app route writes a valid sheet; copy lint accepts clean copy and rejects stock copy; all state stays in temporary fixture"
+  },
+  {
+    "check": "Hill-Climb real Git HEAD recovery regression",
+    "status": "pass",
+    "detail": {
+      "measurement": {
+        "beforeRestored": false,
+        "afterRestored": true,
+        "afterResult": "broke"
+      },
+      "guard": {
+        "beforeRestored": false,
+        "afterRestored": true,
+        "afterResult": "undone"
+      }
+    }
+  }
+]

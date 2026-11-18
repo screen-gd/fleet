@@ -2,6 +2,8 @@
 name: component-docs
 description: "Document one component from its code and call sites. Use when asked to document a component."
 disable-model-invocation: true
+metadata:
+  summary: Documents a component
 ---
 
 # Component docs

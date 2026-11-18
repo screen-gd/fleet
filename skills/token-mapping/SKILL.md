@@ -2,6 +2,8 @@
 name: token-mapping
 description: "Report how hardcoded styles map to design tokens. Use for a token audit. Read-only."
 disable-model-invocation: true
+metadata:
+  summary: Maps values to tokens
 ---
 
 # Token mapping
