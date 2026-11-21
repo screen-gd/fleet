@@ -1,0 +1,2133 @@
+{
+  "checkedAt": "2026-11-03T23:15:07.020004+00:00",
+  "registryPath": "registry.json",
+  "registrySha256": "1c6f46d97b03a232acd96325dfc61e6cb70cce53bbcc96fe37655bc7a178b015",
+  "registrySkillCount": 103,
+  "checker": {
+    "command": "pwsh.exe -NoProfile -File ./scripts/check-skill-updates.ps1",
+    "exitCode": 1,
+    "emittedJson": false,
+    "error": "Unsupported upstream reference for site-visibility: (empty). The checker aborted before any source fetch; reel-edit also has no upstream reference."
+  },
+  "linkVerification": {
+    "command": "pwsh.exe -NoProfile -File ./scripts/sync-skills.ps1 -Machine loq -Check",
+    "exitCode": 0,
+    "skillCount": 103,
+    "discoveryPathCount": 250
+  },
+  "supplemental": {
+    "status": "complete",
+    "method": "Read-only Git tree comparisons using the current registry; primary and copied mergedFrom sources are separate. Linked-only sources skipped. Candidate scan includes .claude/skills.",
+    "upstreamPrimaryCount": 101,
+    "copiedMergedSourceCount": 4,
+    "completedAt": "2026-11-03T23:16:14.733698+00:00"
+  },
+  "skillCount": 103,
+  "counts": [
+    {
+      "status": "local-only",
+      "count": 2
+    },
+    {
+      "status": "retained-retired",
+      "count": 2
+    },
+    {
+      "status": "unchanged",
+      "count": 64
+    },
+    {
+      "status": "update-available",
+      "count": 35
+    }
+  ],
+  "repositories": [
+    {
+      "repository": "Leonxlnx/imagegen-skills",
+      "latestRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "latestCommitAt": "2026-10-19T07:44:06+02:00",
+      "newEntrypoints": [],
+      "error": null
+    },
+    {
+      "repository": "Leonxlnx/taste-skill",
+      "latestRevision": "12af471f627f866411b4bd785b19646d3672784c",
+      "latestCommitAt": "2026-10-25T01:42:19+02:00",
+      "newEntrypoints": [],
+      "error": null
+    },
+    {
+      "repository": "Leonxlnx/taste-skill-classics",
+      "latestRevision": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "latestCommitAt": "2026-10-19T23:51:34+02:00",
+      "newEntrypoints": [],
+      "error": null
+    },
+    {
+      "repository": "LottieFiles/motion-design-skill",
+      "latestRevision": "f9a8a041b85185ee4881b3471d3415e939aac772",
+      "latestCommitAt": "2026-05-18T20:30:13+09:00",
+      "newEntrypoints": [],
+      "error": null
+    },
+    {
+      "repository": "arla6ka/design.how",
+      "latestRevision": "c122e2ec420986a474875f22f7508b6d173204af",
+      "latestCommitAt": "2026-11-03T07:50:19-08:00",
+      "newEntrypoints": [
+        "systems/sodium/SKILL.md"
+      ],
+      "error": null
+    },
+    {
+      "repository": "cursor/plugins",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "latestCommitAt": "2026-11-03T11:48:13-08:00",
+      "newEntrypoints": [
+        "pstack/skills/ketchup-video/SKILL.md",
+        "pstack/skills/statechart/SKILL.md"
+      ],
+      "error": null
+    },
+    {
+      "repository": "emilkowalski/skill",
+      "latestRevision": "f1090bec277140d02ed202440185ad9d02ac1490",
+      "latestCommitAt": "2026-11-02T10:21:52+01:00",
+      "newEntrypoints": [
+        "skills/remove-animations/SKILL.md"
+      ],
+      "error": null
+    },
+    {
+      "repository": "heydamir/unslop",
+      "latestRevision": "a6f121eee5f29c2f74976b75456feae8b66afb3a",
+      "latestCommitAt": "2026-11-01T19:46:09+03:00",
+      "newEntrypoints": [],
+      "error": null
+    },
+    {
+      "repository": "mattpocock/skills",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "latestCommitAt": "2026-10-31T14:23:30Z",
+      "newEntrypoints": [
+        "skills/in-progress/software-factory/SKILL.md"
+      ],
+      "error": null
+    },
+    {
+      "repository": "pbakaus/impeccable",
+      "latestRevision": "9fadc41729c38fd47d7ae622b501558653f9d2e9",
+      "latestCommitAt": "2026-11-02T14:38:11-08:00",
+      "newEntrypoints": [],
+      "error": null
+    },
+    {
+      "repository": "podo/design-agent-skills",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "latestCommitAt": "2026-10-27T11:15:11+02:00",
+      "newEntrypoints": [
+        "skills/anatomy/SKILL.md",
+        "skills/building-components/SKILL.md",
+        "skills/dimensional-drawing/SKILL.md",
+        "skills/hallmark/SKILL.md",
+        "skills/html-ppt/SKILL.md",
+        "skills/huashu-art-motion/SKILL.md",
+        "skills/humanize-ppt/SKILL.md",
+        "skills/kami/SKILL.md",
+        "skills/magic-ui/SKILL.md",
+        "skills/motion/SKILL.md",
+        "skills/oil-motion/SKILL.md",
+        "skills/scroll-world/SKILL.md",
+        "skills/wpds/SKILL.md"
+      ],
+      "error": null
+    },
+    {
+      "repository": "t3dotgg/tstack",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "latestCommitAt": "2026-10-27T19:38:02-07:00",
+      "newEntrypoints": [],
+      "error": null
+    }
+  ],
+  "skills": [
+    {
+      "name": "site-visibility",
+      "library": "fleet",
+      "status": "local-only",
+      "reason": "Fleet-authored; no upstream"
+    },
+    {
+      "name": "reel-edit",
+      "library": "fleet",
+      "status": "local-only",
+      "reason": "Fleet-authored; no upstream"
+    },
+    {
+      "name": "brandkit",
+      "library": "taste",
+      "repository": "Leonxlnx/imagegen-skills",
+      "pinnedRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "upstreamDirectory": "skills/brandkit",
+      "entrypoint": "skills/brandkit/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/Leonxlnx/imagegen-skills/compare/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e...beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e"
+    },
+    {
+      "name": "image-to-code-skill",
+      "library": "taste",
+      "repository": "Leonxlnx/imagegen-skills",
+      "pinnedRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "upstreamDirectory": "skills/image-to-code",
+      "entrypoint": "skills/image-to-code/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/Leonxlnx/imagegen-skills/compare/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e...beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e"
+    },
+    {
+      "name": "imagegen-frontend-mobile",
+      "library": "taste",
+      "repository": "Leonxlnx/imagegen-skills",
+      "pinnedRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "upstreamDirectory": "skills/imagegen-frontend-mobile",
+      "entrypoint": "skills/imagegen-frontend-mobile/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/Leonxlnx/imagegen-skills/compare/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e...beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e"
+    },
+    {
+      "name": "imagegen-frontend-web",
+      "library": "taste",
+      "repository": "Leonxlnx/imagegen-skills",
+      "pinnedRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "upstreamDirectory": "skills/imagegen-frontend-web",
+      "entrypoint": "skills/imagegen-frontend-web/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/Leonxlnx/imagegen-skills/compare/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e...beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e"
+    },
+    {
+      "name": "output-skill",
+      "library": "taste",
+      "repository": "Leonxlnx/taste-skill",
+      "pinnedRevision": "a60a36dc2bb3bb77ccf17f2f62041f5ca8a458b9",
+      "upstreamDirectory": "skills/output-skill",
+      "entrypoint": "skills/output-skill/SKILL.md",
+      "role": "primary",
+      "status": "retained-retired",
+      "latestRevision": "12af471f627f866411b4bd785b19646d3672784c",
+      "changedPaths": [
+        "skills/output-skill/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/Leonxlnx/taste-skill/compare/a60a36dc2bb3bb77ccf17f2f62041f5ca8a458b9...12af471f627f866411b4bd785b19646d3672784c"
+    },
+    {
+      "name": "redesign-skill",
+      "library": "taste",
+      "repository": "Leonxlnx/taste-skill",
+      "pinnedRevision": "a60a36dc2bb3bb77ccf17f2f62041f5ca8a458b9",
+      "upstreamDirectory": "skills/redesign-skill",
+      "entrypoint": "skills/redesign-skill/SKILL.md",
+      "role": "primary",
+      "status": "retained-retired",
+      "latestRevision": "12af471f627f866411b4bd785b19646d3672784c",
+      "changedPaths": [
+        "skills/redesign-skill/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/Leonxlnx/taste-skill/compare/a60a36dc2bb3bb77ccf17f2f62041f5ca8a458b9...12af471f627f866411b4bd785b19646d3672784c"
+    },
+    {
+      "name": "taste-skill",
+      "library": "taste",
+      "repository": "Leonxlnx/taste-skill",
+      "pinnedRevision": "6010f91a9935f1c167dfc500fb1a475681892e6b",
+      "upstreamDirectory": "skills/taste-skill",
+      "entrypoint": "skills/taste-skill/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "12af471f627f866411b4bd785b19646d3672784c",
+      "changedPaths": [
+        "skills/taste-skill/SKILL.md",
+        "skills/taste-skill/assets/charts.js",
+        "skills/taste-skill/assets/scenes/stage.js",
+        "skills/taste-skill/library/type.json",
+        "skills/taste-skill/scripts/inspect.mjs",
+        "skills/taste-skill/scripts/lib/inspection-files.mjs",
+        "skills/taste-skill/scripts/lib/probe.mjs",
+        "skills/taste-skill/scripts/lib/rules.mjs"
+      ],
+      "compareUrl": "https://github.com/Leonxlnx/taste-skill/compare/6010f91a9935f1c167dfc500fb1a475681892e6b...12af471f627f866411b4bd785b19646d3672784c"
+    },
+    {
+      "name": "minimalist-skill",
+      "library": "taste",
+      "repository": "Leonxlnx/taste-skill-classics",
+      "pinnedRevision": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "upstreamDirectory": "skills/minimalist-skill",
+      "entrypoint": "skills/minimalist-skill/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/Leonxlnx/taste-skill-classics/compare/5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305...5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305"
+    },
+    {
+      "name": "build-design-system",
+      "library": "arla6ka",
+      "repository": "arla6ka/design.how",
+      "pinnedRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "upstreamDirectory": "skills/build-design-system",
+      "entrypoint": "skills/build-design-system/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "c122e2ec420986a474875f22f7508b6d173204af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/arla6ka/design.how/compare/840a386938a616bff48342dc94a966ebe7d91a97...c122e2ec420986a474875f22f7508b6d173204af"
+    },
+    {
+      "name": "component-docs",
+      "library": "arla6ka",
+      "repository": "arla6ka/design.how",
+      "pinnedRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "upstreamDirectory": "skills/component-docs",
+      "entrypoint": "skills/component-docs/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "c122e2ec420986a474875f22f7508b6d173204af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/arla6ka/design.how/compare/840a386938a616bff48342dc94a966ebe7d91a97...c122e2ec420986a474875f22f7508b6d173204af"
+    },
+    {
+      "name": "design-system-boss",
+      "library": "arla6ka",
+      "repository": "arla6ka/design.how",
+      "pinnedRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "upstreamDirectory": "skills/design-system-boss",
+      "entrypoint": "skills/design-system-boss/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "c122e2ec420986a474875f22f7508b6d173204af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/arla6ka/design.how/compare/840a386938a616bff48342dc94a966ebe7d91a97...c122e2ec420986a474875f22f7508b6d173204af"
+    },
+    {
+      "name": "migrate-design-system",
+      "library": "arla6ka",
+      "repository": "arla6ka/design.how",
+      "pinnedRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "upstreamDirectory": "skills/migrate-design-system",
+      "entrypoint": "skills/migrate-design-system/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "c122e2ec420986a474875f22f7508b6d173204af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/arla6ka/design.how/compare/840a386938a616bff48342dc94a966ebe7d91a97...c122e2ec420986a474875f22f7508b6d173204af"
+    },
+    {
+      "name": "token-mapping",
+      "library": "arla6ka",
+      "repository": "arla6ka/design.how",
+      "pinnedRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "upstreamDirectory": "skills/token-mapping",
+      "entrypoint": "skills/token-mapping/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "c122e2ec420986a474875f22f7508b6d173204af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/arla6ka/design.how/compare/840a386938a616bff48342dc94a966ebe7d91a97...c122e2ec420986a474875f22f7508b6d173204af"
+    },
+    {
+      "name": "ui-review",
+      "library": "arla6ka",
+      "repository": "arla6ka/design.how",
+      "pinnedRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "upstreamDirectory": "skills/ui-review",
+      "entrypoint": "skills/ui-review/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "c122e2ec420986a474875f22f7508b6d173204af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/arla6ka/design.how/compare/840a386938a616bff48342dc94a966ebe7d91a97...c122e2ec420986a474875f22f7508b6d173204af"
+    },
+    {
+      "name": "lime",
+      "library": "arla6ka",
+      "repository": "arla6ka/design.how",
+      "pinnedRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "upstreamDirectory": "systems/lime",
+      "entrypoint": "systems/lime/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "c122e2ec420986a474875f22f7508b6d173204af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/arla6ka/design.how/compare/840a386938a616bff48342dc94a966ebe7d91a97...c122e2ec420986a474875f22f7508b6d173204af"
+    },
+    {
+      "name": "quartz",
+      "library": "arla6ka",
+      "repository": "arla6ka/design.how",
+      "pinnedRevision": "840a386938a616bff48342dc94a966ebe7d91a97",
+      "upstreamDirectory": "systems/quartz",
+      "entrypoint": "systems/quartz/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "c122e2ec420986a474875f22f7508b6d173204af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/arla6ka/design.how/compare/840a386938a616bff48342dc94a966ebe7d91a97...c122e2ec420986a474875f22f7508b6d173204af"
+    },
+    {
+      "name": "typescript-best-practices",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/typescript-best-practices",
+      "entrypoint": "pstack/skills/typescript-best-practices/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "blast-radius",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/blast-radius",
+      "entrypoint": "pstack/skills/blast-radius/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "recall",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/recall",
+      "entrypoint": "pstack/skills/recall/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "automate-me",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/automate-me",
+      "entrypoint": "pstack/skills/automate-me/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-boundary-discipline",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-boundary-discipline",
+      "entrypoint": "pstack/skills/principle-boundary-discipline/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-type-system-discipline",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-type-system-discipline",
+      "entrypoint": "pstack/skills/principle-type-system-discipline/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-separate-before-serializing-shared-state",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-separate-before-serializing-shared-state",
+      "entrypoint": "pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-experience-first",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-experience-first",
+      "entrypoint": "pstack/skills/principle-experience-first/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "unslop",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/unslop",
+      "entrypoint": "pstack/skills/unslop/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-guard-the-context-window",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-guard-the-context-window",
+      "entrypoint": "pstack/skills/principle-guard-the-context-window/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-prove-it-works",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-prove-it-works",
+      "entrypoint": "pstack/skills/principle-prove-it-works/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-make-operations-idempotent",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-make-operations-idempotent",
+      "entrypoint": "pstack/skills/principle-make-operations-idempotent/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-laziness-protocol",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-laziness-protocol",
+      "entrypoint": "pstack/skills/principle-laziness-protocol/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "arena",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/arena",
+      "entrypoint": "pstack/skills/arena/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [
+        "pstack/skills/arena/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "swarm",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/swarm",
+      "entrypoint": "pstack/skills/swarm/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [
+        "pstack/skills/swarm/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-never-block-on-the-human",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-never-block-on-the-human",
+      "entrypoint": "pstack/skills/principle-never-block-on-the-human/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-migrate-callers-then-delete-legacy-apis",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-migrate-callers-then-delete-legacy-apis",
+      "entrypoint": "pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-foundational-thinking",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-foundational-thinking",
+      "entrypoint": "pstack/skills/principle-foundational-thinking/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-outcome-oriented-execution",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-outcome-oriented-execution",
+      "entrypoint": "pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-redesign-from-first-principles",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-redesign-from-first-principles",
+      "entrypoint": "pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "principle-sequence-verifiable-units",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/principle-sequence-verifiable-units",
+      "entrypoint": "pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "figure-it-out",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/figure-it-out",
+      "entrypoint": "pstack/skills/figure-it-out/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "show-me-your-work",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/show-me-your-work",
+      "entrypoint": "pstack/skills/show-me-your-work/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "bro",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "195d9359bdc2890f83745df69927528ad4538406",
+      "upstreamDirectory": "pstack/skills/bro",
+      "entrypoint": "pstack/skills/bro/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/195d9359bdc2890f83745df69927528ad4538406...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "poteto-mode",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/poteto-mode",
+      "entrypoint": "pstack/skills/poteto-mode/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [
+        "pstack/skills/poteto-mode/SKILL.md",
+        "pstack/skills/poteto-mode/playbooks/autonomous-run.md",
+        "pstack/skills/poteto-mode/playbooks/autopilot-full.md",
+        "pstack/skills/poteto-mode/playbooks/autopilot-stack.md",
+        "pstack/skills/poteto-mode/playbooks/babysit.md",
+        "pstack/skills/poteto-mode/playbooks/multi-phase-plan.md",
+        "pstack/skills/poteto-mode/playbooks/opening-a-pr.md",
+        "pstack/skills/poteto-mode/playbooks/orchestrate.md",
+        "pstack/skills/poteto-mode/scripts/check-plan.mjs",
+        "pstack/skills/poteto-mode/scripts/check-plan.test.ts",
+        "pstack/skills/poteto-mode/scripts/orch/orch.test.ts",
+        "pstack/skills/poteto-mode/scripts/orch/orch.ts",
+        "pstack/skills/poteto-mode/scripts/orch/store.ts",
+        "pstack/skills/poteto-mode/scripts/package.json",
+        "pstack/skills/poteto-mode/scripts/watch-pr/github.test.ts",
+        "pstack/skills/poteto-mode/scripts/watch-pr/github.ts",
+        "pstack/skills/poteto-mode/scripts/watch-pr/policy.test.ts",
+        "pstack/skills/poteto-mode/scripts/watch-pr/policy.ts",
+        "pstack/skills/poteto-mode/scripts/watch-pr/types.ts",
+        "pstack/skills/poteto-mode/scripts/worktree-audit.sh"
+      ],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "explain",
+      "library": "pstack",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/how",
+      "entrypoint": "pstack/skills/how/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "motion",
+      "library": "motion-catalogue",
+      "repository": "emilkowalski/skill",
+      "pinnedRevision": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstreamDirectory": "skills/emil-design-eng",
+      "entrypoint": "skills/emil-design-eng/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "f1090bec277140d02ed202440185ad9d02ac1490",
+      "changedPaths": [
+        "skills/emil-design-eng/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/emilkowalski/skill/compare/2d228630ba1446365f614a108cb8252f1feda202...f1090bec277140d02ed202440185ad9d02ac1490"
+    },
+    {
+      "name": "unslop-design",
+      "library": "heydamir",
+      "repository": "heydamir/unslop",
+      "pinnedRevision": "4652254daff586ff4739849395a127b56f7f8cc7",
+      "upstreamDirectory": "skills/unslop",
+      "entrypoint": "skills/unslop/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "a6f121eee5f29c2f74976b75456feae8b66afb3a",
+      "changedPaths": [
+        "skills/unslop/SKILL.md",
+        "skills/unslop/agents/openai.yaml",
+        "skills/unslop/scripts/snapshot.mjs",
+        "skills/unslop/scripts/story.mjs"
+      ],
+      "compareUrl": "https://github.com/heydamir/unslop/compare/4652254daff586ff4739849395a127b56f7f8cc7...a6f121eee5f29c2f74976b75456feae8b66afb3a"
+    },
+    {
+      "name": "diagnosing-bugs",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/diagnosing-bugs",
+      "entrypoint": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "handoff",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/productivity/handoff",
+      "entrypoint": "skills/productivity/handoff/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "writing-for-agents",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/productivity/writing-for-agents",
+      "entrypoint": "skills/productivity/writing-for-agents/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "ask-matt",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/ask-matt",
+      "entrypoint": "skills/engineering/ask-matt/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "code-review",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/code-review",
+      "entrypoint": "skills/engineering/code-review/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [
+        "skills/engineering/code-review/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "prototype",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/prototype",
+      "entrypoint": "skills/engineering/prototype/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "research",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/research",
+      "entrypoint": "skills/engineering/research/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [
+        "skills/engineering/research/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "retro",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/retro",
+      "entrypoint": "skills/engineering/retro/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "domain-modeling",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/domain-modeling",
+      "entrypoint": "skills/engineering/domain-modeling/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "pr",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/pr",
+      "entrypoint": "skills/engineering/pr/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "codebase-design",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/codebase-design",
+      "entrypoint": "skills/engineering/codebase-design/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [
+        "skills/engineering/codebase-design/DESIGN-IT-TWICE.md"
+      ],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "implement",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/implement",
+      "entrypoint": "skills/engineering/implement/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "tdd",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/tdd",
+      "entrypoint": "skills/engineering/tdd/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/improve-codebase-architecture",
+      "entrypoint": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [
+        "skills/engineering/improve-codebase-architecture/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "setup-matt-pocock-skills",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/setup-matt-pocock-skills",
+      "entrypoint": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [
+        "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+        "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md"
+      ],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "to-spec",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/to-spec",
+      "entrypoint": "skills/engineering/to-spec/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "to-tickets",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/to-tickets",
+      "entrypoint": "skills/engineering/to-tickets/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "triage",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/triage",
+      "entrypoint": "skills/engineering/triage/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "grill-with-docs",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/grill-with-docs",
+      "entrypoint": "skills/engineering/grill-with-docs/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "setup-pre-commit",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/misc/setup-pre-commit",
+      "entrypoint": "skills/misc/setup-pre-commit/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "wizard",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/wizard",
+      "entrypoint": "skills/engineering/wizard/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "grilling",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/productivity/grilling",
+      "entrypoint": "skills/productivity/grilling/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [
+        "skills/productivity/grilling/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "teach",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/productivity/teach",
+      "entrypoint": "skills/productivity/teach/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "wayfinder",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/wayfinder",
+      "entrypoint": "skills/engineering/wayfinder/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [
+        "skills/engineering/wayfinder/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "grill-me",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/productivity/grill-me",
+      "entrypoint": "skills/productivity/grill-me/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "implement-spec",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/engineering/implement-spec",
+      "entrypoint": "skills/engineering/implement-spec/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [
+        "skills/engineering/implement-spec/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "loop-me",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/in-progress/loop-me",
+      "entrypoint": "skills/in-progress/loop-me/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "setup-ts-deep-modules",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/in-progress/setup-ts-deep-modules",
+      "entrypoint": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "to-questionnaire",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/productivity/to-questionnaire",
+      "entrypoint": "skills/productivity/to-questionnaire/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "claude-handoff",
+      "library": "matt",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/in-progress/claude-handoff",
+      "entrypoint": "skills/in-progress/claude-handoff/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "impeccable",
+      "library": "impeccable",
+      "repository": "pbakaus/impeccable",
+      "pinnedRevision": "989c484c091d26f10fa102767eefc0da2e62ec67",
+      "upstreamDirectory": ".claude/skills/impeccable",
+      "entrypoint": ".claude/skills/impeccable/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "9fadc41729c38fd47d7ae622b501558653f9d2e9",
+      "changedPaths": [
+        ".claude/skills/impeccable/SKILL.md",
+        ".claude/skills/impeccable/reference/degraded/asset-producer.md",
+        ".claude/skills/impeccable/reference/degraded/documenter.md",
+        ".claude/skills/impeccable/reference/degraded/finish-reviewer.md",
+        ".claude/skills/impeccable/reference/degraded/manual-edit-applier.md",
+        ".claude/skills/impeccable/reference/hooks.md",
+        ".claude/skills/impeccable/reference/live.md",
+        ".claude/skills/impeccable/reference/new-work.md",
+        ".claude/skills/impeccable/scripts/VERSION",
+        ".claude/skills/impeccable/scripts/engine-checksums.txt",
+        ".claude/skills/impeccable/scripts/impeccable",
+        ".claude/skills/impeccable/scripts/impeccable.cmd",
+        ".claude/skills/impeccable/scripts/live-browser.js"
+      ],
+      "compareUrl": "https://github.com/pbakaus/impeccable/compare/989c484c091d26f10fa102767eefc0da2e62ec67...9fadc41729c38fd47d7ae622b501558653f9d2e9"
+    },
+    {
+      "name": "motion-catalogue",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/motion-catalogue",
+      "entrypoint": "skills/motion-catalogue/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/motion-catalogue/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "gsap-skills",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/gsap-skills",
+      "entrypoint": "skills/gsap-skills/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/gsap-skills/SKILL.md",
+        "skills/gsap-skills/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "framer-motion-skills",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/framer-motion-skills",
+      "entrypoint": "skills/framer-motion-skills/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/framer-motion-skills/SKILL.md",
+        "skills/framer-motion-skills/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "animate-css-skill",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/animate-css-skill",
+      "entrypoint": "skills/animate-css-skill/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/animate-css-skill/SKILL.md",
+        "skills/animate-css-skill/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "css-animation-skill",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/css-animation-skill",
+      "entrypoint": "skills/css-animation-skill/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/css-animation-skill/SKILL.md",
+        "skills/css-animation-skill/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "wiggle-claude-skill",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/wiggle-claude-skill",
+      "entrypoint": "skills/wiggle-claude-skill/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/wiggle-claude-skill/SKILL.md",
+        "skills/wiggle-claude-skill/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "claudedesignskills",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/claudedesignskills",
+      "entrypoint": "skills/claudedesignskills/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/claudedesignskills/SKILL.md",
+        "skills/claudedesignskills/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "hyperframes",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/hyperframes",
+      "entrypoint": "skills/hyperframes/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/hyperframes/SKILL.md",
+        "skills/hyperframes/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "algorithmic-art",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/algorithmic-art",
+      "entrypoint": "skills/algorithmic-art/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/algorithmic-art/SKILL.md",
+        "skills/algorithmic-art/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "p5js-hermes",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/p5js-hermes",
+      "entrypoint": "skills/p5js-hermes/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/p5js-hermes/SKILL.md",
+        "skills/p5js-hermes/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "remotion",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/remotion",
+      "entrypoint": "skills/remotion/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/remotion/SKILL.md",
+        "skills/remotion/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "shader-dev",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/shader-dev",
+      "entrypoint": "skills/shader-dev/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/shader-dev/SKILL.md",
+        "skills/shader-dev/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "cloudai-threejs",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/cloudai-threejs",
+      "entrypoint": "skills/cloudai-threejs/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/cloudai-threejs/SKILL.md",
+        "skills/cloudai-threejs/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "webgpu-claude-skill",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/webgpu-claude-skill",
+      "entrypoint": "skills/webgpu-claude-skill/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/webgpu-claude-skill/SKILL.md",
+        "skills/webgpu-claude-skill/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "threejs-ecs-ts",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/threejs-ecs-ts",
+      "entrypoint": "skills/threejs-ecs-ts/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/threejs-ecs-ts/SKILL.md",
+        "skills/threejs-ecs-ts/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "threejs-claude-skill-package",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/threejs-claude-skill-package",
+      "entrypoint": "skills/threejs-claude-skill-package/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/threejs-claude-skill-package/SKILL.md",
+        "skills/threejs-claude-skill-package/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "fal-ai-skills",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/fal-ai-skills",
+      "entrypoint": "skills/fal-ai-skills/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/fal-ai-skills/SKILL.md",
+        "skills/fal-ai-skills/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "generative-media-skills",
+      "library": "motion-catalogue",
+      "repository": "podo/design-agent-skills",
+      "pinnedRevision": "c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8",
+      "upstreamDirectory": "skills/generative-media-skills",
+      "entrypoint": "skills/generative-media-skills/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "e04dbc882cc85cc3c0f78cf3648cc69da3c241f6",
+      "changedPaths": [
+        "skills/generative-media-skills/SKILL.md",
+        "skills/generative-media-skills/stub.yaml"
+      ],
+      "compareUrl": "https://github.com/podo/design-agent-skills/compare/c3fac4cb09ba2ac92ebf0b35572b9e85e06db4f8...e04dbc882cc85cc3c0f78cf3648cc69da3c241f6"
+    },
+    {
+      "name": "full-send",
+      "library": "tstack",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "upstreamDirectory": "skills/full-send",
+      "entrypoint": "skills/full-send/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/t3dotgg/tstack/compare/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd...1085050f3baed1ac724caa4a8166145fb2ac88af"
+    },
+    {
+      "name": "full-stop",
+      "library": "tstack",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "upstreamDirectory": "skills/full-stop",
+      "entrypoint": "skills/full-stop/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "changedPaths": [
+        "skills/full-stop/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/t3dotgg/tstack/compare/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd...1085050f3baed1ac724caa4a8166145fb2ac88af"
+    },
+    {
+      "name": "council",
+      "library": "tstack",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "upstreamDirectory": "skills/council",
+      "entrypoint": "skills/council/SKILL.md",
+      "role": "primary",
+      "status": "update-available",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "changedPaths": [
+        "skills/council/SKILL.md"
+      ],
+      "compareUrl": "https://github.com/t3dotgg/tstack/compare/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd...1085050f3baed1ac724caa4a8166145fb2ac88af"
+    },
+    {
+      "name": "sol-loop",
+      "library": "tstack",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "upstreamDirectory": "skills/sol-loop",
+      "entrypoint": "skills/sol-loop/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/t3dotgg/tstack/compare/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd...1085050f3baed1ac724caa4a8166145fb2ac88af"
+    },
+    {
+      "name": "takeover",
+      "library": "tstack",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "upstreamDirectory": "skills/takeover",
+      "entrypoint": "skills/takeover/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/t3dotgg/tstack/compare/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd...1085050f3baed1ac724caa4a8166145fb2ac88af"
+    },
+    {
+      "name": "babysit-pr",
+      "library": "tstack",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "upstreamDirectory": "skills/babysit-pr",
+      "entrypoint": "skills/babysit-pr/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/t3dotgg/tstack/compare/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd...1085050f3baed1ac724caa4a8166145fb2ac88af"
+    },
+    {
+      "name": "modernize",
+      "library": "tstack",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "upstreamDirectory": "skills/modernize",
+      "entrypoint": "skills/modernize/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/t3dotgg/tstack/compare/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd...1085050f3baed1ac724caa4a8166145fb2ac88af"
+    },
+    {
+      "name": "leaving-pr-comments",
+      "library": "tstack",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "upstreamDirectory": "skills/leaving-pr-comments",
+      "entrypoint": "skills/leaving-pr-comments/SKILL.md",
+      "role": "primary",
+      "status": "unchanged",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/t3dotgg/tstack/compare/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd...1085050f3baed1ac724caa4a8166145fb2ac88af"
+    }
+  ],
+  "mergedSourceChecks": [
+    {
+      "name": "motion-design",
+      "parentSkill": "motion",
+      "repository": "LottieFiles/motion-design-skill",
+      "pinnedRevision": "f9a8a041b85185ee4881b3471d3415e939aac772",
+      "upstreamDirectory": "skills/motion-design",
+      "entrypoint": "skills/motion-design/SKILL.md",
+      "role": "merged-source",
+      "status": "unchanged",
+      "latestRevision": "f9a8a041b85185ee4881b3471d3415e939aac772",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/LottieFiles/motion-design-skill/compare/f9a8a041b85185ee4881b3471d3415e939aac772...f9a8a041b85185ee4881b3471d3415e939aac772"
+    },
+    {
+      "name": "why",
+      "parentSkill": "explain",
+      "repository": "cursor/plugins",
+      "pinnedRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
+      "upstreamDirectory": "pstack/skills/why",
+      "entrypoint": "pstack/skills/why/SKILL.md",
+      "role": "merged-source",
+      "status": "unchanged",
+      "latestRevision": "6ea74587e384e1a8035c09ae33a46fe3f881eb9b",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/cursor/plugins/compare/190d28736eff128ec94f502a22c7fe0c4b56cd37...6ea74587e384e1a8035c09ae33a46fe3f881eb9b"
+    },
+    {
+      "name": "wait-what",
+      "parentSkill": "bro",
+      "repository": "mattpocock/skills",
+      "pinnedRevision": "49dd158d1076134a641b33efb035946536778336",
+      "upstreamDirectory": "skills/productivity/wait-what",
+      "entrypoint": "skills/productivity/wait-what/SKILL.md",
+      "role": "merged-source",
+      "status": "unchanged",
+      "latestRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+    },
+    {
+      "name": "file-pr",
+      "parentSkill": "pr",
+      "repository": "t3dotgg/tstack",
+      "pinnedRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "upstreamDirectory": "skills/file-pr",
+      "entrypoint": "skills/file-pr/SKILL.md",
+      "role": "merged-source",
+      "status": "unchanged",
+      "latestRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "changedPaths": [],
+      "compareUrl": "https://github.com/t3dotgg/tstack/compare/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd...1085050f3baed1ac724caa4a8166145fb2ac88af"
+    }
+  ],
+  "linkedOnlySources": [
+    {
+      "parentSkill": "motion",
+      "name": "animate-skill",
+      "upstreamReference": "https://github.com/delphi-ai/animate-skill/blob/71bc617e7000e69b679549f13ea132e696420d6c/SKILL.md",
+      "note": "linked only; no license, no text copied",
+      "reason": "Linked only; no copied implementation text to refresh"
+    }
+  ],
+  "comparison": "Supplemental comparison, not output of the failed stock checker. Pinned upstream skill folder versus checked default-branch folder, including supporting files. Local adaptations are not replaced. Motion stubs check catalogue sources only.",
+  "adaptationReview": {
+    "method": "Compared touched local paths to the pinned source, ignoring CRLF for detecting substantive edits; no files were replaced. This is not a full local fingerprint audit.",
+    "skills": [
+      {
+        "name": "taste-skill",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [
+          "scripts/lib/inspection-files.mjs"
+        ],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "arena",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "swarm",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "poteto-mode",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md",
+          "playbooks/multi-phase-plan.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": [
+          "scripts/orch/orch.test.ts",
+          "scripts/orch/orch.ts",
+          "scripts/orch/store.ts"
+        ]
+      },
+      {
+        "name": "motion",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "unslop-design",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [
+          "agents/openai.yaml"
+        ],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "code-review",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "research",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "codebase-design",
+        "locallyModifiedTouchedPaths": [
+          "DESIGN-IT-TWICE.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "improve-codebase-architecture",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "setup-matt-pocock-skills",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md",
+          "issue-tracker-github.md",
+          "issue-tracker-gitlab.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "grilling",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "wayfinder",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "implement-spec",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "impeccable",
+        "locallyModifiedTouchedPaths": [],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "motion-catalogue",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "gsap-skills",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "framer-motion-skills",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "animate-css-skill",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "css-animation-skill",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "wiggle-claude-skill",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "claudedesignskills",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "hyperframes",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "algorithmic-art",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "p5js-hermes",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "remotion",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "shader-dev",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "cloudai-threejs",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "webgpu-claude-skill",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "threejs-ecs-ts",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "threejs-claude-skill-package",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "fal-ai-skills",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "generative-media-skills",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "full-stop",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      },
+      {
+        "name": "council",
+        "locallyModifiedTouchedPaths": [
+          "SKILL.md"
+        ],
+        "newOrMissingLocalPaths": [],
+        "deletedUpstreamSupportingFiles": []
+      }
+    ]
+  },
+  "sincePreviousReport": {
+    "path": "audits/2026-10-28-skill-updates.json",
+    "previousRegistrySkillCount": 108,
+    "note": "Registry membership changed. Do not interpret the total count difference as newly published updates. Comparisons below use the recorded skill trees, not repository head movement.",
+    "changedSkills": [
+      {
+        "name": "taste-skill",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "arena",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "swarm",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "poteto-mode",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "motion",
+        "category": "not-in-previous-registry"
+      },
+      {
+        "name": "unslop-design",
+        "category": "not-in-previous-registry"
+      },
+      {
+        "name": "code-review",
+        "category": "folder-changed-since-previous-check"
+      },
+      {
+        "name": "research",
+        "category": "folder-changed-since-previous-check"
+      },
+      {
+        "name": "codebase-design",
+        "category": "folder-changed-since-previous-check"
+      },
+      {
+        "name": "improve-codebase-architecture",
+        "category": "folder-changed-since-previous-check"
+      },
+      {
+        "name": "setup-matt-pocock-skills",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "grilling",
+        "category": "folder-changed-since-previous-check"
+      },
+      {
+        "name": "wayfinder",
+        "category": "folder-changed-since-previous-check"
+      },
+      {
+        "name": "implement-spec",
+        "category": "folder-changed-since-previous-check"
+      },
+      {
+        "name": "impeccable",
+        "category": "folder-changed-since-previous-check"
+      },
+      {
+        "name": "motion-catalogue",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "gsap-skills",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "framer-motion-skills",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "animate-css-skill",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "css-animation-skill",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "wiggle-claude-skill",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "claudedesignskills",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "hyperframes",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "algorithmic-art",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "p5js-hermes",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "remotion",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "shader-dev",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "cloudai-threejs",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "webgpu-claude-skill",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "threejs-ecs-ts",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "threejs-claude-skill-package",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "fal-ai-skills",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "generative-media-skills",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "full-stop",
+        "category": "same-folder-as-previous-check"
+      },
+      {
+        "name": "council",
+        "category": "folder-changed-since-previous-check"
+      }
+    ],
+    "counts": {
+      "same-folder-as-previous-check": 24,
+      "not-in-previous-registry": 2,
+      "folder-changed-since-previous-check": 9
+    }
+  },
+  "candidateCount": 18,
+  "preservationVerification": {
+    "verifiedAt": "2026-11-03T23:22:05.720244+00:00",
+    "method": "SHA-256 comparison of existing tracked and non-ignored untracked workspace files against a machine-local snapshot; dated audit outputs excluded. Pre-existing deleted paths stay deleted.",
+    "changedExistingFiles": [],
+    "deletedExistingFiles": [],
+    "unexpectedNewFiles": [],
+    "registryUnchanged": true
+  }
+}

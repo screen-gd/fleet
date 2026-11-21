@@ -1,6 +1,6 @@
 # Tests: migrate design system
 
-The shared setup, baseline table and run rules are in `../TESTING.md`. A good practice repo here has 8 to 12 routes, a `legacy/` component folder, a small system package with about six components, a visual test setup and fixture data.
+A good practice repo here has 8 to 12 routes, a `legacy/` component folder, a small system package with about six components, a visual test setup and fixture data.
 
 ## Which cases apply
 

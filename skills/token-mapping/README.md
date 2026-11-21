@@ -34,4 +34,4 @@ File access and a browser are optional, and the pasted path must keep working. R
 
 ## Adapt this skill
 
-Use the interview prompt in `../ADAPTING.md` with `SKILL.md` and both files in `references/`. Topics for this skill: where your tokens live and in what format, your categories against these, your base unit and tolerances, your modes, the gap threshold, which source wins when two disagree, and any agreed exceptions.
+Adapt by interviewing the owner with `SKILL.md` and both files in `references/` attached. Topics for this skill: where your tokens live and in what format, your categories against these, your base unit and tolerances, your modes, the gap threshold, which source wins when two disagree, and any agreed exceptions.

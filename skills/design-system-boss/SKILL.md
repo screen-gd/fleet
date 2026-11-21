@@ -1,6 +1,9 @@
 ---
 name: design-system-boss
-description: Use for vague whole-app design system asks on an app that already ships UI, such as "our UI is a mess, fix it", "we need a design system", "we hardcode colors everywhere", "make the buttons consistent" or "check the app before I ship". One named screen goes to ui-review, one component to component-docs, a token report to token-mapping. A repo with no UI yet is out of scope.
+description: "Route a vague whole-app design system request. Use for asks like \"our UI is a mess\"."
+disable-model-invocation: true
+metadata:
+  summary: Runs the others
 ---
 
 # Design system boss

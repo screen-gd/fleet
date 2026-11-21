@@ -55,4 +55,4 @@ Run `TESTS.md` on a practice repo. At minimum, confirm that a worker who updates
 
 ## Adapt this skill
 
-Use the prompt in `../ADAPTING.md` with this skill's topics: where the system lives, its version and owner; what a surface is in your app; what counts as legacy and which raw values may stay; which files are shared; how CI runs the app, with which widths and themes; exact or mapped parity; your agent platform and how many agents you can afford; and who answers gates. Leave the phase order, the one-writer rule, the anti-tamper rules and the verdict states alone unless an answer contradicts one.
+Adapt by interviewing the owner on this skill's topics: where the system lives, its version and owner; what a surface is in your app; what counts as legacy and which raw values may stay; which files are shared; how CI runs the app, with which widths and themes; exact or mapped parity; your agent platform and how many agents you can afford; and who answers gates. Leave the phase order, the one-writer rule, the anti-tamper rules and the verdict states alone unless an answer contradicts one.

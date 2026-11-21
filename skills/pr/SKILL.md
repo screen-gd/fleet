@@ -1,6 +1,6 @@
 ---
 name: pr
-description: "Write or revise pull request descriptions when drafting, creating, opening or updating a PR, even when the user does not mention the PR body."
+description: "Write a pull request description and file the PR. Use when drafting, creating, opening, filing or updating a PR, even when the user does not mention the PR body."
 metadata:
   credits:
     skill: show-me
@@ -9,7 +9,37 @@ metadata:
     url: "https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md"
 ---
 
-Use this template for writing the PR body:
+# Pull requests
+
+This skill writes the PR description and files the PR, in that order. When the user only wants a description drafted or revised, do steps 3 and 4 and stop.
+
+## Steps
+
+1. **Check the branch.** Read [Fleet's tstack rules](../../docs/agents/skill-runtime.md#tstack-skills) first. Check whether a PR for this branch already exists; if it does, update it instead of opening another. Review the diff locally against the base branch (usually `origin/main`) to make sure its contents match the goal.
+2. **Write the title.** Use a Conventional Commit title: `type(scope): plain-language outcome`, with scope optional. Follow the repository's allowed types and scopes. Look at recently merged PRs and Git history for examples. Keep the subject lowercase and under 72 characters, and explain why the change matters:
+
+   BAD
+
+   > ❌ perf(server): negotiate permessage-deflate on the websocket
+
+   GOOD
+
+   > ✅ perf(server): cut websocket frame size by 70%+ with gzipping
+
+3. **Write the description** with [the template](#template). If the repository has its own PR template, follow that instead. Start the Summary with a short explanation of the problem from the user's prompt and the resulting behavior, then the smallest useful visual. Avoid an implementation inventory:
+
+   BAD
+
+   > ❌ Removed implicit workspace carry-over from every "new thread" entry point (cmd+n / cmd+shift+o, sidebar v1/v2 buttons, command palette). New threads inherit only the project from context; branch, worktree, and env mode always come from the configured defaults. Deleted buildContextualThreadOptions, startNewThreadInProjectFromContext, and the v1 sidebar's seed-context machinery.
+
+   GOOD
+
+   > ✅ My "new worktree" default was ignored when starting new threads on existing worktrees. Super unintuitive. Now your preferences always apply.
+
+4. **Credit and check it.** End the description with the public model name and harness that made the changes, for example `Created with <model> in <harness>.` Include subagent models that wrote part of the change. Use the model name the harness reports. If model identity is unavailable, name the harness without guessing a model. Then check the title, description, quotes, and attachments for secrets and private details.
+5. **Open the PR.** Open a real PR rather than a draft so review bots run. If `gh pr create` fails because the GraphQL rate limit is used up, open it through REST with `gh api repos/<owner>/<repo>/pulls -f title=... -f head=... -f base=... -F body=@<file>`. If the user also asked to babysit it, continue with the `babysit-pr` skill. When you update an existing PR by pushing fixes, post the fix update from the `leaving-pr-comments` skill. Post other follow-up comments only when they serve the user's request, using the same skill.
+
+## Template
 
 ```markdown
 ## Summary
@@ -32,7 +62,7 @@ Use this template for writing the PR body:
 <optional: potential ramifications of merge>
 ```
 
-## Sections
+## Template sections
 
 Skip all preambles and keep prose brief. Use the user's domain language from `GLOSSARY.md`.
 
@@ -159,7 +189,11 @@ You may use one of these, you may use several, it is unlikely you will use all o
 
 Concrete evidence that the change works. Show a before and after.
 
-Screenshots are S-tier - when the environment is set up for it and the change is visual.
+UI changes require before and after images. Changes to motion or timing also require a short video showing the behavior. Browser work still requires an explicit request; if required evidence cannot be captured within the authorized scope or available tools, report what is missing before opening the PR.
+
+Upload PR evidence to GitHub and embed or link the uploaded images and videos in the description. Keep PR-only screenshots, recordings, and other evidence outside the repository; never commit them, including under `.github/pr-assets/`. If uploading is unavailable, report the limitation rather than committing the evidence as a workaround.
+
+Every evidence link must open in the browser when clicked. Never host evidence as GitHub release assets: GitHub serves them as downloads. Use `github.com/user-attachments` uploads, or the `screen-gd/pr-assets` repository (outside the project repo) through its Pages URL, `https://screen-gd.github.io/pr-assets/<folder>/<file>`, which serves images and video inline. Raw URLs serve video as a download. Before posting, check each link with `curl -sI`: it needs an `image/*` or `video/*` content type and no `Content-Disposition: attachment`.
 
 Execution-based evidence is A-tier. Test results, console output. Show the exact test that now fails and passes, using pseudocode.
 

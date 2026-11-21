@@ -6,7 +6,7 @@ This repo owns the curated skill files in `skills/`. `registry.json` records the
 
 Use `scripts/sync-skills.ps1` to install the registry on the machine named in `machines/`. Run it with `-Check` to verify the links. Preserve local adaptations and back up existing copies before replacing a discovery path.
 
-Keep C-tier skills available. D/X entries and superseded pstack equivalents remain outside the active registry. Matt wins overlapping workflows. Other installed skill libraries are outside this cleanup.
+Remove a skill only when Screen asks, following the steps in `docs/agents/skill-runtime.md`. Names in `excludedNames` stay out of the registry. Other installed skill libraries are outside Fleet.
 
 Fleet uses the local tracker in `docs/agents/issue-tracker.md`, the labels in `docs/agents/triage-labels.md`, and the domain conventions in `docs/agents/domain.md`. Product repositories keep their own configuration.
 

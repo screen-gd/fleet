@@ -45,4 +45,4 @@ A browser tool is optional, and pasted screenshots must keep working after you a
 
 ## Adapt this skill
 
-Use the interview prompt in `../ADAPTING.md` with `SKILL.md` and both files in `references/`. Topics for this skill: which default criteria you keep, drop or replace, your severity levels, the topics you leave to other reviews, the form work arrives in, the widths you support, and where finished reviews go.
+Adapt by interviewing the owner with `SKILL.md` and both files in `references/` attached. Topics for this skill: which default criteria you keep, drop or replace, your severity levels, the topics you leave to other reviews, the form work arrives in, the widths you support, and where finished reviews go.

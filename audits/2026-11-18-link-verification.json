@@ -1,0 +1,43 @@
+{
+  "skillCount": 64,
+  "expectedPaths": 164,
+  "passedPaths": 161,
+  "failedPaths": [
+    {
+      "path": "C:\\Users\\Administrator\\.agents\\skills\\build-design-system",
+      "target": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+      "expected": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+      "entrypointExists": false
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\skills\\build-design-system",
+      "target": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+      "expected": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+      "entrypointExists": false
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.claude\\skills\\build-design-system",
+      "target": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+      "expected": "C:\\Users\\Administrator\\Documents\\Git\\Fleet\\skills\\build-design-system",
+      "entrypointExists": false
+    }
+  ],
+  "instructionChecks": [
+    {
+      "path": "C:\\Users\\Administrator\\.agents\\AGENTS.md",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.codex\\AGENTS.md",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.claude\\CLAUDE.md",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.config\\opencode\\AGENTS.md",
+      "matches": true
+    }
+  ]
+}

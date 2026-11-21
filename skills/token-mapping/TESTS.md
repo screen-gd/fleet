@@ -1,6 +1,6 @@
 # Tests: token mapping
 
-Setup, phrasing, the baseline and changing one thing per run are in `../TESTING.md`. The cases below run on one real screen or file.
+Change one thing per run. The cases below run on one real screen or file.
 
 ## Baseline
 

@@ -1,7 +1,7 @@
 ---
 name: lime
+description: "Lime design system rules. Use when building or checking UI in a project that uses Lime."
 disable-model-invocation: true
-description: Lime design system rules for this project's UI. Use when building or changing any screen, component, form or style, when porting an existing screen onto Lime, or when checking UI against Lime.
 ---
 
 # Lime

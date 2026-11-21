@@ -39,4 +39,4 @@ Repo access, a component workbench and a browser are optional, and the pasted pa
 
 ## Adapt this skill
 
-Use the interview prompt in `../ADAPTING.md` with `SKILL.md`, both files in `references/` and one published entry. Topics for this skill: your headings and what goes under each, your words for variants, states and parts, which missing inputs end a run, where code, stories and specs live, and which source wins for tokens, variants and behavior. Swap the Toast example for your entry at its length.
+Adapt by interviewing the owner with `SKILL.md`, both files in `references/` and one published entry attached. Topics for this skill: your headings and what goes under each, your words for variants, states and parts, which missing inputs end a run, where code, stories and specs live, and which source wins for tokens, variants and behavior. Swap the Toast example for your entry at its length.
