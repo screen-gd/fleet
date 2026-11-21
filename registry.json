@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-18T16:48:26.793Z",
+  "updatedAt": "2026-11-21T01:34:35.622Z",
   "machine": "loq",
   "selection": "Skills Screen uses or that match the product stack; trimmed 2026-11-11",
   "skills": [
@@ -816,6 +816,42 @@
       "auditedUpstreamRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
       "contentSha256": "e8b4acd539b075769aa3c48c5ec5cac30fe12a721bdd914929d507315e7612f4",
       "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "ask-emil",
+      "library": "emil",
+      "tier": "B",
+      "invocation": "explicit",
+      "path": "skills/ask-emil",
+      "origin": "pinned-upstream + Fleet runtime adaptation",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/ask-emil/SKILL.md",
+      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "contentFingerprintFormat": "sha256-path-content-v1",
+      "contentSha256": "0b4654353008353ed311854420da6e4d632edb64049a78b2eede3f5dfcd5d898"
+    },
+    {
+      "name": "learn-taste",
+      "library": "emil",
+      "tier": "B",
+      "invocation": "explicit",
+      "path": "skills/learn-taste",
+      "origin": "pinned-upstream + Fleet runtime adaptation",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/learn-taste/SKILL.md",
+      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "contentFingerprintFormat": "sha256-path-content-v1",
+      "contentSha256": "7d203284cfe5247db47e3409ffcd6fe62475b836ca8491654131aa28333d52a6"
+    },
+    {
+      "name": "gestures",
+      "library": "emil",
+      "tier": "B",
+      "invocation": "explicit",
+      "path": "skills/gestures",
+      "origin": "pinned-upstream + Fleet runtime adaptation",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/gestures/SKILL.md",
+      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "contentFingerprintFormat": "sha256-path-content-v1",
+      "contentSha256": "3e0bafa8aa3ad2b52534d1354e4e07ee4d725d9a2e4c2864ef34309b5ee85c8e"
     }
   ],
   "excludedNames": [

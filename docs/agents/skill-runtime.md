@@ -14,8 +14,9 @@ The marked block in `instructions/AGENTS.md` is the one place to edit the defaul
 - Code: `typescript-best-practices`, `diagnosing-bugs`, `tdd`, `codebase-design`, `domain-modeling`, `research`, `blast-radius`, `explain`.
 - Review: `code-review`. `council` and `sol-loop` add extra model reviews on request.
 - Visual direction: `taste-skill` (upstream name `design-taste-frontend`). Image references: `brandkit`, `imagegen-frontend-web`, `imagegen-frontend-mobile`, `image-to-code-skill`.
+- Emil workflow selection: `ask-emil` recommends one installed UI or motion skill; `learn-taste` proposes design rules for approval. Both are explicit-only.
 - UI build and polish: `emil-design-eng`, `ui-review`, `break-ui`, `mobile-native`, `apple-design`, `ask-sonner`, `pick-ui-library`.
-- Motion: `animate` for web, `animate-expo` for native, `choreograph` for grouped motion, `review-animations` to critique, `improve-animations` to audit, `find-animation-opportunities` and `remove-animations` to add or cut, `animation-performance` for dropped frames.
+- Motion: `gestures` for drag, swipe and sheets, `animate` for web, `animate-expo` for native, `choreograph` for grouped motion, `review-animations` to critique, `improve-animations` to audit, `find-animation-opportunities` and `remove-animations` to add or cut, `animation-performance` for dropped frames.
 - Design systems: `design-system-boss` for vague whole-app asks, then `build-design-system`, `migrate-design-system`, `component-docs`, `token-mapping`. `lime` and `quartz` are explicit rule sets; choose one per project.
 - Thinking a decision through: `grilling`, `grill-me`, `prototype`, `ask-matt`.
 - Long work: `to-spec` writes the plan down, `to-tickets` splits it, `wayfinder` tracks work across sessions. `setup-matt-pocock-skills` sets up the tracker they need.
