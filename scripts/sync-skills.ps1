@@ -96,7 +96,13 @@ foreach ($relativeRoot in ($rootSelections.Keys | Sort-Object)) {
     }
 }
 
-$instructionText = "Read and follow $($fleetRoot.Replace('\','/'))/instructions/AGENTS.md for Screen's working preferences and service routing.`nFor managed skill use or maintenance, read $($fleetRoot.Replace('\','/'))/docs/agents/skill-runtime.md.`n`n$defaultSkillRouting`n"
+$machinePathRouting = ''
+if ($machineProfile.projectRepositoryRoot) {
+    if (-not [IO.Path]::IsPathRooted($machineProfile.projectRepositoryRoot)) { throw "projectRepositoryRoot must be an absolute path for $($machineProfile.name)." }
+    $machineProjectRoot = [IO.Path]::GetFullPath($machineProfile.projectRepositoryRoot).Replace('\','/')
+    $machinePathRouting = "Machine-specific paths: project repositories live in $machineProjectRoot, and Fleet lives at $($fleetRoot.Replace('\','/')). These paths override other-machine paths in the shared preferences.`n`n"
+}
+$instructionText = "Read and follow $($fleetRoot.Replace('\','/'))/instructions/AGENTS.md for Screen's working preferences and service routing.`nFor managed skill use or maintenance, read $($fleetRoot.Replace('\','/'))/docs/agents/skill-runtime.md.`n`n$machinePathRouting$defaultSkillRouting`n"
 foreach ($relativeFile in $machineProfile.instructionFiles) {
     $path = Assert-Inside (Join-Path $userRoot $relativeFile) $userRoot
     $existingText = if (Test-Path -LiteralPath $path) { Get-Content -Raw -LiteralPath $path } else { '' }
