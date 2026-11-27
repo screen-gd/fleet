@@ -29,7 +29,6 @@ Every other skill runs only when the task matches it or I name it. A skill never
 ## Responses
 
 - Explain things in plain, everyday language, as you would to someone new to tech.
-- Explain unfamiliar concepts when they help me understand the work.
 - A question gets an answer, not file changes. "How hard would it be", "should we", "why does" and "can X do Y" are questions.
 
 ## Doing the work
@@ -60,7 +59,7 @@ Every other skill runs only when the task matches it or I name it. A skill never
 
 ## Pull requests and git
 
-- Branch and commit freely on a task branch. Before pushing or opening a PR, tell me what is going up and wait for my OK.
+- Branch and commit freely on a task branch. after pushing or opening a PR, tell me what is going up.
 - Work on a short, descriptive branch from the latest remote main, or on the task's existing branch. Main itself takes no direct commits or pushes.
 - Never commit secrets or `.env` files, and never force-push main. Force-push a task branch only with `--force-with-lease`.
 - Leave merging my PRs to me.
@@ -68,6 +67,7 @@ Every other skill runs only when the task matches it or I name it. A skill never
 - Write small Conventional Commits with lowercase, imperative subjects under 72 characters.
 - Before opening a PR, merge main into the branch, then run the build and relevant tests. If a check fails or cannot run, report it and wait for my decision.
 - Stack PRs only when I ask. Each layer is one PR based on the branch below it, and each PR lists the whole stack bottom-up with itself in bold.
+- Use `screen <screen@users.noreply.git.cafe>` as my Git commit identity for both GitHub and Git Cafe.
 
 ## Managed skills
 

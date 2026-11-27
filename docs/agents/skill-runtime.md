@@ -6,7 +6,7 @@ Installing a skill does not run it. Skills marked explicit in `registry.json` ru
 
 ## Default skill routing
 
-The marked block in `instructions/AGENTS.md` is the one place to edit the default routing. `sync-skills.ps1` copies it into each client's startup file, and `-Check` confirms the copies match. Restart a client session to pick up a change.
+The marked block in `instructions/AGENTS.md` is the one place to edit the default routing. `sync-skills.ps1` copies the whole of `instructions/AGENTS.md` into each client's startup file, with links made absolute, and `-Check` confirms the copies match. Restart a client session to pick up a change.
 
 ## Which skill for which job
 
@@ -14,6 +14,9 @@ The marked block in `instructions/AGENTS.md` is the one place to edit the defaul
 - Code: `typescript-best-practices`, `diagnosing-bugs`, `tdd`, `codebase-design`, `domain-modeling`, `research`, `blast-radius`, `explain`.
 - Review: `code-review`. `council` and `sol-loop` add extra model reviews on request.
 - Visual direction: `taste-skill` (upstream name `design-taste-frontend`). Image references: `brandkit`, `imagegen-frontend-web`, `imagegen-frontend-mobile`, `image-to-code-skill`.
+- Static artwork: `canvas-design` for posters and PNG or PDF designs, with bundled fonts. Agent Sprite Forge: `generate2dsprite` for sprites, `generate2dmap` for maps, `generate2dmedia` for generation routes, `video2dsprite` for animation, and `codeart2d` for code-drawn art. All six are explicit-only. `hires-image` (explicit) makes print-resolution, highly detailed images: drawn from data at full size, or a tiled detail pass over a generated master. Sprite Forge needs Python with NumPy, Pillow and SciPy; video processing also needs FFmpeg. Generation uses available host tools or configured providers.
+
+For Sprite Forge on Windows, set `$env:PYTHONUTF8='1'` in PowerShell before running Python commands. Canvas Design can use ReportLab for PDFs; codeart2d's SVG renderer uses `resvg-py>=0.5,<0.6`.
 - Emil workflow selection: `ask-emil` recommends one installed UI or motion skill; `learn-taste` proposes design rules for approval. Both are explicit-only.
 - UI build and polish: `emil-design-eng`, `ui-review`, `break-ui`, `mobile-native`, `apple-design`, `ask-sonner`, `pick-ui-library`.
 - Motion: `gestures` for drag, swipe and sheets, `animate` for web, `animate-expo` for native, `choreograph` for grouped motion, `review-animations` to critique, `improve-animations` to audit, `find-animation-opportunities` and `remove-animations` to add or cut, `animation-performance` for dropped frames.

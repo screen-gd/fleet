@@ -9,10 +9,7 @@ $fleetRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $userRoot = [Environment]::GetFolderPath('UserProfile')
 $registry = Get-Content -Raw -LiteralPath (Join-Path $fleetRoot 'registry.json') | ConvertFrom-Json
 $instructionSource = Get-Content -Raw -LiteralPath (Join-Path $fleetRoot 'instructions/AGENTS.md')
-$routingMatch = [regex]::Match($instructionSource, '(?s)<!-- fleet:default-skills:start -->\s*(.*?)\s*<!-- fleet:default-skills:end -->')
-if (-not $routingMatch.Success) { throw 'Missing default skill routing in instructions/AGENTS.md.' }
-$fleetSkillPrefix = '](' + $fleetRoot.Replace('\','/') + '/skills/'
-$defaultSkillRouting = $routingMatch.Groups[1].Value.Replace('](../skills/', $fleetSkillPrefix)
+if ($instructionSource -notmatch '(?s)<!-- fleet:default-skills:start -->.*<!-- fleet:default-skills:end -->') { throw 'Missing default skill routing in instructions/AGENTS.md.' }
 $profilePath = Join-Path $fleetRoot "machines/$Machine.json"
 $machineProfile = Get-Content -Raw -LiteralPath $profilePath | ConvertFrom-Json
 if ($env:COMPUTERNAME -ne $machineProfile.hostname) { throw "This profile is for $($machineProfile.hostname), not $env:COMPUTERNAME." }
@@ -96,13 +93,17 @@ foreach ($relativeRoot in ($rootSelections.Keys | Sort-Object)) {
     }
 }
 
-$machinePathRouting = ''
+# Startup files get the whole instructions file, so agents never depend on following a pointer.
+$instructionText = $instructionSource.Replace('](../', '](' + $fleetRoot.Replace('\','/') + '/')
+# Adapt the shared repository preference to the selected machine before exporting it.
 if ($machineProfile.projectRepositoryRoot) {
     if (-not [IO.Path]::IsPathRooted($machineProfile.projectRepositoryRoot)) { throw "projectRepositoryRoot must be an absolute path for $($machineProfile.name)." }
     $machineProjectRoot = [IO.Path]::GetFullPath($machineProfile.projectRepositoryRoot).Replace('\','/')
-    $machinePathRouting = "Machine-specific paths: project repositories live in $machineProjectRoot, and Fleet lives at $($fleetRoot.Replace('\','/')). These paths override other-machine paths in the shared preferences.`n`n"
+    $machinePathMatch = [regex]::Match($instructionText, '(?m)^- On my Windows laptop, project repositories live in [^\r\n]+')
+    if (-not $machinePathMatch.Success) { throw 'Missing shared repository path preference.' }
+    $machinePathPreference = "- On this Windows machine, project repositories live in $machineProjectRoot. Fleet stays in $($fleetRoot.Replace('\','/'))."
+    $instructionText = $instructionText.Replace($machinePathMatch.Value, $machinePathPreference)
 }
-$instructionText = "Read and follow $($fleetRoot.Replace('\','/'))/instructions/AGENTS.md for Screen's working preferences and service routing.`nFor managed skill use or maintenance, read $($fleetRoot.Replace('\','/'))/docs/agents/skill-runtime.md.`n`n$machinePathRouting$defaultSkillRouting`n"
 foreach ($relativeFile in $machineProfile.instructionFiles) {
     $path = Assert-Inside (Join-Path $userRoot $relativeFile) $userRoot
     $existingText = if (Test-Path -LiteralPath $path) { Get-Content -Raw -LiteralPath $path } else { '' }

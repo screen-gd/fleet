@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-21T01:34:35.622Z",
+  "updatedAt": "2026-11-23T18:05:00.000Z",
   "machine": "loq",
   "selection": "Skills Screen uses or that match the product stack; trimmed 2026-11-11",
   "skills": [
@@ -523,6 +523,16 @@
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
+      "name": "hires-image",
+      "library": "fleet",
+      "tier": "C",
+      "invocation": "explicit",
+      "path": "skills/hires-image",
+      "origin": "fleet-authored",
+      "contentSha256": "cacd46e934c346b1f0f11e55787092dd07f53776a5e67106c325e9dac7aa7991",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
       "name": "animate",
       "library": "emil",
       "tier": "B",
@@ -818,6 +828,78 @@
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
+      "name": "generate2dsprite",
+      "library": "agent-sprite-forge",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/generate2dsprite",
+      "origin": "pinned-upstream + Fleet invocation policy",
+      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/generate2dsprite/SKILL.md",
+      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
+      "contentSha256": "7781eecea3b7202c79e131710aa9db6499a325c15782de5b1e3f048548594b8a",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "generate2dmap",
+      "library": "agent-sprite-forge",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/generate2dmap",
+      "origin": "pinned-upstream + Fleet invocation policy",
+      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/generate2dmap/SKILL.md",
+      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
+      "contentSha256": "e2752426bd12c380cbbad13072d99d06802cd4eafe642eda34f83ce3f058ed54",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "generate2dmedia",
+      "library": "agent-sprite-forge",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/generate2dmedia",
+      "origin": "pinned-upstream + Fleet invocation policy",
+      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/generate2dmedia/SKILL.md",
+      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
+      "contentSha256": "b67ac1c0832dfc697bdc1e5559dc14117d802d8b5a6b43fc720472420716fa4b",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "video2dsprite",
+      "library": "agent-sprite-forge",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/video2dsprite",
+      "origin": "pinned-upstream + Fleet invocation policy",
+      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/video2dsprite/SKILL.md",
+      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
+      "contentSha256": "1e522d6ce46b887ffe0f09ef65ba922953415af55f9da759915ebbf5f91ad322",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "codeart2d",
+      "library": "agent-sprite-forge",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/codeart2d",
+      "origin": "pinned-upstream + Fleet invocation policy",
+      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/codeart2d/SKILL.md",
+      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
+      "contentSha256": "8c7a2015810ed899443cdb561065bbd084b81384fa5f5240052007a6e28bc37c",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "canvas-design",
+      "library": "anthropic",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/canvas-design",
+      "origin": "pinned-upstream + Fleet invocation policy",
+      "upstreamReference": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/canvas-design/SKILL.md",
+      "auditedUpstreamRevision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "contentSha256": "ead9555806010618e3289d07af4716126d0ce575313ff37786e78283b7961a04",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
       "name": "ask-emil",
       "library": "emil",
       "tier": "B",
@@ -852,6 +934,30 @@
       "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "contentFingerprintFormat": "sha256-path-content-v1",
       "contentSha256": "3e0bafa8aa3ad2b52534d1354e4e07ee4d725d9a2e4c2864ef34309b5ee85c8e"
+    },
+    {
+      "name": "earshot",
+      "library": "earshot",
+      "tier": "A",
+      "invocation": "intent-based",
+      "path": "skills/earshot",
+      "origin": "pinned-upstream",
+      "upstreamReference": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/skills/earshot/SKILL.md",
+      "auditedUpstreamRevision": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+      "contentSha256": "0377ef58f98ca475f41a1d426fb8f6d0252a43bce65a3a901ff1863afe58ef74",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "real-sound",
+      "library": "earshot",
+      "tier": "A",
+      "invocation": "intent-based",
+      "path": "skills/real-sound",
+      "origin": "pinned-upstream",
+      "upstreamReference": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/skills/real-sound/SKILL.md",
+      "auditedUpstreamRevision": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+      "contentSha256": "933f90e7af4d7581fc69dc3e0116ad5c7333a5594f93f77032cc6bfda7667e4a",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     }
   ],
   "excludedNames": [
