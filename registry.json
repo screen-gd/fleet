@@ -25,7 +25,7 @@
       "origin": "existing-adapted-copy",
       "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/diagnosing-bugs/SKILL.md",
       "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "32e154dc7caabdbd7bc21edd9e482b9a9209d728c56c3f729d0f738841e882e3",
+      "contentSha256": "51fdcf3e4ae94ab6af80652588c96f8af0a69037603fb178334eb5ef9ee38606",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -37,7 +37,7 @@
       "origin": "pinned-upstream + Fleet port",
       "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/typescript-best-practices/SKILL.md",
       "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
-      "contentSha256": "5ff0e699f890495c2a6e8599759b76e5e7c664213f05d8e9ce8b9b5a68ecdc41",
+      "contentSha256": "e2c22fee676c56ae3d23348103cc81b9952857ae4c14155fe212ab60f62e6b0c",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -211,7 +211,7 @@
       "origin": "pinned-upstream",
       "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/misc/setup-pre-commit/SKILL.md",
       "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "d35610ae388b7e0449374c9ad503a0e750c2ec00c63273cb7b8abc24d2441ecf",
+      "contentSha256": "7821c48c49a8e0c6f6e2e5b06ec1839d10439373edf69fc0db9b35e3c4ad85b3",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -397,7 +397,7 @@
       "origin": "pinned-upstream + Fleet adaptation",
       "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/full-send/SKILL.md",
       "auditedUpstreamRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
-      "contentSha256": "97d1b25dd0328793a6ad2f23705c355aff70f2a40608053c028be8331ad45505",
+      "contentSha256": "ab6717c5661afca797d9e79343bc2827c19ac9b63ec5aa3c75d36967c362c8ef",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -433,7 +433,7 @@
       "origin": "pinned-upstream + Fleet adaptation",
       "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/sol-loop/SKILL.md",
       "auditedUpstreamRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
-      "contentSha256": "264df9908d8e1492a7fa986edb12e0c5d47dd699cf8f6fb74c2d9b8a86928a85",
+      "contentSha256": "d4a537b1c92b41a27ccc0ea81a68623468fd63d8c0e80730b3c39b35e766d083",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -519,7 +519,7 @@
       "invocation": "explicit",
       "path": "skills/reel-edit",
       "origin": "fleet-authored",
-      "contentSha256": "a445c99e57bddb60f871bc8634b76676f2085d6066c8994add20ecb2cdd5b6c1",
+      "contentSha256": "8f1e036cbb69a1016d8a20e55eff9028a3e083c67ab0b7c68247aa6f9963f946",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {

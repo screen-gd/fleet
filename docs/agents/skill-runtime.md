@@ -14,7 +14,7 @@ The marked block in `instructions/AGENTS.md` is the one place to edit the defaul
 
 Screen's design preferences apply to every imported example: skeletons for loading, and motion with a purpose and reduced-motion support.
 
-## Git hosts and Tstack skills
+## Tstack skills
 
 - Use the repository's real Git host and CLI. GitHub commands apply to GitHub work only.
 - `takeover`, `babysit-pr`, `modernize` and `leaving-pr-comments` run when the task matches. `full-send`, `full-stop`, `council` and `sol-loop` are explicit. `pr` writes the description and files or updates the PR. `code-review` is the ordinary review.
