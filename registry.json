@@ -37,7 +37,7 @@
       "origin": "pinned-upstream + Fleet port",
       "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/typescript-best-practices/SKILL.md",
       "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
-      "contentSha256": "e2c22fee676c56ae3d23348103cc81b9952857ae4c14155fe212ab60f62e6b0c",
+      "contentSha256": "46bd0955878f5f23b18ff2324fa66918a0df96058f2192e4a162132cf1664f24",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -756,23 +756,6 @@
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
-      "name": "grill-me",
-      "library": "matt",
-      "tier": "C",
-      "marked": {
-        "reason": "lowest-ranked",
-        "source": "audits/skills-ranking.html",
-        "overlapGroup": "interviews"
-      },
-      "invocation": "explicit",
-      "path": "skills/grill-me",
-      "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/productivity/grill-me/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "8c7e3ed2203c4a4fd49e4749036e9adf810ea45250880422a8d08ca5aa356044",
-      "contentFingerprintFormat": "sha256-path-content-v1"
-    },
-    {
       "name": "teach",
       "library": "matt",
       "tier": "C",
@@ -876,6 +859,7 @@
     "generative-media-skills",
     "git-guardrails-claude-code",
     "gpt-tasteskill",
+    "grill-me",
     "grill-with-docs",
     "gsap-skills",
     "how",
