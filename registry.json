@@ -13,7 +13,7 @@
       "origin": "pinned-upstream + Fleet Windows port",
       "upstreamReference": "https://github.com/Bil0000/Hill-Climb/blob/84b95909383379d4a84ad02ecadf928aba6b3b9b/skills/hill-climb/SKILL.md",
       "auditedUpstreamRevision": "84b95909383379d4a84ad02ecadf928aba6b3b9b",
-      "contentSha256": "fe947e7519a9cd333fdebceca25566e904da0e877059adbe38f4d762d4fdfda5",
+      "contentSha256": "240c550f32721a5c74d90a76e0edcb70bc7872b5163bbf0a0b2518c3bd065708",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -37,7 +37,7 @@
       "origin": "pinned-upstream + Fleet port",
       "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/typescript-best-practices/SKILL.md",
       "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
-      "contentSha256": "58043ac969ff2e8f229fc1755d416cb50d58f1c328b3fbca5d13787ea052b86a",
+      "contentSha256": "5ff0e699f890495c2a6e8599759b76e5e7c664213f05d8e9ce8b9b5a68ecdc41",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -73,7 +73,7 @@
       "origin": "existing-adapted-copy",
       "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/ask-matt/SKILL.md",
       "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "cae3dc940a75e7f6fb17eabcfb94a57dd91f1be43397532646cafe4834f8baa7",
+      "contentSha256": "64cbdb4b282474c3a6d0085f9c0d2022e6703840ff690fb4516a5789c7d01a11",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -163,7 +163,7 @@
           "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/file-pr/SKILL.md"
         }
       ],
-      "contentSha256": "fb1517e224121931cbe0fcd2ae7e1af684170366f776301d80e68cec1444cb9d",
+      "contentSha256": "5a74ed1ae7a94d2c4a302ef485eb3d6fb9f4418ec610f285acc4fd320502284c",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -199,7 +199,7 @@
       "origin": "existing-adapted-copy",
       "upstreamReference": "https://github.com/cursor/plugins/blob/93b916d4a1e806507e22f4716b352fa91f2b227e/pstack/skills/unslop/SKILL.md",
       "auditedUpstreamRevision": "93b916d4a1e806507e22f4716b352fa91f2b227e",
-      "contentSha256": "01cb4d560d09094a029471ec0f79379ab97e121d02cd15645bc2219c814c98cd",
+      "contentSha256": "c28023bec55fc62a45ac90356e69aa5d950ec64c854dec1e51470fc856542030",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -481,7 +481,7 @@
       "origin": "pinned-upstream + Fleet adaptation",
       "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/leaving-pr-comments/SKILL.md",
       "auditedUpstreamRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
-      "contentSha256": "340f2aec717a00d96c69eb20728fae8d6913aba43fa278740a15417f9dcc2753",
+      "contentSha256": "529174a7766019dd7b18b8a7d5405a496674275a92d01b093d56a1ffdbd92daf",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {

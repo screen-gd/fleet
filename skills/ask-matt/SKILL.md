@@ -1,6 +1,6 @@
 ---
 name: ask-matt
-description: "Choose a workflow at the start of a task whenever the user has not selected one, or when asked which skill to use."
+description: "Recommend a workflow when the user asks which skill or approach to use."
 disable-model-invocation: false
 ---
 

@@ -7,10 +7,9 @@ description: Format agent-authored PR comments and review replies, and post the 
 
 ## Fleet integration
 
-Read [Fleet's tstack rules](../../docs/agents/skill-runtime.md#tstack-skills)
-before following this workflow. Apply it when the user's request authorizes
-a comment or reply, and after every push of fixes to an existing PR.
-Formatting guidance alone does not authorize other posts.
+Apply this workflow when the user's request authorizes a comment or reply, and
+after every push of fixes to an existing PR. Formatting guidance alone does not
+authorize other posts.
 
 ## Fix update
 
@@ -33,8 +32,8 @@ batch of fixes pushed together shares it.
 Skip the update only for a push that changes nothing a reviewer would read,
 such as a retry of the same head. Report each posted comment URL to the user.
 
-Prefix every agent-authored comment left on the user's behalf with this GitHub
-note callout:
+Prefix every agent-authored comment left on the user's behalf with this note
+callout:
 
 ```md
 > [!NOTE]
@@ -44,7 +43,7 @@ Actual comment starts here.
 ```
 
 Use the verified public name of the model that wrote the comment, and the
-user's name or GitHub login.
+user's name or PR host login.
 
 If the harness does not expose a model name, use the harness name. Do not guess.
 
@@ -68,5 +67,5 @@ Write the comment itself in a direct style:
 - Distinguish verified facts from judgment.
 
 Preview the final Markdown before posting so quoting and blank lines render as
-shown. After posting, verify that GitHub returned the comment or review URL.
-Resolve a review thread only after its response was posted successfully.
+shown. After posting, verify that the PR host returned the comment or review
+URL. Resolve a review thread only after its response was posted successfully.

@@ -1,6 +1,7 @@
 ---
 name: hill-climb
 description: Improve a measurable goal in small steps, keeping wins and undoing losses across one or more repositories. Use when Screen explicitly asks for hill-climb or /hill-climb.
+disable-model-invocation: true
 ---
 
 # Hill climb
