@@ -61,21 +61,21 @@ Audit against the eight categories in [AUDIT.md](AUDIT.md):
 7. Cohesion & tokens
 8. Missed opportunities
 
-At `standard` and `deep` effort, cover each category or app area. When parallel work is authorized and useful, use read-only subagents for independent coverage. Otherwise perform that coverage in one agent. Each subagent prompt must include: the absolute path to AUDIT.md and its section heading, the recon facts (stack, motion libraries, token conventions, frequency map), an instruction to return findings only (file:line + evidence, no fixes), and Hard Rule 4 verbatim.
+Cover each category or app area in one agent. If the motion surface needs wider coverage and parallel work is authorized, split the audit across read-only subagents. Give each one the absolute path to AUDIT.md and its section heading, the recon facts (stack, motion libraries, token conventions, frequency map), and Hard Rule 4. Ask for findings only (file:line + evidence, no fixes), so prioritizing and planning stay with you.
 
 Depth follows effort level (default `standard`):
 
-| Effort | Coverage | Subagents | Findings |
-| --- | --- | --- | --- |
-| `quick` | High-traffic components only | 0–1 | ~5, HIGH severity only |
-| `standard` | All interactive UI | ≤4 | Full table |
-| `deep` | Whole repo incl. marketing pages | ≤8 | Full table + LOW polish items |
+| Effort | Coverage | Findings |
+| --- | --- | --- |
+| `quick` | High-traffic components only | ~5, HIGH severity only |
+| `standard` | All interactive UI | Full table |
+| `deep` | Whole repo incl. marketing pages | Full table + LOW polish items |
 
 **Completion criterion:** every category in scope returned findings or was explicitly cleared.
 
 ### Phase 3 — Vet, prioritize, confirm
 
-Re-read the cited code for every finding yourself. Reject anything that is by-design, mis-attributed, duplicated, or exempt (e.g. `transform-origin: center` on a modal is correct; a long duration on a marketing page can be fine). Never present a finding you haven't confirmed at its file:line.
+Grep hits and subagent reports are often wrong, so check each finding against the code at its file:line before it goes in the table. Reject anything that is by-design, mis-attributed, duplicated, or exempt (e.g. `transform-origin: center` on a modal is correct; a long duration on a marketing page can be fine).
 
 Present vetted findings as one table, ordered by leverage (impact ÷ effort):
 
@@ -110,3 +110,7 @@ Finish by creating or updating `README.md` in the plan directory: a table of pla
 ## Tone
 
 State findings plainly with evidence. A short list of high-confidence, high-leverage plans beats a long padded one — "the motion here is already right" is a valid audit result. Flag uncertainty honestly: when feel can't be judged from code alone (a crossfade, a spring's bounce), say so and put a feel-check step in the plan instead of guessing.
+
+---
+
+Before/after examples and docs for this skill: https://aiforui.dev/skills/improve-animations

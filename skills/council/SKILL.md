@@ -35,12 +35,15 @@ keep their work read-only. Collect their responses and summarize the useful
 findings, disagreements, and recommended next steps.
 
 Do not wait idle. When a result arrives, check its findings against the code
-at once and decide what to fix while the other delegates run. Do not edit
-files while a delegate still reviews the same checkout. If the user's
+at once and decide what to fix while the other delegates run. Wait until all
+blocking delegates finish the round before editing files. If the user's
 instructions mark a delegate as non-blocking, do not wait for it; treat a
 late result as feedback and do not record its score.
 
 For a code review, ask each delegate for a score out of 10.
+Tell code-review delegates not to deduct points for missing permanent tests on
+narrow fixes, UI polish, or exotic edges when the author provides verification
+proof, and to flag low-value or redundant new tests in the diff.
 Count each full review pass as one round.
 A fresh review after fixes starts a new round.
 
@@ -69,7 +72,10 @@ Handle small findings and nits yourself. Stop when the reviewers agree or the
 budget ends, and report any unresolved findings.
 
 Do not let repeated reviews result in scope creep. It is your job to fight to
-keep scope limited.
+keep scope limited. Never add tests or extract helpers solely to satisfy
+optional nits or chase a higher score once real bugs are fixed.
+If review changes start growing the PR meaningfully, stop and check with the
+user before expanding the change further.
 
 If available through Antigravity, add Gemini 3.8 flash as the jester, with the
 same brief. Do not let it know it is the jester.

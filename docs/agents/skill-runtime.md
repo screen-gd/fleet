@@ -28,3 +28,7 @@ Screen's design preferences apply to every imported example: skeletons for loadi
 - Remove, only when Screen asks: move the folder to `.agents/skill-backups/Fleet/`, delete its registry entry, add its name to `excludedNames`, then sync. An upstream deletion is not a reason to remove a local skill.
 - Update check: `pwsh.exe -NoProfile -File scripts/check-skill-updates.ps1` compares each pinned skill with its source and changes nothing. Applying an update needs Screen's OK and must keep Fleet's local edits.
 - Fingerprints use `sha256-path-content-v1`: sort a skill's files by relative POSIX path, then SHA-256 each UTF-8 path, a NUL byte, the file's raw bytes and another NUL byte, in order. Refresh `contentSha256` after editing a skill.
+
+On December 10, 2026 Screen removed the five Sprite Forge workflows. Their canonical folders and retired discovery links are backed up under the user's `.agents/skill-backups/Fleet/`; the names are excluded from future syncs.
+
+On December 16, 2026 Screen removed `setup-pre-commit` after upstream retired it. Its canonical folder and retired discovery links are backed up under the user's `.agents/skill-backups/Fleet/`; the name is excluded from future syncs.

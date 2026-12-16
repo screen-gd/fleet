@@ -12,13 +12,8 @@ Read [Fleet's tstack rules](../../docs/agents/skill-runtime.md#tstack-skills)
 before following this workflow. An explicit request selects its dependent
 skills for this task. Keep Screen's browser-testing preference in force.
 
-If the user triggered this, it's because they are not watching this thread, and
-they want you to complete the work end-to-end autonomously. Your updates and
-your final message go unread until long after you stop. You own the work from
-its current state to a merged PR.
-
-If the user did not explicitly request "full send" in some clear way, do not
-assume full autonomy. If they did, everything below applies.
+Complete the task end-to-end unattended, from current state to a merged PR.
+Only assume this autonomy when the user explicitly requests "full send".
 
 The user grants you permission to:
 
@@ -33,6 +28,7 @@ Use the repository's focused checks and the user's existing permissions.
 Browser testing requires a request for browser work in the current task;
 invoking full-send alone does not supply one. Report verification limits
 and ask only when missing evidence prevents a safe merge decision.
+Permanent CI tests still need to meet the repository's testing bar.
 
 Keep production changes, data deletion, and work outside this task inside
 their own authorization. Harness and system approval rules still apply.
@@ -45,8 +41,8 @@ their own authorization. Harness and system approval rules still apply.
 2. **Prove it.** Get proof for every change you made. See "Proof".
 3. **Get feedback.** Use the `sol-loop` skill to verify changes.
 4. **File the PR** with the `pr` skill. Rebase onto the latest default
-   branch first. Add one short line to the description that says how you proved
-   the change.
+   branch first. Include a brief Verification note showing how you proved the
+   change (`Tests kept: none` is fine when no permanent test cleared the bar).
 5. **Babysit the PR** with the `babysit-pr` skill. Fix real findings and CI
    failures. Get proof for each fix before you push it.
 6. **Merge** when the merge gate passes.
@@ -67,8 +63,12 @@ reproduction, a screenshot. Use the most direct proof the change allows:
 - Reproduce the original failure, apply the fix, then watch the same
   reproduction pass.
 - Run the checks that the repo's CI runs (typecheck, lint, tests).
-- Add one focused test that fails without the fix, when the behavior has none
-  and the repo has a test setup.
+- Proof is not automatically a permanent CI test. A temporary test that fails
+  before the fix and passes after is valid proof; delete it before committing
+  unless it clears the repo's testing bar (or, if the repo has none, guards a
+  realistic user-facing regression that types, lint, and existing tests miss).
+  Record ephemeral proof in the PR Verification note (`Tests kept: none` is
+  fine).
 - For UI and runtime behavior, verify the relevant path with the permitted
   method. Green mocked tests alone do not prove the user experience works.
   When browser work was requested, follow the runtime's browser rules and
@@ -87,7 +87,7 @@ Full confidence means all of these are true on the latest commit:
   written reason.
 - No human review still requests changes.
 - The branch is up to date with the default branch, and the PR host reports it
-  as mergeable.
+  as mergeable. If it is `BEHIND` or `DIRTY`, update the branch and verify again.
 
 Merge with the method the repo uses. Check the allowed methods and recent merged
 PRs. If the repo uses a merge queue or auto-merge, stay until the PR host
