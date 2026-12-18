@@ -163,7 +163,7 @@
           "upstreamReference": "https://github.com/t3dotgg/tstack/blob/1a1d7b076a633d31a33b2f3b984b7f9a9351246d/skills/file-pr/SKILL.md"
         }
       ],
-      "contentSha256": "d151cf50ae202f8a58ea7be0bb02c075f8e9c8177a338a7cb9cac9b5ba843488",
+      "contentSha256": "72cb59d971beb2de16e9df046aa3688026b328c31f0131f9422f22402ae11682",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -421,7 +421,7 @@
       "origin": "pinned-upstream + Fleet adaptation",
       "upstreamReference": "https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/sol-loop/SKILL.md",
       "auditedUpstreamRevision": "b4260d887cf22bd26617cdf86847138577d46414",
-      "contentSha256": "41fac5f75db23752d01883b0121e3b1099df4b8c6d0fef1f5467009b20f3cd67",
+      "contentSha256": "494c7d8b2e55213cf8551cc5f8a55a31f27e74e9e46153e3bd4cccd9d41189ce",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {

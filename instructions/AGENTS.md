@@ -67,6 +67,7 @@ Every other skill runs only when the task matches it or I name it. A skill never
 - Write small Conventional Commits with lowercase, imperative subjects under 72 characters.
 - Before opening a PR, merge main into the branch, then run the build and relevant tests. If a check fails or cannot run, report it and wait for my decision.
 - Stack PRs only when I ask. Each layer is one PR based on the branch below it, and each PR lists the whole stack bottom-up with itself in bold.
+- Match the repo's remote (`git remote -v`): use `cafe` for GitCafe (`git.cafe`) repos and `gh` for GitHub repos.
 
 ## Managed skills
 

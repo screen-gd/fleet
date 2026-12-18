@@ -16,7 +16,7 @@ Screen's design preferences apply to every imported example: skeletons for loadi
 
 ## Tstack skills
 
-- Use the repository's real Git host and CLI. GitHub commands apply to GitHub work only.
+- Use the repository's real Git host and CLI: `cafe` on `git.cafe`, `gh` on GitHub.
 - `takeover`, `babysit-pr`, `modernize` and `leaving-pr-comments` run when the task matches. `full-send`, `full-stop`, `council` and `sol-loop` are explicit. `pr` writes the description and files or updates the PR. `code-review` is the ordinary review.
 - `full-send` permits pushing and merging its own task branch after its merge gate. `full-stop` permits preparing and pushing, and leaves the PR unmerged. A plain implementation request selects neither.
 - Post comments only within Screen's authorization. One standing exception: after an authorized push of fixes to an existing PR, post the fix update from `leaving-pr-comments`.
