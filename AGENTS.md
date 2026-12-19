@@ -1,6 +1,6 @@
 # Fleet
 
-Read `instructions/AGENTS.md` for Screen's working preferences and service routing.
+Read `instructions/AGENTS.md` for Screen's working preferences and default skill routing.
 
 This repo owns the curated skill files in `skills/`. `registry.json` records their source, invocation policy, and content fingerprint. Read `docs/agents/skill-runtime.md` before changing or invoking these workflows.
 

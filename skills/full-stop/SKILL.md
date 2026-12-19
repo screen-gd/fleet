@@ -50,3 +50,16 @@ without the user. If someone else merged it, report that instead.
 In T3 Code, call `unwatch_pull_request` before the handoff or a question.
 Report the PR link, final head, verdict, proof, reviewer outcome, and remaining
 risks. State whether the PR is still open and unmerged.
+
+## WIP while revising
+
+When the PR is open and the user disagrees with the change or requests
+revisions, mark it draft and prefix its title with `WIP:` before editing.
+Answer information-only questions directly; a question alone does not request
+a PR change. Confirm auto-merge is off and the PR is outside any merge queue.
+If it is already merged or closed, report that state before proceeding.
+
+Keep draft and `WIP:` while revising or handing back unresolved work. After
+the requested revisions are resolved and pushed, remove `WIP:` and mark the PR
+ready so CI and review bots can run before the readiness gate. Use the active
+host's PR tools. Include draft/WIP state in the handoff.

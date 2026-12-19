@@ -26,8 +26,8 @@ of scope creep and don't be scared to push back.
 - Extend to 5 only for security, permissions, auth, data loss, or
   state/concurrency, while a blocker or should stays open with evidence. Or when
   the user asks.
-- Stop early if a round returns only nits. Declined nits and comment,
-  doc, or format-only fixes need no new round.
+- Stop early if a round returns only nits. Declined nits, comment/doc/format-only
+  fixes, and deleting or trimming low-value tests need no new round.
 - One reviewer only. Sol must not start subagents or reviewers.
 - Keep a ledger: id, severity, outcome, usage if returned. Never guess it.
 
@@ -39,7 +39,9 @@ Otherwise stop and ask.
 
 Find the base after `git fetch origin`:
 
-- PR: `gh pr view <n> --json baseRefName,headRefOid`. Check out the branch
+- PR: inspect the PR base and head with the PR tool or host CLI (`cafe pr view
+  <n> --json` on `git.cafe`, `gh pr view <n> --json baseRefName,headRefOid` on
+  GitHub). Check out the branch
   only if clean. Confirm `HEAD` is the PR head, or ahead only by this
   change. Base: `git merge-base HEAD origin/<baseRefName>`.
 - Local: `git merge-base HEAD origin/<default-branch>`. No remote: a base
@@ -76,7 +78,10 @@ Repo: <abs path> Base: <sha> Intent: <intent> Out of scope: <scope> Checks: <res
 See: git diff <base> [-- <paths>]; git status --short (read untracked).
 Read surrounding code. Find bugs, broken callers, mismatch with intent.
 Skip style unless it hides a bug. Hold to the smallest change. Flag code,
-tests, or guards the intent does not need. Other paths, rare cases, small
+guards, or low-value/redundant tests the intent does not need (name the fix:
+delete, trim, or fold). Do not ask for permanent tests on rare cases, UI
+polish, or nits; ask for a test only when you name the realistic future
+regression and why existing checks miss it. Other paths, rare cases, small
 perf, extra compat: nits.
 blocker = intended case wrong. should = real bug callers will hit, in intent. nit = rest.
 Reply:
@@ -86,17 +91,21 @@ S1 [blocker|should|nit] <file>:<line> <claim>. Fix: <suggestion> (stable ids)
 
 ## 3. Answer findings
 
-Check each finding and severity yourself. Another path, rare case, or
-small cost is a nit, whatever label it came with.
+Check each finding and severity yourself. Another path, rare case, small
+cost, or a bare "add a test" ask that does not clear the repo's testing bar
+is a nit, whatever label it came with.
 
 - Agree: smallest fix. Prefer delete or narrow over new lock, cache,
-  helper, or option. Fix the case that happened. Add one focused test
-  that fails without the fix, if intent needs it.
+  helper, or option. Fix the case that happened and prove the fix (repro,
+  throwaway test, or runtime check). Commit a permanent test only if it
+  clears the repo's testing bar; delete throwaway repro tests after
+  verifying. Never add tests to satisfy a nit or optional suggestion.
 - Disagree: say why, with evidence (file:line, test, output).
 - Out of scope or nit: decline in one line. List as follow-up.
 
-Update the ledger. Re-run checks and `git diff --shortstat <base>`. If
-review grew the diff, cut first. Do not agree just to end the loop.
+Update the ledger. Re-run checks and `git diff --shortstat <base>`. If review
+changes grow the PR meaningfully, stop and check with the user before doing
+more. Keep fixes within the original scope. Do not agree just to end the loop.
 
 ## 4. Next round
 
@@ -118,7 +127,7 @@ Do not push during the loop. Push after agreement only if the user asked
 to push, ship, or update the PR. If you push to a PR, add above the model
 blurb:
 
-`Reviewed with sol-loop: <N> rounds with <model>. Sol verdict: approved`.
+`Reviewed with sol-loop: <N> rounds with <model display name>. Verdict: approved.`
 
 Add `on <effort>` only if verified.
 

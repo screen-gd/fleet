@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-23T18:05:00.000Z",
+  "updatedAt": "2026-12-16T13:28:24.054Z",
   "machine": "loq",
   "selection": "Skills Screen uses or that match the product stack; trimmed 2026-11-11",
   "skills": [
@@ -13,7 +13,7 @@
       "origin": "pinned-upstream + Fleet Windows port",
       "upstreamReference": "https://github.com/Bil0000/Hill-Climb/blob/84b95909383379d4a84ad02ecadf928aba6b3b9b/skills/hill-climb/SKILL.md",
       "auditedUpstreamRevision": "84b95909383379d4a84ad02ecadf928aba6b3b9b",
-      "contentSha256": "fe947e7519a9cd333fdebceca25566e904da0e877059adbe38f4d762d4fdfda5",
+      "contentSha256": "240c550f32721a5c74d90a76e0edcb70bc7872b5163bbf0a0b2518c3bd065708",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -25,7 +25,7 @@
       "origin": "existing-adapted-copy",
       "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/diagnosing-bugs/SKILL.md",
       "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "32e154dc7caabdbd7bc21edd9e482b9a9209d728c56c3f729d0f738841e882e3",
+      "contentSha256": "51fdcf3e4ae94ab6af80652588c96f8af0a69037603fb178334eb5ef9ee38606",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -37,7 +37,7 @@
       "origin": "pinned-upstream + Fleet port",
       "upstreamReference": "https://github.com/cursor/plugins/blob/190d28736eff128ec94f502a22c7fe0c4b56cd37/pstack/skills/typescript-best-practices/SKILL.md",
       "auditedUpstreamRevision": "190d28736eff128ec94f502a22c7fe0c4b56cd37",
-      "contentSha256": "58043ac969ff2e8f229fc1755d416cb50d58f1c328b3fbca5d13787ea052b86a",
+      "contentSha256": "46bd0955878f5f23b18ff2324fa66918a0df96058f2192e4a162132cf1664f24",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -47,9 +47,9 @@
       "invocation": "explicit",
       "path": "skills/handoff",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/productivity/handoff/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "d39a9495a0a24530a438ee8ab1c04dbcf607eaf3eb7734b2aaa7a34b139a98bd",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/productivity/handoff/SKILL.md",
+      "auditedUpstreamRevision": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "contentSha256": "5827abeb9a3da317ed03867967639ddaac063cbd943c27ff3a7c20301a5c118e",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -71,9 +71,9 @@
       "invocation": "intent-based",
       "path": "skills/ask-matt",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/ask-matt/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "cae3dc940a75e7f6fb17eabcfb94a57dd91f1be43397532646cafe4834f8baa7",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e/skills/engineering/ask-matt/SKILL.md",
+      "auditedUpstreamRevision": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "contentSha256": "c86959ca25e40b868aea35e2f1cb729ae385c5fd3b389ff1fdf980e0e141423d",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -95,9 +95,9 @@
       "invocation": "intent-based",
       "path": "skills/code-review",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/skills/engineering/code-review/SKILL.md",
-      "auditedUpstreamRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
-      "contentSha256": "86878a4e9de4972d1f43f4851bbe359b5d4099d4297b685f0be247694bb4d79a",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/code-review/SKILL.md",
+      "auditedUpstreamRevision": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "contentSha256": "ae29f88b12742948627a016db538f117f4f339459387143ee1aacbc29a64bddd",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -107,9 +107,9 @@
       "invocation": "intent-based",
       "path": "skills/prototype",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/prototype/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "c629f8d89fca4616ceefb16e4e743bace493150945d886868598348ded5a6217",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/engineering/prototype/SKILL.md",
+      "auditedUpstreamRevision": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "contentSha256": "a97cb3386263ea36212f1e9180648467092e6193ba80ea9004576b72635de4af",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -143,9 +143,9 @@
       "invocation": "intent-based",
       "path": "skills/domain-modeling",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/domain-modeling/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "4564a65812cf1527c90484105004d0195552a4dc2ccbe17ed3d9cf475a0a08f3",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/engineering/domain-modeling/SKILL.md",
+      "auditedUpstreamRevision": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "contentSha256": "841109ab400a609f5be4a9f10b756002856e5da1214c6901c3b4760c3f373a4d",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -160,10 +160,10 @@
       "mergedFrom": [
         {
           "name": "file-pr",
-          "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/file-pr/SKILL.md"
+          "upstreamReference": "https://github.com/t3dotgg/tstack/blob/1a1d7b076a633d31a33b2f3b984b7f9a9351246d/skills/file-pr/SKILL.md"
         }
       ],
-      "contentSha256": "fb1517e224121931cbe0fcd2ae7e1af684170366f776301d80e68cec1444cb9d",
+      "contentSha256": "72cb59d971beb2de16e9df046aa3688026b328c31f0131f9422f22402ae11682",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -185,9 +185,9 @@
       "invocation": "intent-based",
       "path": "skills/tdd",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "ae1edfed2e4642cc872d1bbc6302eeea7d77b0916db65ed80b1947869e6ce46b",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/tdd/SKILL.md",
+      "auditedUpstreamRevision": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "contentSha256": "995e006424fb5ddbd46c58773b6d4985c2b987b528524ee163045a8dd47589fa",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -199,19 +199,7 @@
       "origin": "existing-adapted-copy",
       "upstreamReference": "https://github.com/cursor/plugins/blob/93b916d4a1e806507e22f4716b352fa91f2b227e/pstack/skills/unslop/SKILL.md",
       "auditedUpstreamRevision": "93b916d4a1e806507e22f4716b352fa91f2b227e",
-      "contentSha256": "01cb4d560d09094a029471ec0f79379ab97e121d02cd15645bc2219c814c98cd",
-      "contentFingerprintFormat": "sha256-path-content-v1"
-    },
-    {
-      "name": "setup-pre-commit",
-      "library": "matt",
-      "tier": "B",
-      "invocation": "intent-based",
-      "path": "skills/setup-pre-commit",
-      "origin": "pinned-upstream",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/misc/setup-pre-commit/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "d35610ae388b7e0449374c9ad503a0e750c2ec00c63273cb7b8abc24d2441ecf",
+      "contentSha256": "c28023bec55fc62a45ac90356e69aa5d950ec64c854dec1e51470fc856542030",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -226,9 +214,9 @@
       "invocation": "intent-based",
       "path": "skills/grilling",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/skills/productivity/grilling/SKILL.md",
-      "auditedUpstreamRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
-      "contentSha256": "fde65360d71ee8b3d04b6b8c356d854482f5b665384e2164abc96e7f9d101aac",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/productivity/grilling/SKILL.md",
+      "auditedUpstreamRevision": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "contentSha256": "176cc1206e6749021f08cb672ce8f82595bf406172f559835c1a0b4b2fbf68dc",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -395,9 +383,9 @@
       "invocation": "explicit",
       "path": "skills/full-send",
       "origin": "pinned-upstream + Fleet adaptation",
-      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/full-send/SKILL.md",
-      "auditedUpstreamRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
-      "contentSha256": "97d1b25dd0328793a6ad2f23705c355aff70f2a40608053c028be8331ad45505",
+      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/full-send/SKILL.md",
+      "auditedUpstreamRevision": "b4260d887cf22bd26617cdf86847138577d46414",
+      "contentSha256": "b944f5acd12dfbe7b3c2c5ee2ed9bc1494f4a8c0a13b911e5b9e5807beea5db9",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -407,9 +395,9 @@
       "invocation": "explicit",
       "path": "skills/full-stop",
       "origin": "pinned-upstream + Fleet adaptation",
-      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/1085050f3baed1ac724caa4a8166145fb2ac88af/skills/full-stop/SKILL.md",
-      "auditedUpstreamRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
-      "contentSha256": "aeb96a251779978dc1f4ac6907c4626b7a2551c0989fa03d96af02af017e46ff",
+      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/full-stop/SKILL.md",
+      "auditedUpstreamRevision": "b4260d887cf22bd26617cdf86847138577d46414",
+      "contentSha256": "04cd395887ed2542e018a571392e362950a9dfb7dcc5caffc5cf70314f49fc68",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -419,9 +407,9 @@
       "invocation": "explicit",
       "path": "skills/council",
       "origin": "pinned-upstream + Fleet adaptation",
-      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/11e37a74d0a6868c121cd0910ab2b3bd9873b92a/skills/council/SKILL.md",
-      "auditedUpstreamRevision": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
-      "contentSha256": "f59dcab54eaf57c7899d31028b01a1fd0050ef28c9d869b80491740800853c22",
+      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/council/SKILL.md",
+      "auditedUpstreamRevision": "b4260d887cf22bd26617cdf86847138577d46414",
+      "contentSha256": "f0a6da66dba8dca098aba36cbf0ef7a6fd9c947076773477da1424a493d0bd5a",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -431,9 +419,9 @@
       "invocation": "explicit",
       "path": "skills/sol-loop",
       "origin": "pinned-upstream + Fleet adaptation",
-      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/sol-loop/SKILL.md",
-      "auditedUpstreamRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
-      "contentSha256": "264df9908d8e1492a7fa986edb12e0c5d47dd699cf8f6fb74c2d9b8a86928a85",
+      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/sol-loop/SKILL.md",
+      "auditedUpstreamRevision": "b4260d887cf22bd26617cdf86847138577d46414",
+      "contentSha256": "494c7d8b2e55213cf8551cc5f8a55a31f27e74e9e46153e3bd4cccd9d41189ce",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -455,9 +443,9 @@
       "invocation": "intent-based",
       "path": "skills/babysit-pr",
       "origin": "pinned-upstream + Fleet adaptation",
-      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/babysit-pr/SKILL.md",
-      "auditedUpstreamRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
-      "contentSha256": "5e9da22a19ea0bbc116fdd5928f5724a2d9d313d64203ffe205c7f2363798fef",
+      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/babysit-pr/SKILL.md",
+      "auditedUpstreamRevision": "b4260d887cf22bd26617cdf86847138577d46414",
+      "contentSha256": "bbb3e75065f9819f4c36fd9c6fab1ffcc97041ae380918289b245faea1307c4e",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -467,9 +455,9 @@
       "invocation": "intent-based",
       "path": "skills/modernize",
       "origin": "pinned-upstream + Fleet adaptation",
-      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/modernize/SKILL.md",
-      "auditedUpstreamRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
-      "contentSha256": "6c0927e49ce33723a4d23c4ee643052910485300bcbbb6537a144d729261c248",
+      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/modernize/SKILL.md",
+      "auditedUpstreamRevision": "b4260d887cf22bd26617cdf86847138577d46414",
+      "contentSha256": "027263b51c9d9f48dfb881b56a3e86b10da8999c6ba444cf2c8cc41e4ded57c1",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -479,9 +467,9 @@
       "invocation": "intent-based",
       "path": "skills/leaving-pr-comments",
       "origin": "pinned-upstream + Fleet adaptation",
-      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd/skills/leaving-pr-comments/SKILL.md",
-      "auditedUpstreamRevision": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
-      "contentSha256": "340f2aec717a00d96c69eb20728fae8d6913aba43fa278740a15417f9dcc2753",
+      "upstreamReference": "https://github.com/t3dotgg/tstack/blob/1a1d7b076a633d31a33b2f3b984b7f9a9351246d/skills/leaving-pr-comments/SKILL.md",
+      "auditedUpstreamRevision": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d",
+      "contentSha256": "b48ca9eb495bfbd9630d1b2f494a6c011ae65e7cd8fc6310d7bda5c890a9a431",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -519,17 +507,7 @@
       "invocation": "explicit",
       "path": "skills/reel-edit",
       "origin": "fleet-authored",
-      "contentSha256": "a445c99e57bddb60f871bc8634b76676f2085d6066c8994add20ecb2cdd5b6c1",
-      "contentFingerprintFormat": "sha256-path-content-v1"
-    },
-    {
-      "name": "hires-image",
-      "library": "fleet",
-      "tier": "C",
-      "invocation": "explicit",
-      "path": "skills/hires-image",
-      "origin": "fleet-authored",
-      "contentSha256": "cacd46e934c346b1f0f11e55787092dd07f53776a5e67106c325e9dac7aa7991",
+      "contentSha256": "8f1e036cbb69a1016d8a20e55eff9028a3e083c67ab0b7c68247aa6f9963f946",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -539,10 +517,10 @@
       "invocation": "explicit",
       "path": "skills/animate",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animate/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/animate/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "a38be3e0194022faaa94e628e9203709191267664967bb02f28c6972683333aa"
+      "contentSha256": "482405310efafe45ff7d331f60f07e706ebe5588945746414bd22e5a0a993ea2"
     },
     {
       "name": "animate-expo",
@@ -551,10 +529,10 @@
       "invocation": "explicit",
       "path": "skills/animate-expo",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animate-expo/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/animate-expo/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "ca432d7d63545da26835d0ad89213ada630865bb47f64b970b406b624e2109d8"
+      "contentSha256": "7b85fed3fa5da9b32d8a6a788040456065c58b43fe6ce345253e2cc57e92616f"
     },
     {
       "name": "animation-performance",
@@ -563,10 +541,10 @@
       "invocation": "explicit",
       "path": "skills/animation-performance",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animation-performance/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/animation-performance/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "d3d44b2a2d1683aa95d6c0f60d93b532ff05182588e471c1dfe4a29a737eeae8"
+      "contentSha256": "30197eb9bc47398182e783886848c144f2337e4d9ca6451dd7be644e83390d98"
     },
     {
       "name": "animation-vocabulary",
@@ -575,10 +553,10 @@
       "invocation": "explicit",
       "path": "skills/animation-vocabulary",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animation-vocabulary/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/animation-vocabulary/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "a4678953830f398c6787eda2ead01394d59bdd6229bf8dac7f132b154fe628c7"
+      "contentSha256": "b2556507cdabff219bfd752f6470cf7899644792fba5a3690dfc1f9ab4050d7b"
     },
     {
       "name": "apple-design",
@@ -587,10 +565,10 @@
       "invocation": "explicit",
       "path": "skills/apple-design",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/apple-design/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/apple-design/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "2f566760c47d27d1e3a99cba48fd70ff9405c2aa2f6b8e33a6b69c7fa5159181"
+      "contentSha256": "2020f28ff3366d5e6c83a95645ea86fd34157da54275a7b8c4952daa6b65c558"
     },
     {
       "name": "ask-sonner",
@@ -599,10 +577,10 @@
       "invocation": "explicit",
       "path": "skills/ask-sonner",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/ask-sonner/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/ask-sonner/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "79e72b4ef9758da8060546ecc1d626dc2f7b4441900051d62949f8e104dedaf4"
+      "contentSha256": "0440cf2e3cfc3800f42b978b0822389e51af4bb22308d49128d29a77eab58b2f"
     },
     {
       "name": "break-ui",
@@ -611,10 +589,10 @@
       "invocation": "explicit",
       "path": "skills/break-ui",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/break-ui/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/break-ui/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "259f5f148fcf62991cbd793f1d18d34a2dd0b36b21b3e4fe59469a439f38bcce"
+      "contentSha256": "f6fa931b01b9f85b4344f3c4285a4ff3adbebd6ad40f4b3e8e38b83af721a068"
     },
     {
       "name": "choreograph",
@@ -623,10 +601,10 @@
       "invocation": "explicit",
       "path": "skills/choreograph",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/choreograph/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/choreograph/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "01492579406b709b48cf07dc36416a06c2154ac8841f7416025ddfc0f34455ad"
+      "contentSha256": "02ff757cc46b4b0592660cc1622b2ae2361f3cc6dceb841084456772651823b6"
     },
     {
       "name": "emil-design-eng",
@@ -635,16 +613,16 @@
       "invocation": "explicit",
       "path": "skills/emil-design-eng",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/emil-design-eng/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/emil-design-eng/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
       "mergedFrom": [
         {
           "name": "motion-design",
-          "upstreamReference": "https://github.com/LottieFiles/motion-design-skill/blob/2e1f3c052dd70c60b598413e2fc5d7704d9e9896/skills/motion-design/SKILL.md"
+          "upstreamReference": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/SKILL.md"
         }
       ],
-      "contentSha256": "7e80b7656f9c6ef506945c589851cc1e1631f9ebc371e049460d0a680eb67e81"
+      "contentSha256": "2ccf2f5baac9cfae844d61c39d86d7294d8e38d3ddcb96a905b0165967443157"
     },
     {
       "name": "find-animation-opportunities",
@@ -653,10 +631,10 @@
       "invocation": "explicit",
       "path": "skills/find-animation-opportunities",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/find-animation-opportunities/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/find-animation-opportunities/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "01751b7cc81903f74a75d30b4249bef2b68208ab3539db1d814c05f98f043bf1"
+      "contentSha256": "4c94749b13db8e8f75a4b682af09b88d25540580b99e0fc37ae9b1aafedbdb1f"
     },
     {
       "name": "improve-animations",
@@ -665,10 +643,10 @@
       "invocation": "explicit",
       "path": "skills/improve-animations",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/improve-animations/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/improve-animations/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "b72d71ebacaad131c6f2dcb77756d9d0e52097ce3a06e95ff08b9e8ea7bcf03a"
+      "contentSha256": "1194152f822fc8c48772ca4e557de809b771d0c96031565fdea1db67de66a3c2"
     },
     {
       "name": "mobile-native",
@@ -677,10 +655,10 @@
       "invocation": "explicit",
       "path": "skills/mobile-native",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/mobile-native/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/mobile-native/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "9ff48138070136dd62df4605d0dc437487095904fa10001075c2e448a196a4fd"
+      "contentSha256": "07caa0aac3a6e24e9998d98e7bea4d7e9181d397f76f36ad90f1180d490a65d4"
     },
     {
       "name": "pick-ui-library",
@@ -689,10 +667,10 @@
       "invocation": "explicit",
       "path": "skills/pick-ui-library",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/pick-ui-library/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/pick-ui-library/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "f564597da680b02fb27631675e38e983a6ccde22782e8ed58e48158f8296cc6a"
+      "contentSha256": "6477be3cc455aef04ebf247db57f63ed361f6e6ced1242390fd04e6e144c3c90"
     },
     {
       "name": "remove-animations",
@@ -701,10 +679,10 @@
       "invocation": "explicit",
       "path": "skills/remove-animations",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/remove-animations/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/remove-animations/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "7ea544e9503291e9c0289d98157f77202e38d374a49609c436fc0843955b8e82"
+      "contentSha256": "a18481d140c7facf913db07572c60bbeaf38a27b656e9ec95b04820d00dd126d"
     },
     {
       "name": "review-animations",
@@ -713,10 +691,10 @@
       "invocation": "explicit",
       "path": "skills/review-animations",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/review-animations/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/review-animations/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "acdb619602eb8519fd7a172cad19818b242432aa662f90d953e75a56820fb1a1"
+      "contentSha256": "4ad0cc9eb0e4b89c2ca2f30d97429afcca712bbbf8c12a982947094efa264eb4"
     },
     {
       "name": "bro",
@@ -760,26 +738,9 @@
       "invocation": "explicit",
       "path": "skills/to-tickets",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/to-tickets/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "99f3025de5baeb50eb6daa6666127de4374c37fa50ac2e2ca02829eef0dc4713",
-      "contentFingerprintFormat": "sha256-path-content-v1"
-    },
-    {
-      "name": "grill-me",
-      "library": "matt",
-      "tier": "C",
-      "marked": {
-        "reason": "lowest-ranked",
-        "source": "audits/skills-ranking.html",
-        "overlapGroup": "interviews"
-      },
-      "invocation": "explicit",
-      "path": "skills/grill-me",
-      "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/productivity/grill-me/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "8c7e3ed2203c4a4fd49e4749036e9adf810ea45250880422a8d08ca5aa356044",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/engineering/to-tickets/SKILL.md",
+      "auditedUpstreamRevision": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "contentSha256": "d477e5308ac89f6f37f8f4c64d1e22dad29accdcd9a9708b6306ed0c0421356f",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -793,9 +754,9 @@
       "invocation": "explicit",
       "path": "skills/teach",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/productivity/teach/SKILL.md",
-      "auditedUpstreamRevision": "49dd158d1076134a641b33efb035946536778336",
-      "contentSha256": "92a77289e6f0eae5163bdb99c557bf45904f793f3651fa6bb6197e052f78950b",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/productivity/teach/SKILL.md",
+      "auditedUpstreamRevision": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "contentSha256": "7cce69146a98783951974cbfa9fd5016e52623c36481593ce420f5f3e44388cb",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -810,9 +771,9 @@
       "invocation": "explicit",
       "path": "skills/wayfinder",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/skills/engineering/wayfinder/SKILL.md",
-      "auditedUpstreamRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
-      "contentSha256": "424a8a39a432a49fbf7056eac99a8bbf0585e410c99152cbfc2b70a8bbe0c0e3",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/wayfinder/SKILL.md",
+      "auditedUpstreamRevision": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "contentSha256": "6b188b5c3772316dc5abdda1b098412cbd78e32f28b43eb6ccc39c134f9d6e31",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -822,69 +783,55 @@
       "invocation": "explicit",
       "path": "skills/setup-matt-pocock-skills",
       "origin": "existing-adapted-copy",
-      "upstreamReference": "https://github.com/mattpocock/skills/blob/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "auditedUpstreamRevision": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
-      "contentSha256": "e8b4acd539b075769aa3c48c5ec5cac30fe12a721bdd914929d507315e7612f4",
+      "upstreamReference": "https://github.com/mattpocock/skills/blob/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "auditedUpstreamRevision": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "contentSha256": "556bb1b6cbf6b6d5bb994efd5baf480adee18803a0c100ad525a3ff9e1e13b35",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
-      "name": "generate2dsprite",
-      "library": "agent-sprite-forge",
-      "tier": "A",
+      "name": "ask-emil",
+      "library": "emil",
+      "tier": "B",
       "invocation": "explicit",
-      "path": "skills/generate2dsprite",
-      "origin": "pinned-upstream + Fleet invocation policy",
-      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/generate2dsprite/SKILL.md",
-      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
-      "contentSha256": "7781eecea3b7202c79e131710aa9db6499a325c15782de5b1e3f048548594b8a",
-      "contentFingerprintFormat": "sha256-path-content-v1"
+      "path": "skills/ask-emil",
+      "origin": "pinned-upstream + Fleet runtime adaptation",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/ask-emil/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "contentFingerprintFormat": "sha256-path-content-v1",
+      "contentSha256": "eadc2765b8053eac27957ffac6876890c08c9ed66060c941aa6910e8a64d28e8"
     },
     {
-      "name": "generate2dmap",
-      "library": "agent-sprite-forge",
-      "tier": "A",
+      "name": "learn-taste",
+      "library": "emil",
+      "tier": "B",
       "invocation": "explicit",
-      "path": "skills/generate2dmap",
-      "origin": "pinned-upstream + Fleet invocation policy",
-      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/generate2dmap/SKILL.md",
-      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
-      "contentSha256": "e2752426bd12c380cbbad13072d99d06802cd4eafe642eda34f83ce3f058ed54",
-      "contentFingerprintFormat": "sha256-path-content-v1"
+      "path": "skills/learn-taste",
+      "origin": "pinned-upstream + Fleet runtime adaptation",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/learn-taste/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "contentFingerprintFormat": "sha256-path-content-v1",
+      "contentSha256": "7a437962ac11a896dab7fc340695f90f5e39c823f78e93dff00bedbf313edf4c"
     },
     {
-      "name": "generate2dmedia",
-      "library": "agent-sprite-forge",
-      "tier": "A",
+      "name": "gestures",
+      "library": "emil",
+      "tier": "B",
       "invocation": "explicit",
-      "path": "skills/generate2dmedia",
-      "origin": "pinned-upstream + Fleet invocation policy",
-      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/generate2dmedia/SKILL.md",
-      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
-      "contentSha256": "b67ac1c0832dfc697bdc1e5559dc14117d802d8b5a6b43fc720472420716fa4b",
-      "contentFingerprintFormat": "sha256-path-content-v1"
+      "path": "skills/gestures",
+      "origin": "pinned-upstream + Fleet runtime adaptation",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/gestures/SKILL.md",
+      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "contentFingerprintFormat": "sha256-path-content-v1",
+      "contentSha256": "803cefaa3b8805661a805d0562dcc28173dadc4fd66fc3d4265a87f6d1d73d61"
     },
     {
-      "name": "video2dsprite",
-      "library": "agent-sprite-forge",
-      "tier": "A",
+      "name": "hires-image",
+      "library": "fleet",
+      "tier": "C",
       "invocation": "explicit",
-      "path": "skills/video2dsprite",
-      "origin": "pinned-upstream + Fleet invocation policy",
-      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/video2dsprite/SKILL.md",
-      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
-      "contentSha256": "1e522d6ce46b887ffe0f09ef65ba922953415af55f9da759915ebbf5f91ad322",
-      "contentFingerprintFormat": "sha256-path-content-v1"
-    },
-    {
-      "name": "codeart2d",
-      "library": "agent-sprite-forge",
-      "tier": "A",
-      "invocation": "explicit",
-      "path": "skills/codeart2d",
-      "origin": "pinned-upstream + Fleet invocation policy",
-      "upstreamReference": "https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/codeart2d/SKILL.md",
-      "auditedUpstreamRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
-      "contentSha256": "8c7a2015810ed899443cdb561065bbd084b81384fa5f5240052007a6e28bc37c",
+      "path": "skills/hires-image",
+      "origin": "fleet-authored",
+      "contentSha256": "cacd46e934c346b1f0f11e55787092dd07f53776a5e67106c325e9dac7aa7991",
       "contentFingerprintFormat": "sha256-path-content-v1"
     },
     {
@@ -898,42 +845,6 @@
       "auditedUpstreamRevision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "contentSha256": "ead9555806010618e3289d07af4716126d0ce575313ff37786e78283b7961a04",
       "contentFingerprintFormat": "sha256-path-content-v1"
-    },
-    {
-      "name": "ask-emil",
-      "library": "emil",
-      "tier": "B",
-      "invocation": "explicit",
-      "path": "skills/ask-emil",
-      "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/ask-emil/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-      "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "0b4654353008353ed311854420da6e4d632edb64049a78b2eede3f5dfcd5d898"
-    },
-    {
-      "name": "learn-taste",
-      "library": "emil",
-      "tier": "B",
-      "invocation": "explicit",
-      "path": "skills/learn-taste",
-      "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/learn-taste/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-      "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "7d203284cfe5247db47e3409ffcd6fe62475b836ca8491654131aa28333d52a6"
-    },
-    {
-      "name": "gestures",
-      "library": "emil",
-      "tier": "B",
-      "invocation": "explicit",
-      "path": "skills/gestures",
-      "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/gestures/SKILL.md",
-      "auditedUpstreamRevision": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-      "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "3e0bafa8aa3ad2b52534d1354e4e07ee4d725d9a2e4c2864ef34309b5ee85c8e"
     },
     {
       "name": "earshot",
@@ -982,6 +893,7 @@
     "generative-media-skills",
     "git-guardrails-claude-code",
     "gpt-tasteskill",
+    "grill-me",
     "grill-with-docs",
     "gsap-skills",
     "how",
@@ -1052,6 +964,12 @@
     "write-swift",
     "writing-beats",
     "writing-fragments",
-    "writing-shape"
+    "writing-shape",
+    "generate2dsprite",
+    "generate2dmap",
+    "generate2dmedia",
+    "video2dsprite",
+    "codeart2d",
+    "setup-pre-commit"
   ]
 }

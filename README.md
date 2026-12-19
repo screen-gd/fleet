@@ -13,10 +13,10 @@ Screen's editable home for agent skills and working preferences on Lenovo-LOQ.
 
 ## Managed setup
 
-- [registry.json](registry.json): 63 selected skills, their source references, invocation policy, and content fingerprints. Screen trimmed the list from 115 on November 11, 2026; the removed folders are in `.agents/skill-backups/Fleet/20261111-trim-57`.
-- [skills/](skills/): the canonical editable files. The [runtime guide](docs/agents/skill-runtime.md#which-skill-for-which-job) lists which skill fits which job.
-- [Tstack workflows](docs/agents/skill-runtime.md#tstack-skills): eight skills for reviewing, updating, monitoring and shipping PRs. Full-send, full-stop, council and sol-loop require explicit invocation. Filing now lives in Matt's `pr` skill.
-- [instructions/AGENTS.md](instructions/AGENTS.md): your existing preferences and service routing, now maintained here.
+- [registry.json](registry.json): the selected skills, their source references, invocation policy, and content fingerprints.
+- [skills/](skills/): the canonical editable files. Use [registry.json](registry.json) for the full skill index and invocation policies.
+- [Tstack workflows](docs/agents/skill-runtime.md#tstack-skills): skills for reviewing, updating, monitoring and shipping PRs. Full-send, full-stop, council and sol-loop require explicit invocation. Filing lives in `pr`.
+- [instructions/AGENTS.md](instructions/AGENTS.md): Screen's working preferences and default skill routing.
 - [machines/loq.json](machines/loq.json): the single machine in this setup.
 - [Runtime guide](docs/agents/skill-runtime.md): T3/Windows integration and workflow boundaries.
 - [Theo's demonstrated Fleet pattern](docs/theo-fleet.md): source and what this setup borrows.
@@ -54,8 +54,8 @@ Install Git, PowerShell 7, Bun, and the agent apps you use. In PowerShell 7, sig
 bun install -g @gitcafe/cli
 cafe auth login
 cafe auth http setup
-New-Item -ItemType Directory -Force "$env:USERPROFILE\Documents\Github" | Out-Null
-Set-Location "$env:USERPROFILE\Documents\Github"
+New-Item -ItemType Directory -Force "$env:USERPROFILE\Documents\Git" | Out-Null
+Set-Location "$env:USERPROFILE\Documents\Git"
 git clone https://git.cafe/screen/fleet Fleet
 Set-Location Fleet
 pwsh -NoProfile -ExecutionPolicy Bypass -File .\scripts\sync-skills.ps1 -Machine loq
@@ -64,7 +64,7 @@ pwsh -NoProfile -ExecutionPolicy Bypass -File .\scripts\sync-skills.ps1 -Machine
 
 If Windows gives the laptop a different name, first set `hostname` in `machines/loq.json` to the value printed by `$env:COMPUTERNAME`. The installer derives your user directory and Fleet location automatically.
 
-The installer restores all 63 managed skills and instruction pointers for Codex, Claude Code, OpenCode, and the shared `.agents` directory. Keep the Fleet checkout in place because the installed links point to it. Open fresh agent sessions after installation. Codex's global instruction and personal skill paths are documented in [OpenAI Docs](https://learn.chatgpt.com/docs/customization/overview).
+The installer restores the managed skills and instruction pointers for Codex, Claude Code, OpenCode, and the shared `.agents` directory. Keep the Fleet checkout in place because the installed links point to it. Open fresh agent sessions after installation. Codex's global instruction and personal skill paths are documented in [OpenAI Docs](https://learn.chatgpt.com/docs/customization/overview).
 
 Sign back into your agent providers and reconnect service tools separately. Fleet does not contain credentials, SSH private keys, chat history, agent app settings, or other installed skill libraries.
 

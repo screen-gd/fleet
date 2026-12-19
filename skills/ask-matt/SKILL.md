@@ -1,6 +1,6 @@
 ---
 name: ask-matt
-description: "Choose a workflow at the start of a task whenever the user has not selected one, or when asked which skill to use."
+description: "Recommend a workflow when the user asks which skill or approach to use."
 disable-model-invocation: false
 ---
 
@@ -11,6 +11,7 @@ Match the user's intended outcome to the smallest useful workflow. A clear imple
 - Explain existing code or its history: `explain` or a direct answer.
 - Diagnose a difficult failure: `diagnosing-bugs`.
 - Implement a defined task: do it directly; use `tdd` when test-first work is requested.
+- For an existing implementation ticket, read its linked spec as well as the ticket.
 - Review a change: `code-review`.
 - Explore an uncertain decision: `grilling`; include `domain-modeling` when terminology or an ADR needs updating.
 - Explore a major unselected visual direction: `prototype`. Specific UI edits and approved designs proceed to implementation.

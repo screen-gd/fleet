@@ -13,8 +13,8 @@ Read [Fleet's tstack rules](../../docs/agents/skill-runtime.md#tstack-skills)
 before following this workflow. Read an inherited thread with `t3_thread_read`
 when one is supplied. When called by takeover, stay within takeover's scope.
 
-Modernize the idea, not just the branch. A clean rebase does not prove that the
-PR still belongs in the product.
+Modernize the idea, not just the branch. A clean rebase does not prove the PR
+still belongs in the product.
 
 ## Guardrails
 

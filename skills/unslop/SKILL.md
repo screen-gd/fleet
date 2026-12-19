@@ -1,6 +1,6 @@
 ---
 name: unslop
-description: "Apply the user's preference for plain, concise writing. Must Always Apply"
+description: "Edit or review prose for plain, concise writing. Use for explicit prose-editing or copy-review tasks."
 disable-model-invocation: false
 ---
 

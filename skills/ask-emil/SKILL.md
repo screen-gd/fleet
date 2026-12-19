@@ -70,3 +70,9 @@ Explicit skills for when the knowledge, rather than a process, is missing. Recom
 | "Try the worst case" | `/break-ui` |
 | "What's that bouncy thing called?" | `/animation-vocabulary` |
 | "Stop making that mistake" | `/learn-taste` |
+
+Upstream also offers `fix-layout-shift` and `interrupt-ui`; they are not installed in Fleet. Recommend only current registry entries.
+
+---
+
+Before/after examples and docs for this skill: https://aiforui.dev/skills/ask-emil
