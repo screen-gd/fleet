@@ -5,6 +5,18 @@
   "selection": "Skills Screen uses or that match the product stack; trimmed 2026-11-11",
   "skills": [
     {
+      "name": "cinetic",
+      "library": "cinetic",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/cinetic",
+      "origin": "pinned-upstream + Fleet port",
+      "upstreamReference": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/skills/cinetic/SKILL.md",
+      "auditedUpstreamRevision": "95252313ff821e8c450455e13bdf013acb557369",
+      "contentSha256": "f22f35e3b29c6137e6969854c990917c221b8632fdd5c529b5fbfdf26d81bb5e",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
       "name": "hill-climb",
       "library": "hill-climb",
       "tier": "A",
