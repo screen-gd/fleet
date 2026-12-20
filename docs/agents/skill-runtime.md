@@ -6,7 +6,7 @@ Installing a skill does not run it. Skills marked explicit in `registry.json` ru
 
 ## Default skill routing
 
-The marked block in `instructions/AGENTS.md` is the one place to edit the default routing. `sync-skills.ps1` copies it into each client's startup file, and `-Check` confirms the copies match. Restart a client session to pick up a change.
+The marked block in `instructions/AGENTS.md` is the one place to edit the default routing. `sync-skills.ps1` copies the whole of `instructions/AGENTS.md` into each client's startup file, with links made absolute, and `-Check` confirms the copies match. Restart a client session to pick up a change.
 
 ## Skill index and preferences
 

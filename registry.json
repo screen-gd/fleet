@@ -5,6 +5,18 @@
   "selection": "Skills Screen uses or that match the product stack; trimmed 2026-11-11",
   "skills": [
     {
+      "name": "cinetic",
+      "library": "cinetic",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/cinetic",
+      "origin": "pinned-upstream + Fleet port",
+      "upstreamReference": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/skills/cinetic/SKILL.md",
+      "auditedUpstreamRevision": "95252313ff821e8c450455e13bdf013acb557369",
+      "contentSha256": "f22f35e3b29c6137e6969854c990917c221b8632fdd5c529b5fbfdf26d81bb5e",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
       "name": "hill-climb",
       "library": "hill-climb",
       "tier": "A",
@@ -823,6 +835,52 @@
       "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "contentFingerprintFormat": "sha256-path-content-v1",
       "contentSha256": "803cefaa3b8805661a805d0562dcc28173dadc4fd66fc3d4265a87f6d1d73d61"
+    },
+    {
+      "name": "hires-image",
+      "library": "fleet",
+      "tier": "C",
+      "invocation": "explicit",
+      "path": "skills/hires-image",
+      "origin": "fleet-authored",
+      "contentSha256": "cacd46e934c346b1f0f11e55787092dd07f53776a5e67106c325e9dac7aa7991",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "canvas-design",
+      "library": "anthropic",
+      "tier": "A",
+      "invocation": "explicit",
+      "path": "skills/canvas-design",
+      "origin": "pinned-upstream + Fleet invocation policy",
+      "upstreamReference": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/canvas-design/SKILL.md",
+      "auditedUpstreamRevision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "contentSha256": "ead9555806010618e3289d07af4716126d0ce575313ff37786e78283b7961a04",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "earshot",
+      "library": "earshot",
+      "tier": "A",
+      "invocation": "intent-based",
+      "path": "skills/earshot",
+      "origin": "pinned-upstream",
+      "upstreamReference": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/skills/earshot/SKILL.md",
+      "auditedUpstreamRevision": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+      "contentSha256": "0377ef58f98ca475f41a1d426fb8f6d0252a43bce65a3a901ff1863afe58ef74",
+      "contentFingerprintFormat": "sha256-path-content-v1"
+    },
+    {
+      "name": "real-sound",
+      "library": "earshot",
+      "tier": "A",
+      "invocation": "intent-based",
+      "path": "skills/real-sound",
+      "origin": "pinned-upstream",
+      "upstreamReference": "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/skills/real-sound/SKILL.md",
+      "auditedUpstreamRevision": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+      "contentSha256": "933f90e7af4d7581fc69dc3e0116ad5c7333a5594f93f77032cc6bfda7667e4a",
+      "contentFingerprintFormat": "sha256-path-content-v1"
     }
   ],
   "excludedNames": [
