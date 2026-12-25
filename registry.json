@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T13:28:24.054Z",
+  "updatedAt": "2026-12-25T16:18:21.146Z",
   "machine": "loq",
   "selection": "Skills Screen uses or that match the product stack; trimmed 2026-11-11",
   "skills": [
@@ -589,10 +589,10 @@
       "invocation": "explicit",
       "path": "skills/break-ui",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/break-ui/SKILL.md",
-      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/break-ui/SKILL.md",
+      "auditedUpstreamRevision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "f6fa931b01b9f85b4344f3c4285a4ff3adbebd6ad40f4b3e8e38b83af721a068"
+      "contentSha256": "6bf1e4781ac4747391345718e7e72e6d3812cf9fb58099319725565e2cf33f1b"
     },
     {
       "name": "choreograph",
@@ -643,10 +643,10 @@
       "invocation": "explicit",
       "path": "skills/improve-animations",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/improve-animations/SKILL.md",
-      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/improve-animations/SKILL.md",
+      "auditedUpstreamRevision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "1194152f822fc8c48772ca4e557de809b771d0c96031565fdea1db67de66a3c2"
+      "contentSha256": "f83d9835ee88ef351cd5464889699e0ed8422b3bd9b41639c5952e4887b6bbfe"
     },
     {
       "name": "mobile-native",
@@ -795,10 +795,10 @@
       "invocation": "explicit",
       "path": "skills/ask-emil",
       "origin": "pinned-upstream + Fleet runtime adaptation",
-      "upstreamReference": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/ask-emil/SKILL.md",
-      "auditedUpstreamRevision": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "upstreamReference": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/ask-emil/SKILL.md",
+      "auditedUpstreamRevision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "contentFingerprintFormat": "sha256-path-content-v1",
-      "contentSha256": "eadc2765b8053eac27957ffac6876890c08c9ed66060c941aa6910e8a64d28e8"
+      "contentSha256": "aab6f3342ff33de8778f277c1f5a8c2f2151b4ab561749922ac6594216c7d678"
     },
     {
       "name": "learn-taste",
